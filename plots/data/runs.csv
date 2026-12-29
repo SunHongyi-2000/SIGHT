@@ -1,0 +1,3481 @@
+db,trait,label,k,run,hits
+CTD,20002_1065,Hypertension,50,1,16
+CTD,20002_1065,Hypertension,50,2,9
+CTD,20002_1065,Hypertension,50,3,10
+CTD,20002_1065,Hypertension,50,4,13
+CTD,20002_1065,Hypertension,50,5,17
+CTD,20002_1065,Hypertension,50,6,11
+CTD,20002_1065,Hypertension,50,7,11
+CTD,20002_1065,Hypertension,50,8,11
+CTD,20002_1065,Hypertension,50,9,13
+CTD,20002_1065,Hypertension,50,10,8
+DisGeNET,20002_1065,Hypertension,50,1,35
+DisGeNET,20002_1065,Hypertension,50,2,34
+DisGeNET,20002_1065,Hypertension,50,3,28
+DisGeNET,20002_1065,Hypertension,50,4,32
+DisGeNET,20002_1065,Hypertension,50,5,43
+DisGeNET,20002_1065,Hypertension,50,6,34
+DisGeNET,20002_1065,Hypertension,50,7,34
+DisGeNET,20002_1065,Hypertension,50,8,34
+DisGeNET,20002_1065,Hypertension,50,9,35
+DisGeNET,20002_1065,Hypertension,50,10,32
+CTD,20002_1065,Hypertension,100,1,27
+CTD,20002_1065,Hypertension,100,2,26
+CTD,20002_1065,Hypertension,100,3,23
+CTD,20002_1065,Hypertension,100,4,23
+CTD,20002_1065,Hypertension,100,5,27
+CTD,20002_1065,Hypertension,100,6,23
+CTD,20002_1065,Hypertension,100,7,23
+CTD,20002_1065,Hypertension,100,8,21
+CTD,20002_1065,Hypertension,100,9,22
+CTD,20002_1065,Hypertension,100,10,24
+DisGeNET,20002_1065,Hypertension,100,1,71
+DisGeNET,20002_1065,Hypertension,100,2,68
+DisGeNET,20002_1065,Hypertension,100,3,63
+DisGeNET,20002_1065,Hypertension,100,4,59
+DisGeNET,20002_1065,Hypertension,100,5,78
+DisGeNET,20002_1065,Hypertension,100,6,61
+DisGeNET,20002_1065,Hypertension,100,7,65
+DisGeNET,20002_1065,Hypertension,100,8,64
+DisGeNET,20002_1065,Hypertension,100,9,64
+DisGeNET,20002_1065,Hypertension,100,10,67
+CTD,20002_1065,Hypertension,200,1,38
+CTD,20002_1065,Hypertension,200,2,42
+CTD,20002_1065,Hypertension,200,3,39
+CTD,20002_1065,Hypertension,200,4,40
+CTD,20002_1065,Hypertension,200,5,43
+CTD,20002_1065,Hypertension,200,6,37
+CTD,20002_1065,Hypertension,200,7,42
+CTD,20002_1065,Hypertension,200,8,37
+CTD,20002_1065,Hypertension,200,9,33
+CTD,20002_1065,Hypertension,200,10,38
+DisGeNET,20002_1065,Hypertension,200,1,130
+DisGeNET,20002_1065,Hypertension,200,2,126
+DisGeNET,20002_1065,Hypertension,200,3,127
+DisGeNET,20002_1065,Hypertension,200,4,124
+DisGeNET,20002_1065,Hypertension,200,5,142
+DisGeNET,20002_1065,Hypertension,200,6,127
+DisGeNET,20002_1065,Hypertension,200,7,130
+DisGeNET,20002_1065,Hypertension,200,8,131
+DisGeNET,20002_1065,Hypertension,200,9,121
+DisGeNET,20002_1065,Hypertension,200,10,125
+CTD,20002_1074,Angina,50,1,0
+CTD,20002_1074,Angina,50,2,2
+CTD,20002_1074,Angina,50,3,0
+CTD,20002_1074,Angina,50,4,0
+CTD,20002_1074,Angina,50,5,0
+CTD,20002_1074,Angina,50,6,1
+CTD,20002_1074,Angina,50,7,0
+CTD,20002_1074,Angina,50,8,2
+CTD,20002_1074,Angina,50,9,1
+CTD,20002_1074,Angina,50,10,0
+DisGeNET,20002_1074,Angina,50,1,4
+DisGeNET,20002_1074,Angina,50,2,4
+DisGeNET,20002_1074,Angina,50,3,4
+DisGeNET,20002_1074,Angina,50,4,4
+DisGeNET,20002_1074,Angina,50,5,3
+DisGeNET,20002_1074,Angina,50,6,6
+DisGeNET,20002_1074,Angina,50,7,4
+DisGeNET,20002_1074,Angina,50,8,5
+DisGeNET,20002_1074,Angina,50,9,6
+DisGeNET,20002_1074,Angina,50,10,6
+CTD,20002_1074,Angina,100,1,3
+CTD,20002_1074,Angina,100,2,4
+CTD,20002_1074,Angina,100,3,3
+CTD,20002_1074,Angina,100,4,3
+CTD,20002_1074,Angina,100,5,2
+CTD,20002_1074,Angina,100,6,3
+CTD,20002_1074,Angina,100,7,3
+CTD,20002_1074,Angina,100,8,4
+CTD,20002_1074,Angina,100,9,3
+CTD,20002_1074,Angina,100,10,3
+DisGeNET,20002_1074,Angina,100,1,14
+DisGeNET,20002_1074,Angina,100,2,14
+DisGeNET,20002_1074,Angina,100,3,15
+DisGeNET,20002_1074,Angina,100,4,17
+DisGeNET,20002_1074,Angina,100,5,12
+DisGeNET,20002_1074,Angina,100,6,20
+DisGeNET,20002_1074,Angina,100,7,16
+DisGeNET,20002_1074,Angina,100,8,18
+DisGeNET,20002_1074,Angina,100,9,19
+DisGeNET,20002_1074,Angina,100,10,12
+CTD,20002_1074,Angina,200,1,4
+CTD,20002_1074,Angina,200,2,5
+CTD,20002_1074,Angina,200,3,5
+CTD,20002_1074,Angina,200,4,5
+CTD,20002_1074,Angina,200,5,5
+CTD,20002_1074,Angina,200,6,4
+CTD,20002_1074,Angina,200,7,4
+CTD,20002_1074,Angina,200,8,5
+CTD,20002_1074,Angina,200,9,5
+CTD,20002_1074,Angina,200,10,5
+DisGeNET,20002_1074,Angina,200,1,26
+DisGeNET,20002_1074,Angina,200,2,32
+DisGeNET,20002_1074,Angina,200,3,28
+DisGeNET,20002_1074,Angina,200,4,27
+DisGeNET,20002_1074,Angina,200,5,24
+DisGeNET,20002_1074,Angina,200,6,35
+DisGeNET,20002_1074,Angina,200,7,26
+DisGeNET,20002_1074,Angina,200,8,29
+DisGeNET,20002_1074,Angina,200,9,32
+DisGeNET,20002_1074,Angina,200,10,23
+CTD,20002_1075,Heart attack/myocardial infarction,50,1,4
+CTD,20002_1075,Heart attack/myocardial infarction,50,2,9
+CTD,20002_1075,Heart attack/myocardial infarction,50,3,7
+CTD,20002_1075,Heart attack/myocardial infarction,50,4,6
+CTD,20002_1075,Heart attack/myocardial infarction,50,5,5
+CTD,20002_1075,Heart attack/myocardial infarction,50,6,5
+CTD,20002_1075,Heart attack/myocardial infarction,50,7,5
+CTD,20002_1075,Heart attack/myocardial infarction,50,8,7
+CTD,20002_1075,Heart attack/myocardial infarction,50,9,5
+CTD,20002_1075,Heart attack/myocardial infarction,50,10,7
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,1,33
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,2,35
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,3,31
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,4,30
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,5,33
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,6,31
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,7,30
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,8,31
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,9,31
+DisGeNET,20002_1075,Heart attack/myocardial infarction,50,10,35
+CTD,20002_1075,Heart attack/myocardial infarction,100,1,14
+CTD,20002_1075,Heart attack/myocardial infarction,100,2,19
+CTD,20002_1075,Heart attack/myocardial infarction,100,3,15
+CTD,20002_1075,Heart attack/myocardial infarction,100,4,15
+CTD,20002_1075,Heart attack/myocardial infarction,100,5,15
+CTD,20002_1075,Heart attack/myocardial infarction,100,6,14
+CTD,20002_1075,Heart attack/myocardial infarction,100,7,16
+CTD,20002_1075,Heart attack/myocardial infarction,100,8,14
+CTD,20002_1075,Heart attack/myocardial infarction,100,9,11
+CTD,20002_1075,Heart attack/myocardial infarction,100,10,19
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,1,66
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,2,73
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,3,64
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,4,66
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,5,68
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,6,70
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,7,66
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,8,67
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,9,65
+DisGeNET,20002_1075,Heart attack/myocardial infarction,100,10,73
+CTD,20002_1075,Heart attack/myocardial infarction,200,1,24
+CTD,20002_1075,Heart attack/myocardial infarction,200,2,25
+CTD,20002_1075,Heart attack/myocardial infarction,200,3,24
+CTD,20002_1075,Heart attack/myocardial infarction,200,4,23
+CTD,20002_1075,Heart attack/myocardial infarction,200,5,24
+CTD,20002_1075,Heart attack/myocardial infarction,200,6,21
+CTD,20002_1075,Heart attack/myocardial infarction,200,7,22
+CTD,20002_1075,Heart attack/myocardial infarction,200,8,23
+CTD,20002_1075,Heart attack/myocardial infarction,200,9,23
+CTD,20002_1075,Heart attack/myocardial infarction,200,10,24
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,1,129
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,2,135
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,3,132
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,4,128
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,5,133
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,6,132
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,7,131
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,8,125
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,9,131
+DisGeNET,20002_1075,Heart attack/myocardial infarction,200,10,135
+CTD,20002_1094,Deep venous thrombosis,50,1,1
+CTD,20002_1094,Deep venous thrombosis,50,2,1
+CTD,20002_1094,Deep venous thrombosis,50,3,2
+CTD,20002_1094,Deep venous thrombosis,50,4,1
+CTD,20002_1094,Deep venous thrombosis,50,5,2
+CTD,20002_1094,Deep venous thrombosis,50,6,1
+CTD,20002_1094,Deep venous thrombosis,50,7,2
+CTD,20002_1094,Deep venous thrombosis,50,8,2
+CTD,20002_1094,Deep venous thrombosis,50,9,1
+CTD,20002_1094,Deep venous thrombosis,50,10,2
+DisGeNET,20002_1094,Deep venous thrombosis,50,1,1
+DisGeNET,20002_1094,Deep venous thrombosis,50,2,1
+DisGeNET,20002_1094,Deep venous thrombosis,50,3,2
+DisGeNET,20002_1094,Deep venous thrombosis,50,4,1
+DisGeNET,20002_1094,Deep venous thrombosis,50,5,1
+DisGeNET,20002_1094,Deep venous thrombosis,50,6,3
+DisGeNET,20002_1094,Deep venous thrombosis,50,7,1
+DisGeNET,20002_1094,Deep venous thrombosis,50,8,0
+DisGeNET,20002_1094,Deep venous thrombosis,50,9,2
+DisGeNET,20002_1094,Deep venous thrombosis,50,10,1
+CTD,20002_1094,Deep venous thrombosis,100,1,6
+CTD,20002_1094,Deep venous thrombosis,100,2,2
+CTD,20002_1094,Deep venous thrombosis,100,3,4
+CTD,20002_1094,Deep venous thrombosis,100,4,2
+CTD,20002_1094,Deep venous thrombosis,100,5,2
+CTD,20002_1094,Deep venous thrombosis,100,6,2
+CTD,20002_1094,Deep venous thrombosis,100,7,4
+CTD,20002_1094,Deep venous thrombosis,100,8,2
+CTD,20002_1094,Deep venous thrombosis,100,9,4
+CTD,20002_1094,Deep venous thrombosis,100,10,2
+DisGeNET,20002_1094,Deep venous thrombosis,100,1,3
+DisGeNET,20002_1094,Deep venous thrombosis,100,2,2
+DisGeNET,20002_1094,Deep venous thrombosis,100,3,4
+DisGeNET,20002_1094,Deep venous thrombosis,100,4,2
+DisGeNET,20002_1094,Deep venous thrombosis,100,5,2
+DisGeNET,20002_1094,Deep venous thrombosis,100,6,3
+DisGeNET,20002_1094,Deep venous thrombosis,100,7,3
+DisGeNET,20002_1094,Deep venous thrombosis,100,8,1
+DisGeNET,20002_1094,Deep venous thrombosis,100,9,3
+DisGeNET,20002_1094,Deep venous thrombosis,100,10,1
+CTD,20002_1094,Deep venous thrombosis,200,1,9
+CTD,20002_1094,Deep venous thrombosis,200,2,9
+CTD,20002_1094,Deep venous thrombosis,200,3,11
+CTD,20002_1094,Deep venous thrombosis,200,4,10
+CTD,20002_1094,Deep venous thrombosis,200,5,5
+CTD,20002_1094,Deep venous thrombosis,200,6,8
+CTD,20002_1094,Deep venous thrombosis,200,7,7
+CTD,20002_1094,Deep venous thrombosis,200,8,5
+CTD,20002_1094,Deep venous thrombosis,200,9,8
+CTD,20002_1094,Deep venous thrombosis,200,10,3
+DisGeNET,20002_1094,Deep venous thrombosis,200,1,6
+DisGeNET,20002_1094,Deep venous thrombosis,200,2,4
+DisGeNET,20002_1094,Deep venous thrombosis,200,3,5
+DisGeNET,20002_1094,Deep venous thrombosis,200,4,4
+DisGeNET,20002_1094,Deep venous thrombosis,200,5,3
+DisGeNET,20002_1094,Deep venous thrombosis,200,6,5
+DisGeNET,20002_1094,Deep venous thrombosis,200,7,4
+DisGeNET,20002_1094,Deep venous thrombosis,200,8,2
+DisGeNET,20002_1094,Deep venous thrombosis,200,9,5
+DisGeNET,20002_1094,Deep venous thrombosis,200,10,1
+CTD,20002_1111,Asthma,50,1,8
+CTD,20002_1111,Asthma,50,2,9
+CTD,20002_1111,Asthma,50,3,6
+CTD,20002_1111,Asthma,50,4,9
+CTD,20002_1111,Asthma,50,5,9
+CTD,20002_1111,Asthma,50,6,6
+CTD,20002_1111,Asthma,50,7,9
+CTD,20002_1111,Asthma,50,8,10
+CTD,20002_1111,Asthma,50,9,12
+CTD,20002_1111,Asthma,50,10,12
+DisGeNET,20002_1111,Asthma,50,1,32
+DisGeNET,20002_1111,Asthma,50,2,33
+DisGeNET,20002_1111,Asthma,50,3,25
+DisGeNET,20002_1111,Asthma,50,4,34
+DisGeNET,20002_1111,Asthma,50,5,32
+DisGeNET,20002_1111,Asthma,50,6,34
+DisGeNET,20002_1111,Asthma,50,7,32
+DisGeNET,20002_1111,Asthma,50,8,36
+DisGeNET,20002_1111,Asthma,50,9,39
+DisGeNET,20002_1111,Asthma,50,10,36
+CTD,20002_1111,Asthma,100,1,19
+CTD,20002_1111,Asthma,100,2,18
+CTD,20002_1111,Asthma,100,3,14
+CTD,20002_1111,Asthma,100,4,17
+CTD,20002_1111,Asthma,100,5,19
+CTD,20002_1111,Asthma,100,6,18
+CTD,20002_1111,Asthma,100,7,19
+CTD,20002_1111,Asthma,100,8,18
+CTD,20002_1111,Asthma,100,9,23
+CTD,20002_1111,Asthma,100,10,22
+DisGeNET,20002_1111,Asthma,100,1,72
+DisGeNET,20002_1111,Asthma,100,2,75
+DisGeNET,20002_1111,Asthma,100,3,58
+DisGeNET,20002_1111,Asthma,100,4,76
+DisGeNET,20002_1111,Asthma,100,5,73
+DisGeNET,20002_1111,Asthma,100,6,71
+DisGeNET,20002_1111,Asthma,100,7,71
+DisGeNET,20002_1111,Asthma,100,8,70
+DisGeNET,20002_1111,Asthma,100,9,80
+DisGeNET,20002_1111,Asthma,100,10,78
+CTD,20002_1111,Asthma,200,1,25
+CTD,20002_1111,Asthma,200,2,24
+CTD,20002_1111,Asthma,200,3,22
+CTD,20002_1111,Asthma,200,4,21
+CTD,20002_1111,Asthma,200,5,25
+CTD,20002_1111,Asthma,200,6,23
+CTD,20002_1111,Asthma,200,7,23
+CTD,20002_1111,Asthma,200,8,22
+CTD,20002_1111,Asthma,200,9,27
+CTD,20002_1111,Asthma,200,10,28
+DisGeNET,20002_1111,Asthma,200,1,144
+DisGeNET,20002_1111,Asthma,200,2,150
+DisGeNET,20002_1111,Asthma,200,3,124
+DisGeNET,20002_1111,Asthma,200,4,154
+DisGeNET,20002_1111,Asthma,200,5,145
+DisGeNET,20002_1111,Asthma,200,6,143
+DisGeNET,20002_1111,Asthma,200,7,145
+DisGeNET,20002_1111,Asthma,200,8,152
+DisGeNET,20002_1111,Asthma,200,9,156
+DisGeNET,20002_1111,Asthma,200,10,158
+CTD,20002_1226,Hypothyroidism/myxoedema,50,1,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,2,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,3,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,4,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,5,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,6,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,7,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,8,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,9,0
+CTD,20002_1226,Hypothyroidism/myxoedema,50,10,0
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,1,13
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,2,16
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,3,9
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,4,13
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,5,12
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,6,12
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,7,15
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,8,11
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,9,11
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,50,10,14
+CTD,20002_1226,Hypothyroidism/myxoedema,100,1,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,2,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,3,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,4,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,5,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,6,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,7,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,8,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,9,0
+CTD,20002_1226,Hypothyroidism/myxoedema,100,10,0
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,1,26
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,2,27
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,3,14
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,4,28
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,5,22
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,6,24
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,7,20
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,8,21
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,9,23
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,100,10,26
+CTD,20002_1226,Hypothyroidism/myxoedema,200,1,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,2,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,3,1
+CTD,20002_1226,Hypothyroidism/myxoedema,200,4,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,5,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,6,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,7,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,8,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,9,0
+CTD,20002_1226,Hypothyroidism/myxoedema,200,10,0
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,1,43
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,2,50
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,3,35
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,4,47
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,5,46
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,6,41
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,7,45
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,8,42
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,9,41
+DisGeNET,20002_1226,Hypothyroidism/myxoedema,200,10,44
+CTD,20002_1265,Migraine.1,50,1,2
+CTD,20002_1265,Migraine.1,50,2,2
+CTD,20002_1265,Migraine.1,50,3,3
+CTD,20002_1265,Migraine.1,50,4,2
+CTD,20002_1265,Migraine.1,50,5,3
+CTD,20002_1265,Migraine.1,50,6,2
+CTD,20002_1265,Migraine.1,50,7,1
+CTD,20002_1265,Migraine.1,50,8,3
+CTD,20002_1265,Migraine.1,50,9,3
+CTD,20002_1265,Migraine.1,50,10,2
+DisGeNET,20002_1265,Migraine.1,50,1,14
+DisGeNET,20002_1265,Migraine.1,50,2,13
+DisGeNET,20002_1265,Migraine.1,50,3,12
+DisGeNET,20002_1265,Migraine.1,50,4,10
+DisGeNET,20002_1265,Migraine.1,50,5,12
+DisGeNET,20002_1265,Migraine.1,50,6,18
+DisGeNET,20002_1265,Migraine.1,50,7,12
+DisGeNET,20002_1265,Migraine.1,50,8,10
+DisGeNET,20002_1265,Migraine.1,50,9,14
+DisGeNET,20002_1265,Migraine.1,50,10,12
+CTD,20002_1265,Migraine.1,100,1,3
+CTD,20002_1265,Migraine.1,100,2,3
+CTD,20002_1265,Migraine.1,100,3,5
+CTD,20002_1265,Migraine.1,100,4,3
+CTD,20002_1265,Migraine.1,100,5,4
+CTD,20002_1265,Migraine.1,100,6,3
+CTD,20002_1265,Migraine.1,100,7,2
+CTD,20002_1265,Migraine.1,100,8,4
+CTD,20002_1265,Migraine.1,100,9,4
+CTD,20002_1265,Migraine.1,100,10,3
+DisGeNET,20002_1265,Migraine.1,100,1,28
+DisGeNET,20002_1265,Migraine.1,100,2,26
+DisGeNET,20002_1265,Migraine.1,100,3,25
+DisGeNET,20002_1265,Migraine.1,100,4,23
+DisGeNET,20002_1265,Migraine.1,100,5,27
+DisGeNET,20002_1265,Migraine.1,100,6,30
+DisGeNET,20002_1265,Migraine.1,100,7,20
+DisGeNET,20002_1265,Migraine.1,100,8,23
+DisGeNET,20002_1265,Migraine.1,100,9,27
+DisGeNET,20002_1265,Migraine.1,100,10,29
+CTD,20002_1265,Migraine.1,200,1,4
+CTD,20002_1265,Migraine.1,200,2,4
+CTD,20002_1265,Migraine.1,200,3,6
+CTD,20002_1265,Migraine.1,200,4,4
+CTD,20002_1265,Migraine.1,200,5,5
+CTD,20002_1265,Migraine.1,200,6,3
+CTD,20002_1265,Migraine.1,200,7,3
+CTD,20002_1265,Migraine.1,200,8,4
+CTD,20002_1265,Migraine.1,200,9,4
+CTD,20002_1265,Migraine.1,200,10,4
+DisGeNET,20002_1265,Migraine.1,200,1,42
+DisGeNET,20002_1265,Migraine.1,200,2,42
+DisGeNET,20002_1265,Migraine.1,200,3,39
+DisGeNET,20002_1265,Migraine.1,200,4,36
+DisGeNET,20002_1265,Migraine.1,200,5,43
+DisGeNET,20002_1265,Migraine.1,200,6,43
+DisGeNET,20002_1265,Migraine.1,200,7,37
+DisGeNET,20002_1265,Migraine.1,200,8,40
+DisGeNET,20002_1265,Migraine.1,200,9,38
+DisGeNET,20002_1265,Migraine.1,200,10,42
+CTD,20002_1309,Osteoporosis,50,1,3
+CTD,20002_1309,Osteoporosis,50,2,2
+CTD,20002_1309,Osteoporosis,50,3,5
+CTD,20002_1309,Osteoporosis,50,4,5
+CTD,20002_1309,Osteoporosis,50,5,1
+CTD,20002_1309,Osteoporosis,50,6,4
+CTD,20002_1309,Osteoporosis,50,7,2
+CTD,20002_1309,Osteoporosis,50,8,3
+CTD,20002_1309,Osteoporosis,50,9,3
+CTD,20002_1309,Osteoporosis,50,10,4
+DisGeNET,20002_1309,Osteoporosis,50,1,27
+DisGeNET,20002_1309,Osteoporosis,50,2,20
+DisGeNET,20002_1309,Osteoporosis,50,3,23
+DisGeNET,20002_1309,Osteoporosis,50,4,27
+DisGeNET,20002_1309,Osteoporosis,50,5,20
+DisGeNET,20002_1309,Osteoporosis,50,6,19
+DisGeNET,20002_1309,Osteoporosis,50,7,26
+DisGeNET,20002_1309,Osteoporosis,50,8,17
+DisGeNET,20002_1309,Osteoporosis,50,9,21
+DisGeNET,20002_1309,Osteoporosis,50,10,19
+CTD,20002_1309,Osteoporosis,100,1,6
+CTD,20002_1309,Osteoporosis,100,2,8
+CTD,20002_1309,Osteoporosis,100,3,10
+CTD,20002_1309,Osteoporosis,100,4,9
+CTD,20002_1309,Osteoporosis,100,5,7
+CTD,20002_1309,Osteoporosis,100,6,9
+CTD,20002_1309,Osteoporosis,100,7,8
+CTD,20002_1309,Osteoporosis,100,8,7
+CTD,20002_1309,Osteoporosis,100,9,8
+CTD,20002_1309,Osteoporosis,100,10,5
+DisGeNET,20002_1309,Osteoporosis,100,1,56
+DisGeNET,20002_1309,Osteoporosis,100,2,50
+DisGeNET,20002_1309,Osteoporosis,100,3,49
+DisGeNET,20002_1309,Osteoporosis,100,4,54
+DisGeNET,20002_1309,Osteoporosis,100,5,50
+DisGeNET,20002_1309,Osteoporosis,100,6,49
+DisGeNET,20002_1309,Osteoporosis,100,7,51
+DisGeNET,20002_1309,Osteoporosis,100,8,47
+DisGeNET,20002_1309,Osteoporosis,100,9,48
+DisGeNET,20002_1309,Osteoporosis,100,10,38
+CTD,20002_1309,Osteoporosis,200,1,7
+CTD,20002_1309,Osteoporosis,200,2,11
+CTD,20002_1309,Osteoporosis,200,3,12
+CTD,20002_1309,Osteoporosis,200,4,10
+CTD,20002_1309,Osteoporosis,200,5,11
+CTD,20002_1309,Osteoporosis,200,6,13
+CTD,20002_1309,Osteoporosis,200,7,10
+CTD,20002_1309,Osteoporosis,200,8,11
+CTD,20002_1309,Osteoporosis,200,9,11
+CTD,20002_1309,Osteoporosis,200,10,9
+DisGeNET,20002_1309,Osteoporosis,200,1,99
+DisGeNET,20002_1309,Osteoporosis,200,2,100
+DisGeNET,20002_1309,Osteoporosis,200,3,87
+DisGeNET,20002_1309,Osteoporosis,200,4,92
+DisGeNET,20002_1309,Osteoporosis,200,5,89
+DisGeNET,20002_1309,Osteoporosis,200,6,93
+DisGeNET,20002_1309,Osteoporosis,200,7,91
+DisGeNET,20002_1309,Osteoporosis,200,8,90
+DisGeNET,20002_1309,Osteoporosis,200,9,90
+DisGeNET,20002_1309,Osteoporosis,200,10,84
+CTD,20002_1387,Hayfever/allergic rhinitis,50,1,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,2,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,3,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,4,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,5,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,6,0
+CTD,20002_1387,Hayfever/allergic rhinitis,50,7,2
+CTD,20002_1387,Hayfever/allergic rhinitis,50,8,1
+CTD,20002_1387,Hayfever/allergic rhinitis,50,9,2
+CTD,20002_1387,Hayfever/allergic rhinitis,50,10,2
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,1,2
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,2,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,3,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,4,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,5,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,6,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,7,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,8,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,9,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,50,10,0
+CTD,20002_1387,Hayfever/allergic rhinitis,100,1,2
+CTD,20002_1387,Hayfever/allergic rhinitis,100,2,2
+CTD,20002_1387,Hayfever/allergic rhinitis,100,3,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,4,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,5,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,6,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,7,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,8,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,9,3
+CTD,20002_1387,Hayfever/allergic rhinitis,100,10,3
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,1,2
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,2,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,3,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,4,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,5,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,6,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,7,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,8,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,9,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,100,10,0
+CTD,20002_1387,Hayfever/allergic rhinitis,200,1,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,2,3
+CTD,20002_1387,Hayfever/allergic rhinitis,200,3,3
+CTD,20002_1387,Hayfever/allergic rhinitis,200,4,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,5,3
+CTD,20002_1387,Hayfever/allergic rhinitis,200,6,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,7,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,8,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,9,4
+CTD,20002_1387,Hayfever/allergic rhinitis,200,10,4
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,1,2
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,2,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,3,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,4,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,5,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,6,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,7,1
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,8,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,9,0
+DisGeNET,20002_1387,Hayfever/allergic rhinitis,200,10,2
+CTD,20002_1452,Eczema/dermatitis,50,1,8
+CTD,20002_1452,Eczema/dermatitis,50,2,14
+CTD,20002_1452,Eczema/dermatitis,50,3,11
+CTD,20002_1452,Eczema/dermatitis,50,4,11
+CTD,20002_1452,Eczema/dermatitis,50,5,11
+CTD,20002_1452,Eczema/dermatitis,50,6,10
+CTD,20002_1452,Eczema/dermatitis,50,7,16
+CTD,20002_1452,Eczema/dermatitis,50,8,10
+CTD,20002_1452,Eczema/dermatitis,50,9,14
+CTD,20002_1452,Eczema/dermatitis,50,10,15
+DisGeNET,20002_1452,Eczema/dermatitis,50,1,16
+DisGeNET,20002_1452,Eczema/dermatitis,50,2,20
+DisGeNET,20002_1452,Eczema/dermatitis,50,3,19
+DisGeNET,20002_1452,Eczema/dermatitis,50,4,19
+DisGeNET,20002_1452,Eczema/dermatitis,50,5,12
+DisGeNET,20002_1452,Eczema/dermatitis,50,6,15
+DisGeNET,20002_1452,Eczema/dermatitis,50,7,23
+DisGeNET,20002_1452,Eczema/dermatitis,50,8,19
+DisGeNET,20002_1452,Eczema/dermatitis,50,9,18
+DisGeNET,20002_1452,Eczema/dermatitis,50,10,18
+CTD,20002_1452,Eczema/dermatitis,100,1,26
+CTD,20002_1452,Eczema/dermatitis,100,2,27
+CTD,20002_1452,Eczema/dermatitis,100,3,27
+CTD,20002_1452,Eczema/dermatitis,100,4,31
+CTD,20002_1452,Eczema/dermatitis,100,5,28
+CTD,20002_1452,Eczema/dermatitis,100,6,29
+CTD,20002_1452,Eczema/dermatitis,100,7,33
+CTD,20002_1452,Eczema/dermatitis,100,8,25
+CTD,20002_1452,Eczema/dermatitis,100,9,28
+CTD,20002_1452,Eczema/dermatitis,100,10,27
+DisGeNET,20002_1452,Eczema/dermatitis,100,1,48
+DisGeNET,20002_1452,Eczema/dermatitis,100,2,54
+DisGeNET,20002_1452,Eczema/dermatitis,100,3,50
+DisGeNET,20002_1452,Eczema/dermatitis,100,4,51
+DisGeNET,20002_1452,Eczema/dermatitis,100,5,45
+DisGeNET,20002_1452,Eczema/dermatitis,100,6,48
+DisGeNET,20002_1452,Eczema/dermatitis,100,7,56
+DisGeNET,20002_1452,Eczema/dermatitis,100,8,57
+DisGeNET,20002_1452,Eczema/dermatitis,100,9,48
+DisGeNET,20002_1452,Eczema/dermatitis,100,10,48
+CTD,20002_1452,Eczema/dermatitis,200,1,46
+CTD,20002_1452,Eczema/dermatitis,200,2,47
+CTD,20002_1452,Eczema/dermatitis,200,3,45
+CTD,20002_1452,Eczema/dermatitis,200,4,48
+CTD,20002_1452,Eczema/dermatitis,200,5,48
+CTD,20002_1452,Eczema/dermatitis,200,6,47
+CTD,20002_1452,Eczema/dermatitis,200,7,48
+CTD,20002_1452,Eczema/dermatitis,200,8,45
+CTD,20002_1452,Eczema/dermatitis,200,9,48
+CTD,20002_1452,Eczema/dermatitis,200,10,43
+DisGeNET,20002_1452,Eczema/dermatitis,200,1,94
+DisGeNET,20002_1452,Eczema/dermatitis,200,2,97
+DisGeNET,20002_1452,Eczema/dermatitis,200,3,90
+DisGeNET,20002_1452,Eczema/dermatitis,200,4,95
+DisGeNET,20002_1452,Eczema/dermatitis,200,5,86
+DisGeNET,20002_1452,Eczema/dermatitis,200,6,96
+DisGeNET,20002_1452,Eczema/dermatitis,200,7,103
+DisGeNET,20002_1452,Eczema/dermatitis,200,8,100
+DisGeNET,20002_1452,Eczema/dermatitis,200,9,94
+DisGeNET,20002_1452,Eczema/dermatitis,200,10,90
+CTD,20002_1466,Gout,50,1,0
+CTD,20002_1466,Gout,50,2,1
+CTD,20002_1466,Gout,50,3,2
+CTD,20002_1466,Gout,50,4,1
+CTD,20002_1466,Gout,50,5,1
+CTD,20002_1466,Gout,50,6,1
+CTD,20002_1466,Gout,50,7,0
+CTD,20002_1466,Gout,50,8,3
+CTD,20002_1466,Gout,50,9,0
+CTD,20002_1466,Gout,50,10,1
+DisGeNET,20002_1466,Gout,50,1,9
+DisGeNET,20002_1466,Gout,50,2,14
+DisGeNET,20002_1466,Gout,50,3,13
+DisGeNET,20002_1466,Gout,50,4,10
+DisGeNET,20002_1466,Gout,50,5,8
+DisGeNET,20002_1466,Gout,50,6,12
+DisGeNET,20002_1466,Gout,50,7,9
+DisGeNET,20002_1466,Gout,50,8,13
+DisGeNET,20002_1466,Gout,50,9,6
+DisGeNET,20002_1466,Gout,50,10,12
+CTD,20002_1466,Gout,100,1,2
+CTD,20002_1466,Gout,100,2,3
+CTD,20002_1466,Gout,100,3,4
+CTD,20002_1466,Gout,100,4,2
+CTD,20002_1466,Gout,100,5,3
+CTD,20002_1466,Gout,100,6,2
+CTD,20002_1466,Gout,100,7,2
+CTD,20002_1466,Gout,100,8,5
+CTD,20002_1466,Gout,100,9,1
+CTD,20002_1466,Gout,100,10,2
+DisGeNET,20002_1466,Gout,100,1,14
+DisGeNET,20002_1466,Gout,100,2,20
+DisGeNET,20002_1466,Gout,100,3,22
+DisGeNET,20002_1466,Gout,100,4,14
+DisGeNET,20002_1466,Gout,100,5,13
+DisGeNET,20002_1466,Gout,100,6,15
+DisGeNET,20002_1466,Gout,100,7,12
+DisGeNET,20002_1466,Gout,100,8,18
+DisGeNET,20002_1466,Gout,100,9,9
+DisGeNET,20002_1466,Gout,100,10,20
+CTD,20002_1466,Gout,200,1,3
+CTD,20002_1466,Gout,200,2,4
+CTD,20002_1466,Gout,200,3,5
+CTD,20002_1466,Gout,200,4,3
+CTD,20002_1466,Gout,200,5,3
+CTD,20002_1466,Gout,200,6,3
+CTD,20002_1466,Gout,200,7,4
+CTD,20002_1466,Gout,200,8,6
+CTD,20002_1466,Gout,200,9,2
+CTD,20002_1466,Gout,200,10,3
+DisGeNET,20002_1466,Gout,200,1,20
+DisGeNET,20002_1466,Gout,200,2,31
+DisGeNET,20002_1466,Gout,200,3,29
+DisGeNET,20002_1466,Gout,200,4,18
+DisGeNET,20002_1466,Gout,200,5,18
+DisGeNET,20002_1466,Gout,200,6,21
+DisGeNET,20002_1466,Gout,200,7,18
+DisGeNET,20002_1466,Gout,200,8,25
+DisGeNET,20002_1466,Gout,200,9,14
+DisGeNET,20002_1466,Gout,200,10,25
+CTD,20002_1473,High cholesterol,50,1,6
+CTD,20002_1473,High cholesterol,50,2,4
+CTD,20002_1473,High cholesterol,50,3,2
+CTD,20002_1473,High cholesterol,50,4,3
+CTD,20002_1473,High cholesterol,50,5,3
+CTD,20002_1473,High cholesterol,50,6,4
+CTD,20002_1473,High cholesterol,50,7,5
+CTD,20002_1473,High cholesterol,50,8,4
+CTD,20002_1473,High cholesterol,50,9,4
+CTD,20002_1473,High cholesterol,50,10,6
+DisGeNET,20002_1473,High cholesterol,50,1,0
+DisGeNET,20002_1473,High cholesterol,50,2,0
+DisGeNET,20002_1473,High cholesterol,50,3,0
+DisGeNET,20002_1473,High cholesterol,50,4,0
+DisGeNET,20002_1473,High cholesterol,50,5,0
+DisGeNET,20002_1473,High cholesterol,50,6,0
+DisGeNET,20002_1473,High cholesterol,50,7,0
+DisGeNET,20002_1473,High cholesterol,50,8,0
+DisGeNET,20002_1473,High cholesterol,50,9,0
+DisGeNET,20002_1473,High cholesterol,50,10,0
+CTD,20002_1473,High cholesterol,100,1,11
+CTD,20002_1473,High cholesterol,100,2,5
+CTD,20002_1473,High cholesterol,100,3,4
+CTD,20002_1473,High cholesterol,100,4,5
+CTD,20002_1473,High cholesterol,100,5,3
+CTD,20002_1473,High cholesterol,100,6,7
+CTD,20002_1473,High cholesterol,100,7,9
+CTD,20002_1473,High cholesterol,100,8,5
+CTD,20002_1473,High cholesterol,100,9,8
+CTD,20002_1473,High cholesterol,100,10,9
+DisGeNET,20002_1473,High cholesterol,100,1,0
+DisGeNET,20002_1473,High cholesterol,100,2,0
+DisGeNET,20002_1473,High cholesterol,100,3,0
+DisGeNET,20002_1473,High cholesterol,100,4,0
+DisGeNET,20002_1473,High cholesterol,100,5,0
+DisGeNET,20002_1473,High cholesterol,100,6,0
+DisGeNET,20002_1473,High cholesterol,100,7,0
+DisGeNET,20002_1473,High cholesterol,100,8,0
+DisGeNET,20002_1473,High cholesterol,100,9,0
+DisGeNET,20002_1473,High cholesterol,100,10,0
+CTD,20002_1473,High cholesterol,200,1,13
+CTD,20002_1473,High cholesterol,200,2,9
+CTD,20002_1473,High cholesterol,200,3,9
+CTD,20002_1473,High cholesterol,200,4,8
+CTD,20002_1473,High cholesterol,200,5,9
+CTD,20002_1473,High cholesterol,200,6,9
+CTD,20002_1473,High cholesterol,200,7,14
+CTD,20002_1473,High cholesterol,200,8,9
+CTD,20002_1473,High cholesterol,200,9,10
+CTD,20002_1473,High cholesterol,200,10,12
+DisGeNET,20002_1473,High cholesterol,200,1,0
+DisGeNET,20002_1473,High cholesterol,200,2,0
+DisGeNET,20002_1473,High cholesterol,200,3,0
+DisGeNET,20002_1473,High cholesterol,200,4,0
+DisGeNET,20002_1473,High cholesterol,200,5,0
+DisGeNET,20002_1473,High cholesterol,200,6,0
+DisGeNET,20002_1473,High cholesterol,200,7,0
+DisGeNET,20002_1473,High cholesterol,200,8,0
+DisGeNET,20002_1473,High cholesterol,200,9,0
+DisGeNET,20002_1473,High cholesterol,200,10,0
+CTD,B37,Candidiasis,50,1,0
+CTD,B37,Candidiasis,50,2,0
+CTD,B37,Candidiasis,50,3,0
+CTD,B37,Candidiasis,50,4,0
+CTD,B37,Candidiasis,50,5,0
+CTD,B37,Candidiasis,50,6,0
+CTD,B37,Candidiasis,50,7,0
+CTD,B37,Candidiasis,50,8,0
+CTD,B37,Candidiasis,50,9,0
+CTD,B37,Candidiasis,50,10,0
+DisGeNET,B37,Candidiasis,50,1,2
+DisGeNET,B37,Candidiasis,50,2,4
+DisGeNET,B37,Candidiasis,50,3,2
+DisGeNET,B37,Candidiasis,50,4,1
+DisGeNET,B37,Candidiasis,50,5,4
+DisGeNET,B37,Candidiasis,50,6,2
+DisGeNET,B37,Candidiasis,50,7,1
+DisGeNET,B37,Candidiasis,50,8,1
+DisGeNET,B37,Candidiasis,50,9,0
+DisGeNET,B37,Candidiasis,50,10,3
+CTD,B37,Candidiasis,100,1,0
+CTD,B37,Candidiasis,100,2,0
+CTD,B37,Candidiasis,100,3,0
+CTD,B37,Candidiasis,100,4,0
+CTD,B37,Candidiasis,100,5,0
+CTD,B37,Candidiasis,100,6,0
+CTD,B37,Candidiasis,100,7,0
+CTD,B37,Candidiasis,100,8,0
+CTD,B37,Candidiasis,100,9,0
+CTD,B37,Candidiasis,100,10,0
+DisGeNET,B37,Candidiasis,100,1,9
+DisGeNET,B37,Candidiasis,100,2,9
+DisGeNET,B37,Candidiasis,100,3,8
+DisGeNET,B37,Candidiasis,100,4,9
+DisGeNET,B37,Candidiasis,100,5,8
+DisGeNET,B37,Candidiasis,100,6,8
+DisGeNET,B37,Candidiasis,100,7,8
+DisGeNET,B37,Candidiasis,100,8,6
+DisGeNET,B37,Candidiasis,100,9,8
+DisGeNET,B37,Candidiasis,100,10,8
+CTD,B37,Candidiasis,200,1,1
+CTD,B37,Candidiasis,200,2,1
+CTD,B37,Candidiasis,200,3,1
+CTD,B37,Candidiasis,200,4,0
+CTD,B37,Candidiasis,200,5,1
+CTD,B37,Candidiasis,200,6,1
+CTD,B37,Candidiasis,200,7,1
+CTD,B37,Candidiasis,200,8,1
+CTD,B37,Candidiasis,200,9,1
+CTD,B37,Candidiasis,200,10,1
+DisGeNET,B37,Candidiasis,200,1,14
+DisGeNET,B37,Candidiasis,200,2,15
+DisGeNET,B37,Candidiasis,200,3,15
+DisGeNET,B37,Candidiasis,200,4,11
+DisGeNET,B37,Candidiasis,200,5,14
+DisGeNET,B37,Candidiasis,200,6,14
+DisGeNET,B37,Candidiasis,200,7,14
+DisGeNET,B37,Candidiasis,200,8,10
+DisGeNET,B37,Candidiasis,200,9,14
+DisGeNET,B37,Candidiasis,200,10,15
+CTD,C45,Mesothelioma,50,1,3
+CTD,C45,Mesothelioma,50,2,3
+CTD,C45,Mesothelioma,50,3,4
+CTD,C45,Mesothelioma,50,4,1
+CTD,C45,Mesothelioma,50,5,2
+CTD,C45,Mesothelioma,50,6,3
+CTD,C45,Mesothelioma,50,7,2
+CTD,C45,Mesothelioma,50,8,0
+CTD,C45,Mesothelioma,50,9,1
+CTD,C45,Mesothelioma,50,10,3
+DisGeNET,C45,Mesothelioma,50,1,5
+DisGeNET,C45,Mesothelioma,50,2,6
+DisGeNET,C45,Mesothelioma,50,3,7
+DisGeNET,C45,Mesothelioma,50,4,7
+DisGeNET,C45,Mesothelioma,50,5,8
+DisGeNET,C45,Mesothelioma,50,6,9
+DisGeNET,C45,Mesothelioma,50,7,10
+DisGeNET,C45,Mesothelioma,50,8,3
+DisGeNET,C45,Mesothelioma,50,9,6
+DisGeNET,C45,Mesothelioma,50,10,6
+CTD,C45,Mesothelioma,100,1,9
+CTD,C45,Mesothelioma,100,2,10
+CTD,C45,Mesothelioma,100,3,10
+CTD,C45,Mesothelioma,100,4,9
+CTD,C45,Mesothelioma,100,5,7
+CTD,C45,Mesothelioma,100,6,13
+CTD,C45,Mesothelioma,100,7,11
+CTD,C45,Mesothelioma,100,8,5
+CTD,C45,Mesothelioma,100,9,11
+CTD,C45,Mesothelioma,100,10,13
+DisGeNET,C45,Mesothelioma,100,1,17
+DisGeNET,C45,Mesothelioma,100,2,28
+DisGeNET,C45,Mesothelioma,100,3,26
+DisGeNET,C45,Mesothelioma,100,4,33
+DisGeNET,C45,Mesothelioma,100,5,21
+DisGeNET,C45,Mesothelioma,100,6,34
+DisGeNET,C45,Mesothelioma,100,7,35
+DisGeNET,C45,Mesothelioma,100,8,13
+DisGeNET,C45,Mesothelioma,100,9,30
+DisGeNET,C45,Mesothelioma,100,10,29
+CTD,C45,Mesothelioma,200,1,16
+CTD,C45,Mesothelioma,200,2,18
+CTD,C45,Mesothelioma,200,3,20
+CTD,C45,Mesothelioma,200,4,20
+CTD,C45,Mesothelioma,200,5,13
+CTD,C45,Mesothelioma,200,6,22
+CTD,C45,Mesothelioma,200,7,19
+CTD,C45,Mesothelioma,200,8,10
+CTD,C45,Mesothelioma,200,9,21
+CTD,C45,Mesothelioma,200,10,19
+DisGeNET,C45,Mesothelioma,200,1,48
+DisGeNET,C45,Mesothelioma,200,2,54
+DisGeNET,C45,Mesothelioma,200,3,57
+DisGeNET,C45,Mesothelioma,200,4,62
+DisGeNET,C45,Mesothelioma,200,5,52
+DisGeNET,C45,Mesothelioma,200,6,63
+DisGeNET,C45,Mesothelioma,200,7,63
+DisGeNET,C45,Mesothelioma,200,8,32
+DisGeNET,C45,Mesothelioma,200,9,59
+DisGeNET,C45,Mesothelioma,200,10,62
+CTD,C81,Hodgkin's disease,50,1,0
+CTD,C81,Hodgkin's disease,50,2,0
+CTD,C81,Hodgkin's disease,50,3,0
+CTD,C81,Hodgkin's disease,50,4,0
+CTD,C81,Hodgkin's disease,50,5,0
+CTD,C81,Hodgkin's disease,50,6,0
+CTD,C81,Hodgkin's disease,50,7,0
+CTD,C81,Hodgkin's disease,50,8,0
+CTD,C81,Hodgkin's disease,50,9,0
+CTD,C81,Hodgkin's disease,50,10,0
+DisGeNET,C81,Hodgkin's disease,50,1,5
+DisGeNET,C81,Hodgkin's disease,50,2,4
+DisGeNET,C81,Hodgkin's disease,50,3,2
+DisGeNET,C81,Hodgkin's disease,50,4,5
+DisGeNET,C81,Hodgkin's disease,50,5,5
+DisGeNET,C81,Hodgkin's disease,50,6,2
+DisGeNET,C81,Hodgkin's disease,50,7,2
+DisGeNET,C81,Hodgkin's disease,50,8,6
+DisGeNET,C81,Hodgkin's disease,50,9,5
+DisGeNET,C81,Hodgkin's disease,50,10,3
+CTD,C81,Hodgkin's disease,100,1,0
+CTD,C81,Hodgkin's disease,100,2,0
+CTD,C81,Hodgkin's disease,100,3,0
+CTD,C81,Hodgkin's disease,100,4,0
+CTD,C81,Hodgkin's disease,100,5,0
+CTD,C81,Hodgkin's disease,100,6,0
+CTD,C81,Hodgkin's disease,100,7,0
+CTD,C81,Hodgkin's disease,100,8,0
+CTD,C81,Hodgkin's disease,100,9,0
+CTD,C81,Hodgkin's disease,100,10,0
+DisGeNET,C81,Hodgkin's disease,100,1,16
+DisGeNET,C81,Hodgkin's disease,100,2,13
+DisGeNET,C81,Hodgkin's disease,100,3,8
+DisGeNET,C81,Hodgkin's disease,100,4,10
+DisGeNET,C81,Hodgkin's disease,100,5,13
+DisGeNET,C81,Hodgkin's disease,100,6,9
+DisGeNET,C81,Hodgkin's disease,100,7,11
+DisGeNET,C81,Hodgkin's disease,100,8,13
+DisGeNET,C81,Hodgkin's disease,100,9,9
+DisGeNET,C81,Hodgkin's disease,100,10,10
+CTD,C81,Hodgkin's disease,200,1,0
+CTD,C81,Hodgkin's disease,200,2,0
+CTD,C81,Hodgkin's disease,200,3,1
+CTD,C81,Hodgkin's disease,200,4,0
+CTD,C81,Hodgkin's disease,200,5,0
+CTD,C81,Hodgkin's disease,200,6,0
+CTD,C81,Hodgkin's disease,200,7,0
+CTD,C81,Hodgkin's disease,200,8,2
+CTD,C81,Hodgkin's disease,200,9,0
+CTD,C81,Hodgkin's disease,200,10,1
+DisGeNET,C81,Hodgkin's disease,200,1,36
+DisGeNET,C81,Hodgkin's disease,200,2,41
+DisGeNET,C81,Hodgkin's disease,200,3,25
+DisGeNET,C81,Hodgkin's disease,200,4,21
+DisGeNET,C81,Hodgkin's disease,200,5,28
+DisGeNET,C81,Hodgkin's disease,200,6,18
+DisGeNET,C81,Hodgkin's disease,200,7,27
+DisGeNET,C81,Hodgkin's disease,200,8,39
+DisGeNET,C81,Hodgkin's disease,200,9,17
+DisGeNET,C81,Hodgkin's disease,200,10,32
+CTD,C91,Lymphoid leukaemia,50,1,2
+CTD,C91,Lymphoid leukaemia,50,2,1
+CTD,C91,Lymphoid leukaemia,50,3,0
+CTD,C91,Lymphoid leukaemia,50,4,2
+CTD,C91,Lymphoid leukaemia,50,5,0
+CTD,C91,Lymphoid leukaemia,50,6,0
+CTD,C91,Lymphoid leukaemia,50,7,1
+CTD,C91,Lymphoid leukaemia,50,8,1
+CTD,C91,Lymphoid leukaemia,50,9,3
+CTD,C91,Lymphoid leukaemia,50,10,0
+DisGeNET,C91,Lymphoid leukaemia,50,1,2
+DisGeNET,C91,Lymphoid leukaemia,50,2,1
+DisGeNET,C91,Lymphoid leukaemia,50,3,0
+DisGeNET,C91,Lymphoid leukaemia,50,4,2
+DisGeNET,C91,Lymphoid leukaemia,50,5,0
+DisGeNET,C91,Lymphoid leukaemia,50,6,1
+DisGeNET,C91,Lymphoid leukaemia,50,7,3
+DisGeNET,C91,Lymphoid leukaemia,50,8,1
+DisGeNET,C91,Lymphoid leukaemia,50,9,3
+DisGeNET,C91,Lymphoid leukaemia,50,10,0
+CTD,C91,Lymphoid leukaemia,100,1,2
+CTD,C91,Lymphoid leukaemia,100,2,1
+CTD,C91,Lymphoid leukaemia,100,3,0
+CTD,C91,Lymphoid leukaemia,100,4,2
+CTD,C91,Lymphoid leukaemia,100,5,0
+CTD,C91,Lymphoid leukaemia,100,6,0
+CTD,C91,Lymphoid leukaemia,100,7,1
+CTD,C91,Lymphoid leukaemia,100,8,1
+CTD,C91,Lymphoid leukaemia,100,9,3
+CTD,C91,Lymphoid leukaemia,100,10,0
+DisGeNET,C91,Lymphoid leukaemia,100,1,2
+DisGeNET,C91,Lymphoid leukaemia,100,2,1
+DisGeNET,C91,Lymphoid leukaemia,100,3,0
+DisGeNET,C91,Lymphoid leukaemia,100,4,2
+DisGeNET,C91,Lymphoid leukaemia,100,5,0
+DisGeNET,C91,Lymphoid leukaemia,100,6,1
+DisGeNET,C91,Lymphoid leukaemia,100,7,3
+DisGeNET,C91,Lymphoid leukaemia,100,8,1
+DisGeNET,C91,Lymphoid leukaemia,100,9,3
+DisGeNET,C91,Lymphoid leukaemia,100,10,0
+CTD,C91,Lymphoid leukaemia,200,1,3
+CTD,C91,Lymphoid leukaemia,200,2,1
+CTD,C91,Lymphoid leukaemia,200,3,0
+CTD,C91,Lymphoid leukaemia,200,4,2
+CTD,C91,Lymphoid leukaemia,200,5,0
+CTD,C91,Lymphoid leukaemia,200,6,0
+CTD,C91,Lymphoid leukaemia,200,7,1
+CTD,C91,Lymphoid leukaemia,200,8,1
+CTD,C91,Lymphoid leukaemia,200,9,3
+CTD,C91,Lymphoid leukaemia,200,10,0
+DisGeNET,C91,Lymphoid leukaemia,200,1,3
+DisGeNET,C91,Lymphoid leukaemia,200,2,1
+DisGeNET,C91,Lymphoid leukaemia,200,3,0
+DisGeNET,C91,Lymphoid leukaemia,200,4,2
+DisGeNET,C91,Lymphoid leukaemia,200,5,0
+DisGeNET,C91,Lymphoid leukaemia,200,6,1
+DisGeNET,C91,Lymphoid leukaemia,200,7,3
+DisGeNET,C91,Lymphoid leukaemia,200,8,1
+DisGeNET,C91,Lymphoid leukaemia,200,9,3
+DisGeNET,C91,Lymphoid leukaemia,200,10,0
+CTD,C92,Myeloid leukaemia,50,1,4
+CTD,C92,Myeloid leukaemia,50,2,0
+CTD,C92,Myeloid leukaemia,50,3,1
+CTD,C92,Myeloid leukaemia,50,4,2
+CTD,C92,Myeloid leukaemia,50,5,2
+CTD,C92,Myeloid leukaemia,50,6,2
+CTD,C92,Myeloid leukaemia,50,7,3
+CTD,C92,Myeloid leukaemia,50,8,2
+CTD,C92,Myeloid leukaemia,50,9,1
+CTD,C92,Myeloid leukaemia,50,10,5
+DisGeNET,C92,Myeloid leukaemia,50,1,6
+DisGeNET,C92,Myeloid leukaemia,50,2,2
+DisGeNET,C92,Myeloid leukaemia,50,3,2
+DisGeNET,C92,Myeloid leukaemia,50,4,2
+DisGeNET,C92,Myeloid leukaemia,50,5,2
+DisGeNET,C92,Myeloid leukaemia,50,6,3
+DisGeNET,C92,Myeloid leukaemia,50,7,2
+DisGeNET,C92,Myeloid leukaemia,50,8,3
+DisGeNET,C92,Myeloid leukaemia,50,9,2
+DisGeNET,C92,Myeloid leukaemia,50,10,4
+CTD,C92,Myeloid leukaemia,100,1,7
+CTD,C92,Myeloid leukaemia,100,2,3
+CTD,C92,Myeloid leukaemia,100,3,7
+CTD,C92,Myeloid leukaemia,100,4,7
+CTD,C92,Myeloid leukaemia,100,5,8
+CTD,C92,Myeloid leukaemia,100,6,7
+CTD,C92,Myeloid leukaemia,100,7,11
+CTD,C92,Myeloid leukaemia,100,8,8
+CTD,C92,Myeloid leukaemia,100,9,8
+CTD,C92,Myeloid leukaemia,100,10,12
+DisGeNET,C92,Myeloid leukaemia,100,1,15
+DisGeNET,C92,Myeloid leukaemia,100,2,6
+DisGeNET,C92,Myeloid leukaemia,100,3,13
+DisGeNET,C92,Myeloid leukaemia,100,4,21
+DisGeNET,C92,Myeloid leukaemia,100,5,16
+DisGeNET,C92,Myeloid leukaemia,100,6,14
+DisGeNET,C92,Myeloid leukaemia,100,7,20
+DisGeNET,C92,Myeloid leukaemia,100,8,20
+DisGeNET,C92,Myeloid leukaemia,100,9,15
+DisGeNET,C92,Myeloid leukaemia,100,10,21
+CTD,C92,Myeloid leukaemia,200,1,18
+CTD,C92,Myeloid leukaemia,200,2,10
+CTD,C92,Myeloid leukaemia,200,3,10
+CTD,C92,Myeloid leukaemia,200,4,12
+CTD,C92,Myeloid leukaemia,200,5,14
+CTD,C92,Myeloid leukaemia,200,6,14
+CTD,C92,Myeloid leukaemia,200,7,21
+CTD,C92,Myeloid leukaemia,200,8,19
+CTD,C92,Myeloid leukaemia,200,9,13
+CTD,C92,Myeloid leukaemia,200,10,20
+DisGeNET,C92,Myeloid leukaemia,200,1,35
+DisGeNET,C92,Myeloid leukaemia,200,2,20
+DisGeNET,C92,Myeloid leukaemia,200,3,23
+DisGeNET,C92,Myeloid leukaemia,200,4,34
+DisGeNET,C92,Myeloid leukaemia,200,5,30
+DisGeNET,C92,Myeloid leukaemia,200,6,35
+DisGeNET,C92,Myeloid leukaemia,200,7,37
+DisGeNET,C92,Myeloid leukaemia,200,8,35
+DisGeNET,C92,Myeloid leukaemia,200,9,29
+DisGeNET,C92,Myeloid leukaemia,200,10,37
+CTD,D25,Leiomyoma of uterus,50,1,2
+CTD,D25,Leiomyoma of uterus,50,2,0
+CTD,D25,Leiomyoma of uterus,50,3,1
+CTD,D25,Leiomyoma of uterus,50,4,0
+CTD,D25,Leiomyoma of uterus,50,5,0
+CTD,D25,Leiomyoma of uterus,50,6,0
+CTD,D25,Leiomyoma of uterus,50,7,2
+CTD,D25,Leiomyoma of uterus,50,8,1
+CTD,D25,Leiomyoma of uterus,50,9,1
+CTD,D25,Leiomyoma of uterus,50,10,0
+DisGeNET,D25,Leiomyoma of uterus,50,1,13
+DisGeNET,D25,Leiomyoma of uterus,50,2,15
+DisGeNET,D25,Leiomyoma of uterus,50,3,6
+DisGeNET,D25,Leiomyoma of uterus,50,4,16
+DisGeNET,D25,Leiomyoma of uterus,50,5,3
+DisGeNET,D25,Leiomyoma of uterus,50,6,11
+DisGeNET,D25,Leiomyoma of uterus,50,7,13
+DisGeNET,D25,Leiomyoma of uterus,50,8,14
+DisGeNET,D25,Leiomyoma of uterus,50,9,10
+DisGeNET,D25,Leiomyoma of uterus,50,10,6
+CTD,D25,Leiomyoma of uterus,100,1,3
+CTD,D25,Leiomyoma of uterus,100,2,2
+CTD,D25,Leiomyoma of uterus,100,3,2
+CTD,D25,Leiomyoma of uterus,100,4,2
+CTD,D25,Leiomyoma of uterus,100,5,2
+CTD,D25,Leiomyoma of uterus,100,6,2
+CTD,D25,Leiomyoma of uterus,100,7,2
+CTD,D25,Leiomyoma of uterus,100,8,3
+CTD,D25,Leiomyoma of uterus,100,9,3
+CTD,D25,Leiomyoma of uterus,100,10,2
+DisGeNET,D25,Leiomyoma of uterus,100,1,33
+DisGeNET,D25,Leiomyoma of uterus,100,2,33
+DisGeNET,D25,Leiomyoma of uterus,100,3,25
+DisGeNET,D25,Leiomyoma of uterus,100,4,38
+DisGeNET,D25,Leiomyoma of uterus,100,5,20
+DisGeNET,D25,Leiomyoma of uterus,100,6,31
+DisGeNET,D25,Leiomyoma of uterus,100,7,33
+DisGeNET,D25,Leiomyoma of uterus,100,8,35
+DisGeNET,D25,Leiomyoma of uterus,100,9,36
+DisGeNET,D25,Leiomyoma of uterus,100,10,29
+CTD,D25,Leiomyoma of uterus,200,1,3
+CTD,D25,Leiomyoma of uterus,200,2,3
+CTD,D25,Leiomyoma of uterus,200,3,3
+CTD,D25,Leiomyoma of uterus,200,4,3
+CTD,D25,Leiomyoma of uterus,200,5,2
+CTD,D25,Leiomyoma of uterus,200,6,3
+CTD,D25,Leiomyoma of uterus,200,7,3
+CTD,D25,Leiomyoma of uterus,200,8,3
+CTD,D25,Leiomyoma of uterus,200,9,3
+CTD,D25,Leiomyoma of uterus,200,10,3
+DisGeNET,D25,Leiomyoma of uterus,200,1,57
+DisGeNET,D25,Leiomyoma of uterus,200,2,57
+DisGeNET,D25,Leiomyoma of uterus,200,3,59
+DisGeNET,D25,Leiomyoma of uterus,200,4,70
+DisGeNET,D25,Leiomyoma of uterus,200,5,35
+DisGeNET,D25,Leiomyoma of uterus,200,6,59
+DisGeNET,D25,Leiomyoma of uterus,200,7,60
+DisGeNET,D25,Leiomyoma of uterus,200,8,61
+DisGeNET,D25,Leiomyoma of uterus,200,9,62
+DisGeNET,D25,Leiomyoma of uterus,200,10,58
+CTD,D50,Iron deficiency anaemia,50,1,0
+CTD,D50,Iron deficiency anaemia,50,2,0
+CTD,D50,Iron deficiency anaemia,50,3,0
+CTD,D50,Iron deficiency anaemia,50,4,0
+CTD,D50,Iron deficiency anaemia,50,5,0
+CTD,D50,Iron deficiency anaemia,50,6,0
+CTD,D50,Iron deficiency anaemia,50,7,0
+CTD,D50,Iron deficiency anaemia,50,8,0
+CTD,D50,Iron deficiency anaemia,50,9,0
+CTD,D50,Iron deficiency anaemia,50,10,0
+DisGeNET,D50,Iron deficiency anaemia,50,1,2
+DisGeNET,D50,Iron deficiency anaemia,50,2,4
+DisGeNET,D50,Iron deficiency anaemia,50,3,4
+DisGeNET,D50,Iron deficiency anaemia,50,4,2
+DisGeNET,D50,Iron deficiency anaemia,50,5,3
+DisGeNET,D50,Iron deficiency anaemia,50,6,3
+DisGeNET,D50,Iron deficiency anaemia,50,7,2
+DisGeNET,D50,Iron deficiency anaemia,50,8,3
+DisGeNET,D50,Iron deficiency anaemia,50,9,2
+DisGeNET,D50,Iron deficiency anaemia,50,10,2
+CTD,D50,Iron deficiency anaemia,100,1,0
+CTD,D50,Iron deficiency anaemia,100,2,0
+CTD,D50,Iron deficiency anaemia,100,3,0
+CTD,D50,Iron deficiency anaemia,100,4,0
+CTD,D50,Iron deficiency anaemia,100,5,0
+CTD,D50,Iron deficiency anaemia,100,6,0
+CTD,D50,Iron deficiency anaemia,100,7,0
+CTD,D50,Iron deficiency anaemia,100,8,0
+CTD,D50,Iron deficiency anaemia,100,9,0
+CTD,D50,Iron deficiency anaemia,100,10,0
+DisGeNET,D50,Iron deficiency anaemia,100,1,5
+DisGeNET,D50,Iron deficiency anaemia,100,2,6
+DisGeNET,D50,Iron deficiency anaemia,100,3,7
+DisGeNET,D50,Iron deficiency anaemia,100,4,5
+DisGeNET,D50,Iron deficiency anaemia,100,5,6
+DisGeNET,D50,Iron deficiency anaemia,100,6,6
+DisGeNET,D50,Iron deficiency anaemia,100,7,5
+DisGeNET,D50,Iron deficiency anaemia,100,8,6
+DisGeNET,D50,Iron deficiency anaemia,100,9,5
+DisGeNET,D50,Iron deficiency anaemia,100,10,5
+CTD,D50,Iron deficiency anaemia,200,1,1
+CTD,D50,Iron deficiency anaemia,200,2,0
+CTD,D50,Iron deficiency anaemia,200,3,0
+CTD,D50,Iron deficiency anaemia,200,4,0
+CTD,D50,Iron deficiency anaemia,200,5,0
+CTD,D50,Iron deficiency anaemia,200,6,0
+CTD,D50,Iron deficiency anaemia,200,7,0
+CTD,D50,Iron deficiency anaemia,200,8,0
+CTD,D50,Iron deficiency anaemia,200,9,0
+CTD,D50,Iron deficiency anaemia,200,10,0
+DisGeNET,D50,Iron deficiency anaemia,200,1,8
+DisGeNET,D50,Iron deficiency anaemia,200,2,7
+DisGeNET,D50,Iron deficiency anaemia,200,3,10
+DisGeNET,D50,Iron deficiency anaemia,200,4,9
+DisGeNET,D50,Iron deficiency anaemia,200,5,6
+DisGeNET,D50,Iron deficiency anaemia,200,6,11
+DisGeNET,D50,Iron deficiency anaemia,200,7,8
+DisGeNET,D50,Iron deficiency anaemia,200,8,9
+DisGeNET,D50,Iron deficiency anaemia,200,9,9
+DisGeNET,D50,Iron deficiency anaemia,200,10,9
+CTD,D86,Sarcoidosis,50,1,0
+CTD,D86,Sarcoidosis,50,2,0
+CTD,D86,Sarcoidosis,50,3,0
+CTD,D86,Sarcoidosis,50,4,0
+CTD,D86,Sarcoidosis,50,5,0
+CTD,D86,Sarcoidosis,50,6,0
+CTD,D86,Sarcoidosis,50,7,0
+CTD,D86,Sarcoidosis,50,8,0
+CTD,D86,Sarcoidosis,50,9,0
+CTD,D86,Sarcoidosis,50,10,0
+DisGeNET,D86,Sarcoidosis,50,1,6
+DisGeNET,D86,Sarcoidosis,50,2,5
+DisGeNET,D86,Sarcoidosis,50,3,7
+DisGeNET,D86,Sarcoidosis,50,4,4
+DisGeNET,D86,Sarcoidosis,50,5,6
+DisGeNET,D86,Sarcoidosis,50,6,6
+DisGeNET,D86,Sarcoidosis,50,7,1
+DisGeNET,D86,Sarcoidosis,50,8,2
+DisGeNET,D86,Sarcoidosis,50,9,4
+DisGeNET,D86,Sarcoidosis,50,10,8
+CTD,D86,Sarcoidosis,100,1,0
+CTD,D86,Sarcoidosis,100,2,0
+CTD,D86,Sarcoidosis,100,3,0
+CTD,D86,Sarcoidosis,100,4,0
+CTD,D86,Sarcoidosis,100,5,0
+CTD,D86,Sarcoidosis,100,6,1
+CTD,D86,Sarcoidosis,100,7,0
+CTD,D86,Sarcoidosis,100,8,1
+CTD,D86,Sarcoidosis,100,9,1
+CTD,D86,Sarcoidosis,100,10,1
+DisGeNET,D86,Sarcoidosis,100,1,18
+DisGeNET,D86,Sarcoidosis,100,2,15
+DisGeNET,D86,Sarcoidosis,100,3,20
+DisGeNET,D86,Sarcoidosis,100,4,14
+DisGeNET,D86,Sarcoidosis,100,5,14
+DisGeNET,D86,Sarcoidosis,100,6,17
+DisGeNET,D86,Sarcoidosis,100,7,9
+DisGeNET,D86,Sarcoidosis,100,8,15
+DisGeNET,D86,Sarcoidosis,100,9,13
+DisGeNET,D86,Sarcoidosis,100,10,16
+CTD,D86,Sarcoidosis,200,1,1
+CTD,D86,Sarcoidosis,200,2,1
+CTD,D86,Sarcoidosis,200,3,1
+CTD,D86,Sarcoidosis,200,4,1
+CTD,D86,Sarcoidosis,200,5,2
+CTD,D86,Sarcoidosis,200,6,1
+CTD,D86,Sarcoidosis,200,7,1
+CTD,D86,Sarcoidosis,200,8,1
+CTD,D86,Sarcoidosis,200,9,1
+CTD,D86,Sarcoidosis,200,10,1
+DisGeNET,D86,Sarcoidosis,200,1,35
+DisGeNET,D86,Sarcoidosis,200,2,38
+DisGeNET,D86,Sarcoidosis,200,3,38
+DisGeNET,D86,Sarcoidosis,200,4,41
+DisGeNET,D86,Sarcoidosis,200,5,53
+DisGeNET,D86,Sarcoidosis,200,6,32
+DisGeNET,D86,Sarcoidosis,200,7,26
+DisGeNET,D86,Sarcoidosis,200,8,30
+DisGeNET,D86,Sarcoidosis,200,9,27
+DisGeNET,D86,Sarcoidosis,200,10,26
+CTD,E4_DM1,Type 1 diabetes,50,1,4
+CTD,E4_DM1,Type 1 diabetes,50,2,3
+CTD,E4_DM1,Type 1 diabetes,50,3,6
+CTD,E4_DM1,Type 1 diabetes,50,4,5
+CTD,E4_DM1,Type 1 diabetes,50,5,5
+CTD,E4_DM1,Type 1 diabetes,50,6,5
+CTD,E4_DM1,Type 1 diabetes,50,7,5
+CTD,E4_DM1,Type 1 diabetes,50,8,6
+CTD,E4_DM1,Type 1 diabetes,50,9,6
+CTD,E4_DM1,Type 1 diabetes,50,10,5
+DisGeNET,E4_DM1,Type 1 diabetes,50,1,16
+DisGeNET,E4_DM1,Type 1 diabetes,50,2,18
+DisGeNET,E4_DM1,Type 1 diabetes,50,3,16
+DisGeNET,E4_DM1,Type 1 diabetes,50,4,18
+DisGeNET,E4_DM1,Type 1 diabetes,50,5,15
+DisGeNET,E4_DM1,Type 1 diabetes,50,6,12
+DisGeNET,E4_DM1,Type 1 diabetes,50,7,20
+DisGeNET,E4_DM1,Type 1 diabetes,50,8,15
+DisGeNET,E4_DM1,Type 1 diabetes,50,9,19
+DisGeNET,E4_DM1,Type 1 diabetes,50,10,19
+CTD,E4_DM1,Type 1 diabetes,100,1,8
+CTD,E4_DM1,Type 1 diabetes,100,2,6
+CTD,E4_DM1,Type 1 diabetes,100,3,10
+CTD,E4_DM1,Type 1 diabetes,100,4,10
+CTD,E4_DM1,Type 1 diabetes,100,5,9
+CTD,E4_DM1,Type 1 diabetes,100,6,10
+CTD,E4_DM1,Type 1 diabetes,100,7,10
+CTD,E4_DM1,Type 1 diabetes,100,8,8
+CTD,E4_DM1,Type 1 diabetes,100,9,10
+CTD,E4_DM1,Type 1 diabetes,100,10,10
+DisGeNET,E4_DM1,Type 1 diabetes,100,1,39
+DisGeNET,E4_DM1,Type 1 diabetes,100,2,37
+DisGeNET,E4_DM1,Type 1 diabetes,100,3,46
+DisGeNET,E4_DM1,Type 1 diabetes,100,4,47
+DisGeNET,E4_DM1,Type 1 diabetes,100,5,42
+DisGeNET,E4_DM1,Type 1 diabetes,100,6,46
+DisGeNET,E4_DM1,Type 1 diabetes,100,7,48
+DisGeNET,E4_DM1,Type 1 diabetes,100,8,36
+DisGeNET,E4_DM1,Type 1 diabetes,100,9,47
+DisGeNET,E4_DM1,Type 1 diabetes,100,10,47
+CTD,E4_DM1,Type 1 diabetes,200,1,13
+CTD,E4_DM1,Type 1 diabetes,200,2,13
+CTD,E4_DM1,Type 1 diabetes,200,3,14
+CTD,E4_DM1,Type 1 diabetes,200,4,13
+CTD,E4_DM1,Type 1 diabetes,200,5,13
+CTD,E4_DM1,Type 1 diabetes,200,6,13
+CTD,E4_DM1,Type 1 diabetes,200,7,14
+CTD,E4_DM1,Type 1 diabetes,200,8,12
+CTD,E4_DM1,Type 1 diabetes,200,9,14
+CTD,E4_DM1,Type 1 diabetes,200,10,14
+DisGeNET,E4_DM1,Type 1 diabetes,200,1,101
+DisGeNET,E4_DM1,Type 1 diabetes,200,2,82
+DisGeNET,E4_DM1,Type 1 diabetes,200,3,111
+DisGeNET,E4_DM1,Type 1 diabetes,200,4,102
+DisGeNET,E4_DM1,Type 1 diabetes,200,5,98
+DisGeNET,E4_DM1,Type 1 diabetes,200,6,119
+DisGeNET,E4_DM1,Type 1 diabetes,200,7,113
+DisGeNET,E4_DM1,Type 1 diabetes,200,8,93
+DisGeNET,E4_DM1,Type 1 diabetes,200,9,108
+DisGeNET,E4_DM1,Type 1 diabetes,200,10,106
+CTD,E4_DM2,Type 2 diabetes,50,1,2
+CTD,E4_DM2,Type 2 diabetes,50,2,1
+CTD,E4_DM2,Type 2 diabetes,50,3,4
+CTD,E4_DM2,Type 2 diabetes,50,4,2
+CTD,E4_DM2,Type 2 diabetes,50,5,0
+CTD,E4_DM2,Type 2 diabetes,50,6,4
+CTD,E4_DM2,Type 2 diabetes,50,7,4
+CTD,E4_DM2,Type 2 diabetes,50,8,2
+CTD,E4_DM2,Type 2 diabetes,50,9,7
+CTD,E4_DM2,Type 2 diabetes,50,10,3
+DisGeNET,E4_DM2,Type 2 diabetes,50,1,18
+DisGeNET,E4_DM2,Type 2 diabetes,50,2,18
+DisGeNET,E4_DM2,Type 2 diabetes,50,3,19
+DisGeNET,E4_DM2,Type 2 diabetes,50,4,19
+DisGeNET,E4_DM2,Type 2 diabetes,50,5,6
+DisGeNET,E4_DM2,Type 2 diabetes,50,6,21
+DisGeNET,E4_DM2,Type 2 diabetes,50,7,14
+DisGeNET,E4_DM2,Type 2 diabetes,50,8,11
+DisGeNET,E4_DM2,Type 2 diabetes,50,9,21
+DisGeNET,E4_DM2,Type 2 diabetes,50,10,26
+CTD,E4_DM2,Type 2 diabetes,100,1,9
+CTD,E4_DM2,Type 2 diabetes,100,2,8
+CTD,E4_DM2,Type 2 diabetes,100,3,11
+CTD,E4_DM2,Type 2 diabetes,100,4,9
+CTD,E4_DM2,Type 2 diabetes,100,5,6
+CTD,E4_DM2,Type 2 diabetes,100,6,13
+CTD,E4_DM2,Type 2 diabetes,100,7,10
+CTD,E4_DM2,Type 2 diabetes,100,8,8
+CTD,E4_DM2,Type 2 diabetes,100,9,14
+CTD,E4_DM2,Type 2 diabetes,100,10,12
+DisGeNET,E4_DM2,Type 2 diabetes,100,1,48
+DisGeNET,E4_DM2,Type 2 diabetes,100,2,53
+DisGeNET,E4_DM2,Type 2 diabetes,100,3,56
+DisGeNET,E4_DM2,Type 2 diabetes,100,4,42
+DisGeNET,E4_DM2,Type 2 diabetes,100,5,29
+DisGeNET,E4_DM2,Type 2 diabetes,100,6,60
+DisGeNET,E4_DM2,Type 2 diabetes,100,7,38
+DisGeNET,E4_DM2,Type 2 diabetes,100,8,38
+DisGeNET,E4_DM2,Type 2 diabetes,100,9,64
+DisGeNET,E4_DM2,Type 2 diabetes,100,10,65
+CTD,E4_DM2,Type 2 diabetes,200,1,17
+CTD,E4_DM2,Type 2 diabetes,200,2,16
+CTD,E4_DM2,Type 2 diabetes,200,3,14
+CTD,E4_DM2,Type 2 diabetes,200,4,16
+CTD,E4_DM2,Type 2 diabetes,200,5,11
+CTD,E4_DM2,Type 2 diabetes,200,6,22
+CTD,E4_DM2,Type 2 diabetes,200,7,17
+CTD,E4_DM2,Type 2 diabetes,200,8,14
+CTD,E4_DM2,Type 2 diabetes,200,9,20
+CTD,E4_DM2,Type 2 diabetes,200,10,16
+DisGeNET,E4_DM2,Type 2 diabetes,200,1,98
+DisGeNET,E4_DM2,Type 2 diabetes,200,2,107
+DisGeNET,E4_DM2,Type 2 diabetes,200,3,122
+DisGeNET,E4_DM2,Type 2 diabetes,200,4,110
+DisGeNET,E4_DM2,Type 2 diabetes,200,5,100
+DisGeNET,E4_DM2,Type 2 diabetes,200,6,127
+DisGeNET,E4_DM2,Type 2 diabetes,200,7,96
+DisGeNET,E4_DM2,Type 2 diabetes,200,8,102
+DisGeNET,E4_DM2,Type 2 diabetes,200,9,130
+DisGeNET,E4_DM2,Type 2 diabetes,200,10,141
+CTD,E66,Obesity,50,1,2
+CTD,E66,Obesity,50,2,2
+CTD,E66,Obesity,50,3,3
+CTD,E66,Obesity,50,4,0
+CTD,E66,Obesity,50,5,4
+CTD,E66,Obesity,50,6,3
+CTD,E66,Obesity,50,7,3
+CTD,E66,Obesity,50,8,1
+CTD,E66,Obesity,50,9,5
+CTD,E66,Obesity,50,10,5
+DisGeNET,E66,Obesity,50,1,12
+DisGeNET,E66,Obesity,50,2,15
+DisGeNET,E66,Obesity,50,3,11
+DisGeNET,E66,Obesity,50,4,14
+DisGeNET,E66,Obesity,50,5,16
+DisGeNET,E66,Obesity,50,6,10
+DisGeNET,E66,Obesity,50,7,10
+DisGeNET,E66,Obesity,50,8,10
+DisGeNET,E66,Obesity,50,9,15
+DisGeNET,E66,Obesity,50,10,18
+CTD,E66,Obesity,100,1,4
+CTD,E66,Obesity,100,2,5
+CTD,E66,Obesity,100,3,10
+CTD,E66,Obesity,100,4,5
+CTD,E66,Obesity,100,5,7
+CTD,E66,Obesity,100,6,6
+CTD,E66,Obesity,100,7,5
+CTD,E66,Obesity,100,8,5
+CTD,E66,Obesity,100,9,7
+CTD,E66,Obesity,100,10,12
+DisGeNET,E66,Obesity,100,1,21
+DisGeNET,E66,Obesity,100,2,29
+DisGeNET,E66,Obesity,100,3,38
+DisGeNET,E66,Obesity,100,4,39
+DisGeNET,E66,Obesity,100,5,25
+DisGeNET,E66,Obesity,100,6,24
+DisGeNET,E66,Obesity,100,7,23
+DisGeNET,E66,Obesity,100,8,19
+DisGeNET,E66,Obesity,100,9,21
+DisGeNET,E66,Obesity,100,10,46
+CTD,E66,Obesity,200,1,9
+CTD,E66,Obesity,200,2,14
+CTD,E66,Obesity,200,3,19
+CTD,E66,Obesity,200,4,14
+CTD,E66,Obesity,200,5,16
+CTD,E66,Obesity,200,6,12
+CTD,E66,Obesity,200,7,10
+CTD,E66,Obesity,200,8,11
+CTD,E66,Obesity,200,9,12
+CTD,E66,Obesity,200,10,17
+DisGeNET,E66,Obesity,200,1,54
+DisGeNET,E66,Obesity,200,2,67
+DisGeNET,E66,Obesity,200,3,96
+DisGeNET,E66,Obesity,200,4,84
+DisGeNET,E66,Obesity,200,5,70
+DisGeNET,E66,Obesity,200,6,60
+DisGeNET,E66,Obesity,200,7,59
+DisGeNET,E66,Obesity,200,8,55
+DisGeNET,E66,Obesity,200,9,54
+DisGeNET,E66,Obesity,200,10,81
+CTD,F20,Schizophrenia,50,1,0
+CTD,F20,Schizophrenia,50,2,0
+CTD,F20,Schizophrenia,50,3,1
+CTD,F20,Schizophrenia,50,4,1
+CTD,F20,Schizophrenia,50,5,1
+CTD,F20,Schizophrenia,50,6,3
+CTD,F20,Schizophrenia,50,7,0
+CTD,F20,Schizophrenia,50,8,0
+CTD,F20,Schizophrenia,50,9,0
+CTD,F20,Schizophrenia,50,10,0
+DisGeNET,F20,Schizophrenia,50,1,7
+DisGeNET,F20,Schizophrenia,50,2,11
+DisGeNET,F20,Schizophrenia,50,3,9
+DisGeNET,F20,Schizophrenia,50,4,10
+DisGeNET,F20,Schizophrenia,50,5,9
+DisGeNET,F20,Schizophrenia,50,6,13
+DisGeNET,F20,Schizophrenia,50,7,10
+DisGeNET,F20,Schizophrenia,50,8,8
+DisGeNET,F20,Schizophrenia,50,9,15
+DisGeNET,F20,Schizophrenia,50,10,12
+CTD,F20,Schizophrenia,100,1,3
+CTD,F20,Schizophrenia,100,2,3
+CTD,F20,Schizophrenia,100,3,3
+CTD,F20,Schizophrenia,100,4,4
+CTD,F20,Schizophrenia,100,5,4
+CTD,F20,Schizophrenia,100,6,8
+CTD,F20,Schizophrenia,100,7,4
+CTD,F20,Schizophrenia,100,8,4
+CTD,F20,Schizophrenia,100,9,7
+CTD,F20,Schizophrenia,100,10,5
+DisGeNET,F20,Schizophrenia,100,1,27
+DisGeNET,F20,Schizophrenia,100,2,43
+DisGeNET,F20,Schizophrenia,100,3,25
+DisGeNET,F20,Schizophrenia,100,4,36
+DisGeNET,F20,Schizophrenia,100,5,33
+DisGeNET,F20,Schizophrenia,100,6,45
+DisGeNET,F20,Schizophrenia,100,7,40
+DisGeNET,F20,Schizophrenia,100,8,32
+DisGeNET,F20,Schizophrenia,100,9,46
+DisGeNET,F20,Schizophrenia,100,10,39
+CTD,F20,Schizophrenia,200,1,9
+CTD,F20,Schizophrenia,200,2,8
+CTD,F20,Schizophrenia,200,3,7
+CTD,F20,Schizophrenia,200,4,6
+CTD,F20,Schizophrenia,200,5,8
+CTD,F20,Schizophrenia,200,6,11
+CTD,F20,Schizophrenia,200,7,6
+CTD,F20,Schizophrenia,200,8,7
+CTD,F20,Schizophrenia,200,9,10
+CTD,F20,Schizophrenia,200,10,13
+DisGeNET,F20,Schizophrenia,200,1,62
+DisGeNET,F20,Schizophrenia,200,2,82
+DisGeNET,F20,Schizophrenia,200,3,58
+DisGeNET,F20,Schizophrenia,200,4,74
+DisGeNET,F20,Schizophrenia,200,5,74
+DisGeNET,F20,Schizophrenia,200,6,93
+DisGeNET,F20,Schizophrenia,200,7,72
+DisGeNET,F20,Schizophrenia,200,8,71
+DisGeNET,F20,Schizophrenia,200,9,91
+DisGeNET,F20,Schizophrenia,200,10,95
+CTD,G20,Parkinson's disease,50,1,2
+CTD,G20,Parkinson's disease,50,2,4
+CTD,G20,Parkinson's disease,50,3,3
+CTD,G20,Parkinson's disease,50,4,3
+CTD,G20,Parkinson's disease,50,5,4
+CTD,G20,Parkinson's disease,50,6,2
+CTD,G20,Parkinson's disease,50,7,3
+CTD,G20,Parkinson's disease,50,8,3
+CTD,G20,Parkinson's disease,50,9,2
+CTD,G20,Parkinson's disease,50,10,1
+DisGeNET,G20,Parkinson's disease,50,1,26
+DisGeNET,G20,Parkinson's disease,50,2,26
+DisGeNET,G20,Parkinson's disease,50,3,29
+DisGeNET,G20,Parkinson's disease,50,4,34
+DisGeNET,G20,Parkinson's disease,50,5,24
+DisGeNET,G20,Parkinson's disease,50,6,23
+DisGeNET,G20,Parkinson's disease,50,7,32
+DisGeNET,G20,Parkinson's disease,50,8,28
+DisGeNET,G20,Parkinson's disease,50,9,24
+DisGeNET,G20,Parkinson's disease,50,10,27
+CTD,G20,Parkinson's disease,100,1,9
+CTD,G20,Parkinson's disease,100,2,7
+CTD,G20,Parkinson's disease,100,3,8
+CTD,G20,Parkinson's disease,100,4,6
+CTD,G20,Parkinson's disease,100,5,5
+CTD,G20,Parkinson's disease,100,6,6
+CTD,G20,Parkinson's disease,100,7,8
+CTD,G20,Parkinson's disease,100,8,8
+CTD,G20,Parkinson's disease,100,9,5
+CTD,G20,Parkinson's disease,100,10,6
+DisGeNET,G20,Parkinson's disease,100,1,63
+DisGeNET,G20,Parkinson's disease,100,2,60
+DisGeNET,G20,Parkinson's disease,100,3,66
+DisGeNET,G20,Parkinson's disease,100,4,63
+DisGeNET,G20,Parkinson's disease,100,5,58
+DisGeNET,G20,Parkinson's disease,100,6,59
+DisGeNET,G20,Parkinson's disease,100,7,67
+DisGeNET,G20,Parkinson's disease,100,8,63
+DisGeNET,G20,Parkinson's disease,100,9,61
+DisGeNET,G20,Parkinson's disease,100,10,62
+CTD,G20,Parkinson's disease,200,1,16
+CTD,G20,Parkinson's disease,200,2,17
+CTD,G20,Parkinson's disease,200,3,15
+CTD,G20,Parkinson's disease,200,4,14
+CTD,G20,Parkinson's disease,200,5,10
+CTD,G20,Parkinson's disease,200,6,10
+CTD,G20,Parkinson's disease,200,7,14
+CTD,G20,Parkinson's disease,200,8,14
+CTD,G20,Parkinson's disease,200,9,13
+CTD,G20,Parkinson's disease,200,10,18
+DisGeNET,G20,Parkinson's disease,200,1,122
+DisGeNET,G20,Parkinson's disease,200,2,130
+DisGeNET,G20,Parkinson's disease,200,3,126
+DisGeNET,G20,Parkinson's disease,200,4,126
+DisGeNET,G20,Parkinson's disease,200,5,123
+DisGeNET,G20,Parkinson's disease,200,6,111
+DisGeNET,G20,Parkinson's disease,200,7,124
+DisGeNET,G20,Parkinson's disease,200,8,133
+DisGeNET,G20,Parkinson's disease,200,9,129
+DisGeNET,G20,Parkinson's disease,200,10,117
+CTD,G24,Dystonia,50,1,0
+CTD,G24,Dystonia,50,2,0
+CTD,G24,Dystonia,50,3,0
+CTD,G24,Dystonia,50,4,0
+CTD,G24,Dystonia,50,5,0
+CTD,G24,Dystonia,50,6,1
+CTD,G24,Dystonia,50,7,0
+CTD,G24,Dystonia,50,8,1
+CTD,G24,Dystonia,50,9,0
+CTD,G24,Dystonia,50,10,0
+DisGeNET,G24,Dystonia,50,1,2
+DisGeNET,G24,Dystonia,50,2,1
+DisGeNET,G24,Dystonia,50,3,1
+DisGeNET,G24,Dystonia,50,4,1
+DisGeNET,G24,Dystonia,50,5,1
+DisGeNET,G24,Dystonia,50,6,2
+DisGeNET,G24,Dystonia,50,7,2
+DisGeNET,G24,Dystonia,50,8,3
+DisGeNET,G24,Dystonia,50,9,1
+DisGeNET,G24,Dystonia,50,10,2
+CTD,G24,Dystonia,100,1,1
+CTD,G24,Dystonia,100,2,2
+CTD,G24,Dystonia,100,3,1
+CTD,G24,Dystonia,100,4,2
+CTD,G24,Dystonia,100,5,1
+CTD,G24,Dystonia,100,6,2
+CTD,G24,Dystonia,100,7,1
+CTD,G24,Dystonia,100,8,1
+CTD,G24,Dystonia,100,9,1
+CTD,G24,Dystonia,100,10,1
+DisGeNET,G24,Dystonia,100,1,5
+DisGeNET,G24,Dystonia,100,2,5
+DisGeNET,G24,Dystonia,100,3,6
+DisGeNET,G24,Dystonia,100,4,6
+DisGeNET,G24,Dystonia,100,5,5
+DisGeNET,G24,Dystonia,100,6,4
+DisGeNET,G24,Dystonia,100,7,6
+DisGeNET,G24,Dystonia,100,8,6
+DisGeNET,G24,Dystonia,100,9,8
+DisGeNET,G24,Dystonia,100,10,5
+CTD,G24,Dystonia,200,1,1
+CTD,G24,Dystonia,200,2,2
+CTD,G24,Dystonia,200,3,1
+CTD,G24,Dystonia,200,4,2
+CTD,G24,Dystonia,200,5,1
+CTD,G24,Dystonia,200,6,2
+CTD,G24,Dystonia,200,7,1
+CTD,G24,Dystonia,200,8,1
+CTD,G24,Dystonia,200,9,2
+CTD,G24,Dystonia,200,10,1
+DisGeNET,G24,Dystonia,200,1,13
+DisGeNET,G24,Dystonia,200,2,12
+DisGeNET,G24,Dystonia,200,3,13
+DisGeNET,G24,Dystonia,200,4,13
+DisGeNET,G24,Dystonia,200,5,8
+DisGeNET,G24,Dystonia,200,6,10
+DisGeNET,G24,Dystonia,200,7,9
+DisGeNET,G24,Dystonia,200,8,10
+DisGeNET,G24,Dystonia,200,9,13
+DisGeNET,G24,Dystonia,200,10,7
+CTD,G35,Multiple sclerosis,50,1,4
+CTD,G35,Multiple sclerosis,50,2,2
+CTD,G35,Multiple sclerosis,50,3,4
+CTD,G35,Multiple sclerosis,50,4,3
+CTD,G35,Multiple sclerosis,50,5,3
+CTD,G35,Multiple sclerosis,50,6,4
+CTD,G35,Multiple sclerosis,50,7,3
+CTD,G35,Multiple sclerosis,50,8,3
+CTD,G35,Multiple sclerosis,50,9,4
+CTD,G35,Multiple sclerosis,50,10,3
+DisGeNET,G35,Multiple sclerosis,50,1,32
+DisGeNET,G35,Multiple sclerosis,50,2,26
+DisGeNET,G35,Multiple sclerosis,50,3,25
+DisGeNET,G35,Multiple sclerosis,50,4,29
+DisGeNET,G35,Multiple sclerosis,50,5,29
+DisGeNET,G35,Multiple sclerosis,50,6,27
+DisGeNET,G35,Multiple sclerosis,50,7,28
+DisGeNET,G35,Multiple sclerosis,50,8,24
+DisGeNET,G35,Multiple sclerosis,50,9,28
+DisGeNET,G35,Multiple sclerosis,50,10,30
+CTD,G35,Multiple sclerosis,100,1,6
+CTD,G35,Multiple sclerosis,100,2,6
+CTD,G35,Multiple sclerosis,100,3,8
+CTD,G35,Multiple sclerosis,100,4,6
+CTD,G35,Multiple sclerosis,100,5,11
+CTD,G35,Multiple sclerosis,100,6,9
+CTD,G35,Multiple sclerosis,100,7,7
+CTD,G35,Multiple sclerosis,100,8,6
+CTD,G35,Multiple sclerosis,100,9,8
+CTD,G35,Multiple sclerosis,100,10,7
+DisGeNET,G35,Multiple sclerosis,100,1,60
+DisGeNET,G35,Multiple sclerosis,100,2,60
+DisGeNET,G35,Multiple sclerosis,100,3,63
+DisGeNET,G35,Multiple sclerosis,100,4,65
+DisGeNET,G35,Multiple sclerosis,100,5,73
+DisGeNET,G35,Multiple sclerosis,100,6,60
+DisGeNET,G35,Multiple sclerosis,100,7,62
+DisGeNET,G35,Multiple sclerosis,100,8,54
+DisGeNET,G35,Multiple sclerosis,100,9,65
+DisGeNET,G35,Multiple sclerosis,100,10,63
+CTD,G35,Multiple sclerosis,200,1,13
+CTD,G35,Multiple sclerosis,200,2,11
+CTD,G35,Multiple sclerosis,200,3,18
+CTD,G35,Multiple sclerosis,200,4,16
+CTD,G35,Multiple sclerosis,200,5,19
+CTD,G35,Multiple sclerosis,200,6,16
+CTD,G35,Multiple sclerosis,200,7,13
+CTD,G35,Multiple sclerosis,200,8,14
+CTD,G35,Multiple sclerosis,200,9,16
+CTD,G35,Multiple sclerosis,200,10,16
+DisGeNET,G35,Multiple sclerosis,200,1,121
+DisGeNET,G35,Multiple sclerosis,200,2,113
+DisGeNET,G35,Multiple sclerosis,200,3,130
+DisGeNET,G35,Multiple sclerosis,200,4,130
+DisGeNET,G35,Multiple sclerosis,200,5,139
+DisGeNET,G35,Multiple sclerosis,200,6,143
+DisGeNET,G35,Multiple sclerosis,200,7,126
+DisGeNET,G35,Multiple sclerosis,200,8,117
+DisGeNET,G35,Multiple sclerosis,200,9,137
+DisGeNET,G35,Multiple sclerosis,200,10,138
+CTD,G40,Epilepsy,50,1,3
+CTD,G40,Epilepsy,50,2,3
+CTD,G40,Epilepsy,50,3,0
+CTD,G40,Epilepsy,50,4,0
+CTD,G40,Epilepsy,50,5,3
+CTD,G40,Epilepsy,50,6,3
+CTD,G40,Epilepsy,50,7,3
+CTD,G40,Epilepsy,50,8,3
+CTD,G40,Epilepsy,50,9,0
+CTD,G40,Epilepsy,50,10,1
+DisGeNET,G40,Epilepsy,50,1,11
+DisGeNET,G40,Epilepsy,50,2,14
+DisGeNET,G40,Epilepsy,50,3,12
+DisGeNET,G40,Epilepsy,50,4,11
+DisGeNET,G40,Epilepsy,50,5,9
+DisGeNET,G40,Epilepsy,50,6,12
+DisGeNET,G40,Epilepsy,50,7,10
+DisGeNET,G40,Epilepsy,50,8,6
+DisGeNET,G40,Epilepsy,50,9,8
+DisGeNET,G40,Epilepsy,50,10,8
+CTD,G40,Epilepsy,100,1,6
+CTD,G40,Epilepsy,100,2,8
+CTD,G40,Epilepsy,100,3,4
+CTD,G40,Epilepsy,100,4,5
+CTD,G40,Epilepsy,100,5,9
+CTD,G40,Epilepsy,100,6,10
+CTD,G40,Epilepsy,100,7,10
+CTD,G40,Epilepsy,100,8,8
+CTD,G40,Epilepsy,100,9,4
+CTD,G40,Epilepsy,100,10,7
+DisGeNET,G40,Epilepsy,100,1,22
+DisGeNET,G40,Epilepsy,100,2,37
+DisGeNET,G40,Epilepsy,100,3,26
+DisGeNET,G40,Epilepsy,100,4,28
+DisGeNET,G40,Epilepsy,100,5,37
+DisGeNET,G40,Epilepsy,100,6,42
+DisGeNET,G40,Epilepsy,100,7,34
+DisGeNET,G40,Epilepsy,100,8,31
+DisGeNET,G40,Epilepsy,100,9,27
+DisGeNET,G40,Epilepsy,100,10,31
+CTD,G40,Epilepsy,200,1,14
+CTD,G40,Epilepsy,200,2,14
+CTD,G40,Epilepsy,200,3,6
+CTD,G40,Epilepsy,200,4,13
+CTD,G40,Epilepsy,200,5,15
+CTD,G40,Epilepsy,200,6,14
+CTD,G40,Epilepsy,200,7,20
+CTD,G40,Epilepsy,200,8,15
+CTD,G40,Epilepsy,200,9,11
+CTD,G40,Epilepsy,200,10,11
+DisGeNET,G40,Epilepsy,200,1,54
+DisGeNET,G40,Epilepsy,200,2,62
+DisGeNET,G40,Epilepsy,200,3,45
+DisGeNET,G40,Epilepsy,200,4,56
+DisGeNET,G40,Epilepsy,200,5,72
+DisGeNET,G40,Epilepsy,200,6,74
+DisGeNET,G40,Epilepsy,200,7,86
+DisGeNET,G40,Epilepsy,200,8,66
+DisGeNET,G40,Epilepsy,200,9,66
+DisGeNET,G40,Epilepsy,200,10,60
+CTD,G43,Migraine.2,50,1,0
+CTD,G43,Migraine.2,50,2,0
+CTD,G43,Migraine.2,50,3,0
+CTD,G43,Migraine.2,50,4,0
+CTD,G43,Migraine.2,50,5,0
+CTD,G43,Migraine.2,50,6,0
+CTD,G43,Migraine.2,50,7,0
+CTD,G43,Migraine.2,50,8,0
+CTD,G43,Migraine.2,50,9,0
+CTD,G43,Migraine.2,50,10,0
+DisGeNET,G43,Migraine.2,50,1,3
+DisGeNET,G43,Migraine.2,50,2,2
+DisGeNET,G43,Migraine.2,50,3,1
+DisGeNET,G43,Migraine.2,50,4,2
+DisGeNET,G43,Migraine.2,50,5,1
+DisGeNET,G43,Migraine.2,50,6,2
+DisGeNET,G43,Migraine.2,50,7,4
+DisGeNET,G43,Migraine.2,50,8,0
+DisGeNET,G43,Migraine.2,50,9,5
+DisGeNET,G43,Migraine.2,50,10,3
+CTD,G43,Migraine.2,100,1,0
+CTD,G43,Migraine.2,100,2,1
+CTD,G43,Migraine.2,100,3,0
+CTD,G43,Migraine.2,100,4,1
+CTD,G43,Migraine.2,100,5,0
+CTD,G43,Migraine.2,100,6,0
+CTD,G43,Migraine.2,100,7,1
+CTD,G43,Migraine.2,100,8,1
+CTD,G43,Migraine.2,100,9,0
+CTD,G43,Migraine.2,100,10,1
+DisGeNET,G43,Migraine.2,100,1,7
+DisGeNET,G43,Migraine.2,100,2,8
+DisGeNET,G43,Migraine.2,100,3,2
+DisGeNET,G43,Migraine.2,100,4,8
+DisGeNET,G43,Migraine.2,100,5,6
+DisGeNET,G43,Migraine.2,100,6,12
+DisGeNET,G43,Migraine.2,100,7,14
+DisGeNET,G43,Migraine.2,100,8,6
+DisGeNET,G43,Migraine.2,100,9,12
+DisGeNET,G43,Migraine.2,100,10,7
+CTD,G43,Migraine.2,200,1,1
+CTD,G43,Migraine.2,200,2,2
+CTD,G43,Migraine.2,200,3,2
+CTD,G43,Migraine.2,200,4,2
+CTD,G43,Migraine.2,200,5,2
+CTD,G43,Migraine.2,200,6,3
+CTD,G43,Migraine.2,200,7,4
+CTD,G43,Migraine.2,200,8,2
+CTD,G43,Migraine.2,200,9,4
+CTD,G43,Migraine.2,200,10,2
+DisGeNET,G43,Migraine.2,200,1,20
+DisGeNET,G43,Migraine.2,200,2,22
+DisGeNET,G43,Migraine.2,200,3,23
+DisGeNET,G43,Migraine.2,200,4,19
+DisGeNET,G43,Migraine.2,200,5,24
+DisGeNET,G43,Migraine.2,200,6,31
+DisGeNET,G43,Migraine.2,200,7,33
+DisGeNET,G43,Migraine.2,200,8,14
+DisGeNET,G43,Migraine.2,200,9,25
+DisGeNET,G43,Migraine.2,200,10,23
+CTD,G47,Sleep disorders,50,1,1
+CTD,G47,Sleep disorders,50,2,0
+CTD,G47,Sleep disorders,50,3,1
+CTD,G47,Sleep disorders,50,4,0
+CTD,G47,Sleep disorders,50,5,3
+CTD,G47,Sleep disorders,50,6,1
+CTD,G47,Sleep disorders,50,7,1
+CTD,G47,Sleep disorders,50,8,2
+CTD,G47,Sleep disorders,50,9,2
+CTD,G47,Sleep disorders,50,10,1
+DisGeNET,G47,Sleep disorders,50,1,10
+DisGeNET,G47,Sleep disorders,50,2,8
+DisGeNET,G47,Sleep disorders,50,3,5
+DisGeNET,G47,Sleep disorders,50,4,2
+DisGeNET,G47,Sleep disorders,50,5,7
+DisGeNET,G47,Sleep disorders,50,6,4
+DisGeNET,G47,Sleep disorders,50,7,4
+DisGeNET,G47,Sleep disorders,50,8,5
+DisGeNET,G47,Sleep disorders,50,9,5
+DisGeNET,G47,Sleep disorders,50,10,2
+CTD,G47,Sleep disorders,100,1,1
+CTD,G47,Sleep disorders,100,2,0
+CTD,G47,Sleep disorders,100,3,1
+CTD,G47,Sleep disorders,100,4,0
+CTD,G47,Sleep disorders,100,5,4
+CTD,G47,Sleep disorders,100,6,2
+CTD,G47,Sleep disorders,100,7,1
+CTD,G47,Sleep disorders,100,8,3
+CTD,G47,Sleep disorders,100,9,2
+CTD,G47,Sleep disorders,100,10,1
+DisGeNET,G47,Sleep disorders,100,1,17
+DisGeNET,G47,Sleep disorders,100,2,14
+DisGeNET,G47,Sleep disorders,100,3,11
+DisGeNET,G47,Sleep disorders,100,4,9
+DisGeNET,G47,Sleep disorders,100,5,16
+DisGeNET,G47,Sleep disorders,100,6,12
+DisGeNET,G47,Sleep disorders,100,7,10
+DisGeNET,G47,Sleep disorders,100,8,13
+DisGeNET,G47,Sleep disorders,100,9,13
+DisGeNET,G47,Sleep disorders,100,10,11
+CTD,G47,Sleep disorders,200,1,4
+CTD,G47,Sleep disorders,200,2,4
+CTD,G47,Sleep disorders,200,3,2
+CTD,G47,Sleep disorders,200,4,1
+CTD,G47,Sleep disorders,200,5,6
+CTD,G47,Sleep disorders,200,6,3
+CTD,G47,Sleep disorders,200,7,5
+CTD,G47,Sleep disorders,200,8,6
+CTD,G47,Sleep disorders,200,9,5
+CTD,G47,Sleep disorders,200,10,3
+DisGeNET,G47,Sleep disorders,200,1,27
+DisGeNET,G47,Sleep disorders,200,2,22
+DisGeNET,G47,Sleep disorders,200,3,19
+DisGeNET,G47,Sleep disorders,200,4,19
+DisGeNET,G47,Sleep disorders,200,5,27
+DisGeNET,G47,Sleep disorders,200,6,23
+DisGeNET,G47,Sleep disorders,200,7,29
+DisGeNET,G47,Sleep disorders,200,8,19
+DisGeNET,G47,Sleep disorders,200,9,24
+DisGeNET,G47,Sleep disorders,200,10,17
+CTD,G81,Hemiplegia,50,1,0
+CTD,G81,Hemiplegia,50,2,0
+CTD,G81,Hemiplegia,50,3,0
+CTD,G81,Hemiplegia,50,4,0
+CTD,G81,Hemiplegia,50,5,0
+CTD,G81,Hemiplegia,50,6,0
+CTD,G81,Hemiplegia,50,7,0
+CTD,G81,Hemiplegia,50,8,0
+CTD,G81,Hemiplegia,50,9,0
+CTD,G81,Hemiplegia,50,10,0
+DisGeNET,G81,Hemiplegia,50,1,1
+DisGeNET,G81,Hemiplegia,50,2,2
+DisGeNET,G81,Hemiplegia,50,3,1
+DisGeNET,G81,Hemiplegia,50,4,3
+DisGeNET,G81,Hemiplegia,50,5,1
+DisGeNET,G81,Hemiplegia,50,6,1
+DisGeNET,G81,Hemiplegia,50,7,0
+DisGeNET,G81,Hemiplegia,50,8,2
+DisGeNET,G81,Hemiplegia,50,9,0
+DisGeNET,G81,Hemiplegia,50,10,0
+CTD,G81,Hemiplegia,100,1,0
+CTD,G81,Hemiplegia,100,2,0
+CTD,G81,Hemiplegia,100,3,0
+CTD,G81,Hemiplegia,100,4,0
+CTD,G81,Hemiplegia,100,5,0
+CTD,G81,Hemiplegia,100,6,0
+CTD,G81,Hemiplegia,100,7,0
+CTD,G81,Hemiplegia,100,8,0
+CTD,G81,Hemiplegia,100,9,0
+CTD,G81,Hemiplegia,100,10,0
+DisGeNET,G81,Hemiplegia,100,1,4
+DisGeNET,G81,Hemiplegia,100,2,4
+DisGeNET,G81,Hemiplegia,100,3,4
+DisGeNET,G81,Hemiplegia,100,4,5
+DisGeNET,G81,Hemiplegia,100,5,4
+DisGeNET,G81,Hemiplegia,100,6,6
+DisGeNET,G81,Hemiplegia,100,7,4
+DisGeNET,G81,Hemiplegia,100,8,5
+DisGeNET,G81,Hemiplegia,100,9,4
+DisGeNET,G81,Hemiplegia,100,10,4
+CTD,G81,Hemiplegia,200,1,0
+CTD,G81,Hemiplegia,200,2,0
+CTD,G81,Hemiplegia,200,3,0
+CTD,G81,Hemiplegia,200,4,0
+CTD,G81,Hemiplegia,200,5,0
+CTD,G81,Hemiplegia,200,6,0
+CTD,G81,Hemiplegia,200,7,0
+CTD,G81,Hemiplegia,200,8,0
+CTD,G81,Hemiplegia,200,9,0
+CTD,G81,Hemiplegia,200,10,0
+DisGeNET,G81,Hemiplegia,200,1,8
+DisGeNET,G81,Hemiplegia,200,2,7
+DisGeNET,G81,Hemiplegia,200,3,7
+DisGeNET,G81,Hemiplegia,200,4,9
+DisGeNET,G81,Hemiplegia,200,5,8
+DisGeNET,G81,Hemiplegia,200,6,8
+DisGeNET,G81,Hemiplegia,200,7,9
+DisGeNET,G81,Hemiplegia,200,8,9
+DisGeNET,G81,Hemiplegia,200,9,7
+DisGeNET,G81,Hemiplegia,200,10,7
+CTD,H16,Keratitis,50,1,0
+CTD,H16,Keratitis,50,2,0
+CTD,H16,Keratitis,50,3,0
+CTD,H16,Keratitis,50,4,0
+CTD,H16,Keratitis,50,5,0
+CTD,H16,Keratitis,50,6,1
+CTD,H16,Keratitis,50,7,0
+CTD,H16,Keratitis,50,8,0
+CTD,H16,Keratitis,50,9,1
+CTD,H16,Keratitis,50,10,0
+DisGeNET,H16,Keratitis,50,1,1
+DisGeNET,H16,Keratitis,50,2,0
+DisGeNET,H16,Keratitis,50,3,1
+DisGeNET,H16,Keratitis,50,4,0
+DisGeNET,H16,Keratitis,50,5,1
+DisGeNET,H16,Keratitis,50,6,2
+DisGeNET,H16,Keratitis,50,7,0
+DisGeNET,H16,Keratitis,50,8,0
+DisGeNET,H16,Keratitis,50,9,1
+DisGeNET,H16,Keratitis,50,10,2
+CTD,H16,Keratitis,100,1,0
+CTD,H16,Keratitis,100,2,0
+CTD,H16,Keratitis,100,3,0
+CTD,H16,Keratitis,100,4,0
+CTD,H16,Keratitis,100,5,1
+CTD,H16,Keratitis,100,6,1
+CTD,H16,Keratitis,100,7,1
+CTD,H16,Keratitis,100,8,0
+CTD,H16,Keratitis,100,9,1
+CTD,H16,Keratitis,100,10,0
+DisGeNET,H16,Keratitis,100,1,1
+DisGeNET,H16,Keratitis,100,2,2
+DisGeNET,H16,Keratitis,100,3,3
+DisGeNET,H16,Keratitis,100,4,3
+DisGeNET,H16,Keratitis,100,5,6
+DisGeNET,H16,Keratitis,100,6,2
+DisGeNET,H16,Keratitis,100,7,4
+DisGeNET,H16,Keratitis,100,8,1
+DisGeNET,H16,Keratitis,100,9,2
+DisGeNET,H16,Keratitis,100,10,7
+CTD,H16,Keratitis,200,1,1
+CTD,H16,Keratitis,200,2,0
+CTD,H16,Keratitis,200,3,0
+CTD,H16,Keratitis,200,4,1
+CTD,H16,Keratitis,200,5,2
+CTD,H16,Keratitis,200,6,1
+CTD,H16,Keratitis,200,7,2
+CTD,H16,Keratitis,200,8,1
+CTD,H16,Keratitis,200,9,1
+CTD,H16,Keratitis,200,10,1
+DisGeNET,H16,Keratitis,200,1,4
+DisGeNET,H16,Keratitis,200,2,10
+DisGeNET,H16,Keratitis,200,3,10
+DisGeNET,H16,Keratitis,200,4,11
+DisGeNET,H16,Keratitis,200,5,12
+DisGeNET,H16,Keratitis,200,6,4
+DisGeNET,H16,Keratitis,200,7,11
+DisGeNET,H16,Keratitis,200,8,9
+DisGeNET,H16,Keratitis,200,9,6
+DisGeNET,H16,Keratitis,200,10,17
+CTD,H40,Glaucoma,50,1,4
+CTD,H40,Glaucoma,50,2,1
+CTD,H40,Glaucoma,50,3,3
+CTD,H40,Glaucoma,50,4,2
+CTD,H40,Glaucoma,50,5,1
+CTD,H40,Glaucoma,50,6,1
+CTD,H40,Glaucoma,50,7,1
+CTD,H40,Glaucoma,50,8,3
+CTD,H40,Glaucoma,50,9,2
+CTD,H40,Glaucoma,50,10,1
+DisGeNET,H40,Glaucoma,50,1,8
+DisGeNET,H40,Glaucoma,50,2,14
+DisGeNET,H40,Glaucoma,50,3,11
+DisGeNET,H40,Glaucoma,50,4,7
+DisGeNET,H40,Glaucoma,50,5,5
+DisGeNET,H40,Glaucoma,50,6,8
+DisGeNET,H40,Glaucoma,50,7,6
+DisGeNET,H40,Glaucoma,50,8,14
+DisGeNET,H40,Glaucoma,50,9,11
+DisGeNET,H40,Glaucoma,50,10,16
+CTD,H40,Glaucoma,100,1,4
+CTD,H40,Glaucoma,100,2,2
+CTD,H40,Glaucoma,100,3,3
+CTD,H40,Glaucoma,100,4,3
+CTD,H40,Glaucoma,100,5,2
+CTD,H40,Glaucoma,100,6,2
+CTD,H40,Glaucoma,100,7,2
+CTD,H40,Glaucoma,100,8,4
+CTD,H40,Glaucoma,100,9,3
+CTD,H40,Glaucoma,100,10,2
+DisGeNET,H40,Glaucoma,100,1,28
+DisGeNET,H40,Glaucoma,100,2,38
+DisGeNET,H40,Glaucoma,100,3,26
+DisGeNET,H40,Glaucoma,100,4,22
+DisGeNET,H40,Glaucoma,100,5,24
+DisGeNET,H40,Glaucoma,100,6,28
+DisGeNET,H40,Glaucoma,100,7,30
+DisGeNET,H40,Glaucoma,100,8,37
+DisGeNET,H40,Glaucoma,100,9,31
+DisGeNET,H40,Glaucoma,100,10,36
+CTD,H40,Glaucoma,200,1,5
+CTD,H40,Glaucoma,200,2,3
+CTD,H40,Glaucoma,200,3,4
+CTD,H40,Glaucoma,200,4,4
+CTD,H40,Glaucoma,200,5,2
+CTD,H40,Glaucoma,200,6,4
+CTD,H40,Glaucoma,200,7,3
+CTD,H40,Glaucoma,200,8,5
+CTD,H40,Glaucoma,200,9,4
+CTD,H40,Glaucoma,200,10,4
+DisGeNET,H40,Glaucoma,200,1,52
+DisGeNET,H40,Glaucoma,200,2,54
+DisGeNET,H40,Glaucoma,200,3,52
+DisGeNET,H40,Glaucoma,200,4,40
+DisGeNET,H40,Glaucoma,200,5,43
+DisGeNET,H40,Glaucoma,200,6,54
+DisGeNET,H40,Glaucoma,200,7,47
+DisGeNET,H40,Glaucoma,200,8,60
+DisGeNET,H40,Glaucoma,200,9,56
+DisGeNET,H40,Glaucoma,200,10,55
+CTD,I25,Chronic ischaemic heart disease,50,1,14
+CTD,I25,Chronic ischaemic heart disease,50,2,14
+CTD,I25,Chronic ischaemic heart disease,50,3,17
+CTD,I25,Chronic ischaemic heart disease,50,4,16
+CTD,I25,Chronic ischaemic heart disease,50,5,13
+CTD,I25,Chronic ischaemic heart disease,50,6,15
+CTD,I25,Chronic ischaemic heart disease,50,7,14
+CTD,I25,Chronic ischaemic heart disease,50,8,15
+CTD,I25,Chronic ischaemic heart disease,50,9,17
+CTD,I25,Chronic ischaemic heart disease,50,10,14
+DisGeNET,I25,Chronic ischaemic heart disease,50,1,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,2,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,3,2
+DisGeNET,I25,Chronic ischaemic heart disease,50,4,2
+DisGeNET,I25,Chronic ischaemic heart disease,50,5,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,6,2
+DisGeNET,I25,Chronic ischaemic heart disease,50,7,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,8,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,9,1
+DisGeNET,I25,Chronic ischaemic heart disease,50,10,1
+CTD,I25,Chronic ischaemic heart disease,100,1,19
+CTD,I25,Chronic ischaemic heart disease,100,2,21
+CTD,I25,Chronic ischaemic heart disease,100,3,25
+CTD,I25,Chronic ischaemic heart disease,100,4,21
+CTD,I25,Chronic ischaemic heart disease,100,5,18
+CTD,I25,Chronic ischaemic heart disease,100,6,22
+CTD,I25,Chronic ischaemic heart disease,100,7,18
+CTD,I25,Chronic ischaemic heart disease,100,8,21
+CTD,I25,Chronic ischaemic heart disease,100,9,23
+CTD,I25,Chronic ischaemic heart disease,100,10,16
+DisGeNET,I25,Chronic ischaemic heart disease,100,1,4
+DisGeNET,I25,Chronic ischaemic heart disease,100,2,3
+DisGeNET,I25,Chronic ischaemic heart disease,100,3,2
+DisGeNET,I25,Chronic ischaemic heart disease,100,4,3
+DisGeNET,I25,Chronic ischaemic heart disease,100,5,4
+DisGeNET,I25,Chronic ischaemic heart disease,100,6,4
+DisGeNET,I25,Chronic ischaemic heart disease,100,7,4
+DisGeNET,I25,Chronic ischaemic heart disease,100,8,3
+DisGeNET,I25,Chronic ischaemic heart disease,100,9,2
+DisGeNET,I25,Chronic ischaemic heart disease,100,10,3
+CTD,I25,Chronic ischaemic heart disease,200,1,25
+CTD,I25,Chronic ischaemic heart disease,200,2,28
+CTD,I25,Chronic ischaemic heart disease,200,3,34
+CTD,I25,Chronic ischaemic heart disease,200,4,28
+CTD,I25,Chronic ischaemic heart disease,200,5,26
+CTD,I25,Chronic ischaemic heart disease,200,6,31
+CTD,I25,Chronic ischaemic heart disease,200,7,25
+CTD,I25,Chronic ischaemic heart disease,200,8,33
+CTD,I25,Chronic ischaemic heart disease,200,9,29
+CTD,I25,Chronic ischaemic heart disease,200,10,24
+DisGeNET,I25,Chronic ischaemic heart disease,200,1,7
+DisGeNET,I25,Chronic ischaemic heart disease,200,2,10
+DisGeNET,I25,Chronic ischaemic heart disease,200,3,5
+DisGeNET,I25,Chronic ischaemic heart disease,200,4,7
+DisGeNET,I25,Chronic ischaemic heart disease,200,5,8
+DisGeNET,I25,Chronic ischaemic heart disease,200,6,9
+DisGeNET,I25,Chronic ischaemic heart disease,200,7,6
+DisGeNET,I25,Chronic ischaemic heart disease,200,8,6
+DisGeNET,I25,Chronic ischaemic heart disease,200,9,6
+DisGeNET,I25,Chronic ischaemic heart disease,200,10,8
+CTD,I26,Pulmonary embolism,50,1,2
+CTD,I26,Pulmonary embolism,50,2,2
+CTD,I26,Pulmonary embolism,50,3,2
+CTD,I26,Pulmonary embolism,50,4,2
+CTD,I26,Pulmonary embolism,50,5,2
+CTD,I26,Pulmonary embolism,50,6,3
+CTD,I26,Pulmonary embolism,50,7,2
+CTD,I26,Pulmonary embolism,50,8,2
+CTD,I26,Pulmonary embolism,50,9,2
+CTD,I26,Pulmonary embolism,50,10,2
+DisGeNET,I26,Pulmonary embolism,50,1,8
+DisGeNET,I26,Pulmonary embolism,50,2,6
+DisGeNET,I26,Pulmonary embolism,50,3,8
+DisGeNET,I26,Pulmonary embolism,50,4,7
+DisGeNET,I26,Pulmonary embolism,50,5,8
+DisGeNET,I26,Pulmonary embolism,50,6,13
+DisGeNET,I26,Pulmonary embolism,50,7,7
+DisGeNET,I26,Pulmonary embolism,50,8,7
+DisGeNET,I26,Pulmonary embolism,50,9,9
+DisGeNET,I26,Pulmonary embolism,50,10,8
+CTD,I26,Pulmonary embolism,100,1,4
+CTD,I26,Pulmonary embolism,100,2,2
+CTD,I26,Pulmonary embolism,100,3,2
+CTD,I26,Pulmonary embolism,100,4,2
+CTD,I26,Pulmonary embolism,100,5,2
+CTD,I26,Pulmonary embolism,100,6,3
+CTD,I26,Pulmonary embolism,100,7,2
+CTD,I26,Pulmonary embolism,100,8,2
+CTD,I26,Pulmonary embolism,100,9,2
+CTD,I26,Pulmonary embolism,100,10,2
+DisGeNET,I26,Pulmonary embolism,100,1,19
+DisGeNET,I26,Pulmonary embolism,100,2,10
+DisGeNET,I26,Pulmonary embolism,100,3,17
+DisGeNET,I26,Pulmonary embolism,100,4,12
+DisGeNET,I26,Pulmonary embolism,100,5,14
+DisGeNET,I26,Pulmonary embolism,100,6,19
+DisGeNET,I26,Pulmonary embolism,100,7,17
+DisGeNET,I26,Pulmonary embolism,100,8,19
+DisGeNET,I26,Pulmonary embolism,100,9,19
+DisGeNET,I26,Pulmonary embolism,100,10,12
+CTD,I26,Pulmonary embolism,200,1,7
+CTD,I26,Pulmonary embolism,200,2,3
+CTD,I26,Pulmonary embolism,200,3,5
+CTD,I26,Pulmonary embolism,200,4,2
+CTD,I26,Pulmonary embolism,200,5,5
+CTD,I26,Pulmonary embolism,200,6,7
+CTD,I26,Pulmonary embolism,200,7,4
+CTD,I26,Pulmonary embolism,200,8,5
+CTD,I26,Pulmonary embolism,200,9,4
+CTD,I26,Pulmonary embolism,200,10,5
+DisGeNET,I26,Pulmonary embolism,200,1,32
+DisGeNET,I26,Pulmonary embolism,200,2,15
+DisGeNET,I26,Pulmonary embolism,200,3,27
+DisGeNET,I26,Pulmonary embolism,200,4,23
+DisGeNET,I26,Pulmonary embolism,200,5,23
+DisGeNET,I26,Pulmonary embolism,200,6,31
+DisGeNET,I26,Pulmonary embolism,200,7,29
+DisGeNET,I26,Pulmonary embolism,200,8,29
+DisGeNET,I26,Pulmonary embolism,200,9,31
+DisGeNET,I26,Pulmonary embolism,200,10,26
+CTD,I42,Cardiomyopathy,50,1,3
+CTD,I42,Cardiomyopathy,50,2,2
+CTD,I42,Cardiomyopathy,50,3,8
+CTD,I42,Cardiomyopathy,50,4,4
+CTD,I42,Cardiomyopathy,50,5,4
+CTD,I42,Cardiomyopathy,50,6,3
+CTD,I42,Cardiomyopathy,50,7,2
+CTD,I42,Cardiomyopathy,50,8,7
+CTD,I42,Cardiomyopathy,50,9,7
+CTD,I42,Cardiomyopathy,50,10,3
+DisGeNET,I42,Cardiomyopathy,50,1,13
+DisGeNET,I42,Cardiomyopathy,50,2,4
+DisGeNET,I42,Cardiomyopathy,50,3,14
+DisGeNET,I42,Cardiomyopathy,50,4,8
+DisGeNET,I42,Cardiomyopathy,50,5,7
+DisGeNET,I42,Cardiomyopathy,50,6,5
+DisGeNET,I42,Cardiomyopathy,50,7,4
+DisGeNET,I42,Cardiomyopathy,50,8,8
+DisGeNET,I42,Cardiomyopathy,50,9,10
+DisGeNET,I42,Cardiomyopathy,50,10,11
+CTD,I42,Cardiomyopathy,100,1,19
+CTD,I42,Cardiomyopathy,100,2,15
+CTD,I42,Cardiomyopathy,100,3,18
+CTD,I42,Cardiomyopathy,100,4,18
+CTD,I42,Cardiomyopathy,100,5,17
+CTD,I42,Cardiomyopathy,100,6,16
+CTD,I42,Cardiomyopathy,100,7,16
+CTD,I42,Cardiomyopathy,100,8,19
+CTD,I42,Cardiomyopathy,100,9,20
+CTD,I42,Cardiomyopathy,100,10,18
+DisGeNET,I42,Cardiomyopathy,100,1,41
+DisGeNET,I42,Cardiomyopathy,100,2,25
+DisGeNET,I42,Cardiomyopathy,100,3,38
+DisGeNET,I42,Cardiomyopathy,100,4,34
+DisGeNET,I42,Cardiomyopathy,100,5,36
+DisGeNET,I42,Cardiomyopathy,100,6,29
+DisGeNET,I42,Cardiomyopathy,100,7,30
+DisGeNET,I42,Cardiomyopathy,100,8,28
+DisGeNET,I42,Cardiomyopathy,100,9,39
+DisGeNET,I42,Cardiomyopathy,100,10,42
+CTD,I42,Cardiomyopathy,200,1,28
+CTD,I42,Cardiomyopathy,200,2,20
+CTD,I42,Cardiomyopathy,200,3,30
+CTD,I42,Cardiomyopathy,200,4,24
+CTD,I42,Cardiomyopathy,200,5,31
+CTD,I42,Cardiomyopathy,200,6,22
+CTD,I42,Cardiomyopathy,200,7,24
+CTD,I42,Cardiomyopathy,200,8,24
+CTD,I42,Cardiomyopathy,200,9,36
+CTD,I42,Cardiomyopathy,200,10,32
+DisGeNET,I42,Cardiomyopathy,200,1,73
+DisGeNET,I42,Cardiomyopathy,200,2,46
+DisGeNET,I42,Cardiomyopathy,200,3,70
+DisGeNET,I42,Cardiomyopathy,200,4,62
+DisGeNET,I42,Cardiomyopathy,200,5,74
+DisGeNET,I42,Cardiomyopathy,200,6,53
+DisGeNET,I42,Cardiomyopathy,200,7,59
+DisGeNET,I42,Cardiomyopathy,200,8,51
+DisGeNET,I42,Cardiomyopathy,200,9,78
+DisGeNET,I42,Cardiomyopathy,200,10,82
+CTD,I50,Heart failure,50,1,1
+CTD,I50,Heart failure,50,2,0
+CTD,I50,Heart failure,50,3,1
+CTD,I50,Heart failure,50,4,0
+CTD,I50,Heart failure,50,5,0
+CTD,I50,Heart failure,50,6,1
+CTD,I50,Heart failure,50,7,1
+CTD,I50,Heart failure,50,8,2
+CTD,I50,Heart failure,50,9,0
+CTD,I50,Heart failure,50,10,2
+DisGeNET,I50,Heart failure,50,1,3
+DisGeNET,I50,Heart failure,50,2,1
+DisGeNET,I50,Heart failure,50,3,3
+DisGeNET,I50,Heart failure,50,4,6
+DisGeNET,I50,Heart failure,50,5,0
+DisGeNET,I50,Heart failure,50,6,5
+DisGeNET,I50,Heart failure,50,7,4
+DisGeNET,I50,Heart failure,50,8,4
+DisGeNET,I50,Heart failure,50,9,8
+DisGeNET,I50,Heart failure,50,10,10
+CTD,I50,Heart failure,100,1,3
+CTD,I50,Heart failure,100,2,2
+CTD,I50,Heart failure,100,3,4
+CTD,I50,Heart failure,100,4,0
+CTD,I50,Heart failure,100,5,4
+CTD,I50,Heart failure,100,6,6
+CTD,I50,Heart failure,100,7,4
+CTD,I50,Heart failure,100,8,10
+CTD,I50,Heart failure,100,9,4
+CTD,I50,Heart failure,100,10,11
+DisGeNET,I50,Heart failure,100,1,17
+DisGeNET,I50,Heart failure,100,2,15
+DisGeNET,I50,Heart failure,100,3,18
+DisGeNET,I50,Heart failure,100,4,14
+DisGeNET,I50,Heart failure,100,5,15
+DisGeNET,I50,Heart failure,100,6,26
+DisGeNET,I50,Heart failure,100,7,22
+DisGeNET,I50,Heart failure,100,8,27
+DisGeNET,I50,Heart failure,100,9,29
+DisGeNET,I50,Heart failure,100,10,37
+CTD,I50,Heart failure,200,1,7
+CTD,I50,Heart failure,200,2,4
+CTD,I50,Heart failure,200,3,5
+CTD,I50,Heart failure,200,4,7
+CTD,I50,Heart failure,200,5,7
+CTD,I50,Heart failure,200,6,10
+CTD,I50,Heart failure,200,7,10
+CTD,I50,Heart failure,200,8,14
+CTD,I50,Heart failure,200,9,10
+CTD,I50,Heart failure,200,10,15
+DisGeNET,I50,Heart failure,200,1,40
+DisGeNET,I50,Heart failure,200,2,33
+DisGeNET,I50,Heart failure,200,3,28
+DisGeNET,I50,Heart failure,200,4,44
+DisGeNET,I50,Heart failure,200,5,33
+DisGeNET,I50,Heart failure,200,6,48
+DisGeNET,I50,Heart failure,200,7,48
+DisGeNET,I50,Heart failure,200,8,57
+DisGeNET,I50,Heart failure,200,9,61
+DisGeNET,I50,Heart failure,200,10,76
+CTD,I63,Cerebral infarction,50,1,0
+CTD,I63,Cerebral infarction,50,2,0
+CTD,I63,Cerebral infarction,50,3,1
+CTD,I63,Cerebral infarction,50,4,0
+CTD,I63,Cerebral infarction,50,5,0
+CTD,I63,Cerebral infarction,50,6,1
+CTD,I63,Cerebral infarction,50,7,0
+CTD,I63,Cerebral infarction,50,8,0
+CTD,I63,Cerebral infarction,50,9,0
+CTD,I63,Cerebral infarction,50,10,0
+DisGeNET,I63,Cerebral infarction,50,1,1
+DisGeNET,I63,Cerebral infarction,50,2,2
+DisGeNET,I63,Cerebral infarction,50,3,3
+DisGeNET,I63,Cerebral infarction,50,4,3
+DisGeNET,I63,Cerebral infarction,50,5,1
+DisGeNET,I63,Cerebral infarction,50,6,4
+DisGeNET,I63,Cerebral infarction,50,7,6
+DisGeNET,I63,Cerebral infarction,50,8,3
+DisGeNET,I63,Cerebral infarction,50,9,4
+DisGeNET,I63,Cerebral infarction,50,10,7
+CTD,I63,Cerebral infarction,100,1,1
+CTD,I63,Cerebral infarction,100,2,1
+CTD,I63,Cerebral infarction,100,3,2
+CTD,I63,Cerebral infarction,100,4,4
+CTD,I63,Cerebral infarction,100,5,1
+CTD,I63,Cerebral infarction,100,6,3
+CTD,I63,Cerebral infarction,100,7,2
+CTD,I63,Cerebral infarction,100,8,1
+CTD,I63,Cerebral infarction,100,9,2
+CTD,I63,Cerebral infarction,100,10,1
+DisGeNET,I63,Cerebral infarction,100,1,8
+DisGeNET,I63,Cerebral infarction,100,2,11
+DisGeNET,I63,Cerebral infarction,100,3,16
+DisGeNET,I63,Cerebral infarction,100,4,20
+DisGeNET,I63,Cerebral infarction,100,5,13
+DisGeNET,I63,Cerebral infarction,100,6,20
+DisGeNET,I63,Cerebral infarction,100,7,21
+DisGeNET,I63,Cerebral infarction,100,8,14
+DisGeNET,I63,Cerebral infarction,100,9,18
+DisGeNET,I63,Cerebral infarction,100,10,21
+CTD,I63,Cerebral infarction,200,1,2
+CTD,I63,Cerebral infarction,200,2,2
+CTD,I63,Cerebral infarction,200,3,5
+CTD,I63,Cerebral infarction,200,4,8
+CTD,I63,Cerebral infarction,200,5,5
+CTD,I63,Cerebral infarction,200,6,6
+CTD,I63,Cerebral infarction,200,7,6
+CTD,I63,Cerebral infarction,200,8,5
+CTD,I63,Cerebral infarction,200,9,6
+CTD,I63,Cerebral infarction,200,10,6
+DisGeNET,I63,Cerebral infarction,200,1,18
+DisGeNET,I63,Cerebral infarction,200,2,21
+DisGeNET,I63,Cerebral infarction,200,3,27
+DisGeNET,I63,Cerebral infarction,200,4,51
+DisGeNET,I63,Cerebral infarction,200,5,26
+DisGeNET,I63,Cerebral infarction,200,6,38
+DisGeNET,I63,Cerebral infarction,200,7,42
+DisGeNET,I63,Cerebral infarction,200,8,24
+DisGeNET,I63,Cerebral infarction,200,9,33
+DisGeNET,I63,Cerebral infarction,200,10,44
+CTD,I70,Atherosclerosis,50,1,1
+CTD,I70,Atherosclerosis,50,2,1
+CTD,I70,Atherosclerosis,50,3,0
+CTD,I70,Atherosclerosis,50,4,0
+CTD,I70,Atherosclerosis,50,5,1
+CTD,I70,Atherosclerosis,50,6,1
+CTD,I70,Atherosclerosis,50,7,1
+CTD,I70,Atherosclerosis,50,8,2
+CTD,I70,Atherosclerosis,50,9,0
+CTD,I70,Atherosclerosis,50,10,1
+DisGeNET,I70,Atherosclerosis,50,1,5
+DisGeNET,I70,Atherosclerosis,50,2,8
+DisGeNET,I70,Atherosclerosis,50,3,8
+DisGeNET,I70,Atherosclerosis,50,4,7
+DisGeNET,I70,Atherosclerosis,50,5,8
+DisGeNET,I70,Atherosclerosis,50,6,6
+DisGeNET,I70,Atherosclerosis,50,7,7
+DisGeNET,I70,Atherosclerosis,50,8,14
+DisGeNET,I70,Atherosclerosis,50,9,10
+DisGeNET,I70,Atherosclerosis,50,10,8
+CTD,I70,Atherosclerosis,100,1,4
+CTD,I70,Atherosclerosis,100,2,5
+CTD,I70,Atherosclerosis,100,3,2
+CTD,I70,Atherosclerosis,100,4,2
+CTD,I70,Atherosclerosis,100,5,3
+CTD,I70,Atherosclerosis,100,6,1
+CTD,I70,Atherosclerosis,100,7,4
+CTD,I70,Atherosclerosis,100,8,3
+CTD,I70,Atherosclerosis,100,9,2
+CTD,I70,Atherosclerosis,100,10,1
+DisGeNET,I70,Atherosclerosis,100,1,25
+DisGeNET,I70,Atherosclerosis,100,2,34
+DisGeNET,I70,Atherosclerosis,100,3,29
+DisGeNET,I70,Atherosclerosis,100,4,21
+DisGeNET,I70,Atherosclerosis,100,5,28
+DisGeNET,I70,Atherosclerosis,100,6,20
+DisGeNET,I70,Atherosclerosis,100,7,28
+DisGeNET,I70,Atherosclerosis,100,8,35
+DisGeNET,I70,Atherosclerosis,100,9,27
+DisGeNET,I70,Atherosclerosis,100,10,26
+CTD,I70,Atherosclerosis,200,1,5
+CTD,I70,Atherosclerosis,200,2,9
+CTD,I70,Atherosclerosis,200,3,9
+CTD,I70,Atherosclerosis,200,4,5
+CTD,I70,Atherosclerosis,200,5,8
+CTD,I70,Atherosclerosis,200,6,2
+CTD,I70,Atherosclerosis,200,7,9
+CTD,I70,Atherosclerosis,200,8,9
+CTD,I70,Atherosclerosis,200,9,6
+CTD,I70,Atherosclerosis,200,10,5
+DisGeNET,I70,Atherosclerosis,200,1,53
+DisGeNET,I70,Atherosclerosis,200,2,75
+DisGeNET,I70,Atherosclerosis,200,3,60
+DisGeNET,I70,Atherosclerosis,200,4,58
+DisGeNET,I70,Atherosclerosis,200,5,64
+DisGeNET,I70,Atherosclerosis,200,6,38
+DisGeNET,I70,Atherosclerosis,200,7,72
+DisGeNET,I70,Atherosclerosis,200,8,73
+DisGeNET,I70,Atherosclerosis,200,9,64
+DisGeNET,I70,Atherosclerosis,200,10,68
+CTD,I95,Hypotension,50,1,3
+CTD,I95,Hypotension,50,2,1
+CTD,I95,Hypotension,50,3,1
+CTD,I95,Hypotension,50,4,0
+CTD,I95,Hypotension,50,5,0
+CTD,I95,Hypotension,50,6,1
+CTD,I95,Hypotension,50,7,0
+CTD,I95,Hypotension,50,8,0
+CTD,I95,Hypotension,50,9,1
+CTD,I95,Hypotension,50,10,0
+DisGeNET,I95,Hypotension,50,1,2
+DisGeNET,I95,Hypotension,50,2,1
+DisGeNET,I95,Hypotension,50,3,1
+DisGeNET,I95,Hypotension,50,4,0
+DisGeNET,I95,Hypotension,50,5,1
+DisGeNET,I95,Hypotension,50,6,1
+DisGeNET,I95,Hypotension,50,7,1
+DisGeNET,I95,Hypotension,50,8,1
+DisGeNET,I95,Hypotension,50,9,2
+DisGeNET,I95,Hypotension,50,10,0
+CTD,I95,Hypotension,100,1,7
+CTD,I95,Hypotension,100,2,6
+CTD,I95,Hypotension,100,3,6
+CTD,I95,Hypotension,100,4,5
+CTD,I95,Hypotension,100,5,4
+CTD,I95,Hypotension,100,6,3
+CTD,I95,Hypotension,100,7,4
+CTD,I95,Hypotension,100,8,5
+CTD,I95,Hypotension,100,9,6
+CTD,I95,Hypotension,100,10,6
+DisGeNET,I95,Hypotension,100,1,6
+DisGeNET,I95,Hypotension,100,2,6
+DisGeNET,I95,Hypotension,100,3,7
+DisGeNET,I95,Hypotension,100,4,6
+DisGeNET,I95,Hypotension,100,5,6
+DisGeNET,I95,Hypotension,100,6,4
+DisGeNET,I95,Hypotension,100,7,5
+DisGeNET,I95,Hypotension,100,8,6
+DisGeNET,I95,Hypotension,100,9,8
+DisGeNET,I95,Hypotension,100,10,7
+CTD,I95,Hypotension,200,1,7
+CTD,I95,Hypotension,200,2,8
+CTD,I95,Hypotension,200,3,7
+CTD,I95,Hypotension,200,4,6
+CTD,I95,Hypotension,200,5,6
+CTD,I95,Hypotension,200,6,6
+CTD,I95,Hypotension,200,7,6
+CTD,I95,Hypotension,200,8,8
+CTD,I95,Hypotension,200,9,8
+CTD,I95,Hypotension,200,10,7
+DisGeNET,I95,Hypotension,200,1,6
+DisGeNET,I95,Hypotension,200,2,9
+DisGeNET,I95,Hypotension,200,3,9
+DisGeNET,I95,Hypotension,200,4,8
+DisGeNET,I95,Hypotension,200,5,8
+DisGeNET,I95,Hypotension,200,6,7
+DisGeNET,I95,Hypotension,200,7,9
+DisGeNET,I95,Hypotension,200,8,10
+DisGeNET,I95,Hypotension,200,9,10
+DisGeNET,I95,Hypotension,200,10,8
+CTD,J33,Nasal polyp,50,1,0
+CTD,J33,Nasal polyp,50,2,0
+CTD,J33,Nasal polyp,50,3,0
+CTD,J33,Nasal polyp,50,4,0
+CTD,J33,Nasal polyp,50,5,0
+CTD,J33,Nasal polyp,50,6,1
+CTD,J33,Nasal polyp,50,7,1
+CTD,J33,Nasal polyp,50,8,0
+CTD,J33,Nasal polyp,50,9,1
+CTD,J33,Nasal polyp,50,10,0
+DisGeNET,J33,Nasal polyp,50,1,21
+DisGeNET,J33,Nasal polyp,50,2,18
+DisGeNET,J33,Nasal polyp,50,3,15
+DisGeNET,J33,Nasal polyp,50,4,24
+DisGeNET,J33,Nasal polyp,50,5,15
+DisGeNET,J33,Nasal polyp,50,6,24
+DisGeNET,J33,Nasal polyp,50,7,23
+DisGeNET,J33,Nasal polyp,50,8,18
+DisGeNET,J33,Nasal polyp,50,9,17
+DisGeNET,J33,Nasal polyp,50,10,12
+CTD,J33,Nasal polyp,100,1,1
+CTD,J33,Nasal polyp,100,2,0
+CTD,J33,Nasal polyp,100,3,0
+CTD,J33,Nasal polyp,100,4,0
+CTD,J33,Nasal polyp,100,5,0
+CTD,J33,Nasal polyp,100,6,1
+CTD,J33,Nasal polyp,100,7,1
+CTD,J33,Nasal polyp,100,8,0
+CTD,J33,Nasal polyp,100,9,1
+CTD,J33,Nasal polyp,100,10,0
+DisGeNET,J33,Nasal polyp,100,1,46
+DisGeNET,J33,Nasal polyp,100,2,43
+DisGeNET,J33,Nasal polyp,100,3,40
+DisGeNET,J33,Nasal polyp,100,4,56
+DisGeNET,J33,Nasal polyp,100,5,44
+DisGeNET,J33,Nasal polyp,100,6,51
+DisGeNET,J33,Nasal polyp,100,7,52
+DisGeNET,J33,Nasal polyp,100,8,45
+DisGeNET,J33,Nasal polyp,100,9,39
+DisGeNET,J33,Nasal polyp,100,10,46
+CTD,J33,Nasal polyp,200,1,1
+CTD,J33,Nasal polyp,200,2,1
+CTD,J33,Nasal polyp,200,3,1
+CTD,J33,Nasal polyp,200,4,1
+CTD,J33,Nasal polyp,200,5,1
+CTD,J33,Nasal polyp,200,6,2
+CTD,J33,Nasal polyp,200,7,2
+CTD,J33,Nasal polyp,200,8,1
+CTD,J33,Nasal polyp,200,9,2
+CTD,J33,Nasal polyp,200,10,1
+DisGeNET,J33,Nasal polyp,200,1,76
+DisGeNET,J33,Nasal polyp,200,2,77
+DisGeNET,J33,Nasal polyp,200,3,74
+DisGeNET,J33,Nasal polyp,200,4,84
+DisGeNET,J33,Nasal polyp,200,5,69
+DisGeNET,J33,Nasal polyp,200,6,89
+DisGeNET,J33,Nasal polyp,200,7,82
+DisGeNET,J33,Nasal polyp,200,8,76
+DisGeNET,J33,Nasal polyp,200,9,73
+DisGeNET,J33,Nasal polyp,200,10,74
+CTD,J43,Emphysema,50,1,0
+CTD,J43,Emphysema,50,2,1
+CTD,J43,Emphysema,50,3,1
+CTD,J43,Emphysema,50,4,2
+CTD,J43,Emphysema,50,5,2
+CTD,J43,Emphysema,50,6,1
+CTD,J43,Emphysema,50,7,0
+CTD,J43,Emphysema,50,8,2
+CTD,J43,Emphysema,50,9,2
+CTD,J43,Emphysema,50,10,0
+DisGeNET,J43,Emphysema,50,1,6
+DisGeNET,J43,Emphysema,50,2,5
+DisGeNET,J43,Emphysema,50,3,12
+DisGeNET,J43,Emphysema,50,4,9
+DisGeNET,J43,Emphysema,50,5,9
+DisGeNET,J43,Emphysema,50,6,12
+DisGeNET,J43,Emphysema,50,7,10
+DisGeNET,J43,Emphysema,50,8,10
+DisGeNET,J43,Emphysema,50,9,9
+DisGeNET,J43,Emphysema,50,10,8
+CTD,J43,Emphysema,100,1,1
+CTD,J43,Emphysema,100,2,2
+CTD,J43,Emphysema,100,3,3
+CTD,J43,Emphysema,100,4,3
+CTD,J43,Emphysema,100,5,2
+CTD,J43,Emphysema,100,6,3
+CTD,J43,Emphysema,100,7,2
+CTD,J43,Emphysema,100,8,2
+CTD,J43,Emphysema,100,9,2
+CTD,J43,Emphysema,100,10,1
+DisGeNET,J43,Emphysema,100,1,29
+DisGeNET,J43,Emphysema,100,2,26
+DisGeNET,J43,Emphysema,100,3,36
+DisGeNET,J43,Emphysema,100,4,30
+DisGeNET,J43,Emphysema,100,5,27
+DisGeNET,J43,Emphysema,100,6,34
+DisGeNET,J43,Emphysema,100,7,33
+DisGeNET,J43,Emphysema,100,8,29
+DisGeNET,J43,Emphysema,100,9,31
+DisGeNET,J43,Emphysema,100,10,25
+CTD,J43,Emphysema,200,1,4
+CTD,J43,Emphysema,200,2,5
+CTD,J43,Emphysema,200,3,3
+CTD,J43,Emphysema,200,4,4
+CTD,J43,Emphysema,200,5,3
+CTD,J43,Emphysema,200,6,3
+CTD,J43,Emphysema,200,7,3
+CTD,J43,Emphysema,200,8,4
+CTD,J43,Emphysema,200,9,3
+CTD,J43,Emphysema,200,10,4
+DisGeNET,J43,Emphysema,200,1,49
+DisGeNET,J43,Emphysema,200,2,46
+DisGeNET,J43,Emphysema,200,3,48
+DisGeNET,J43,Emphysema,200,4,50
+DisGeNET,J43,Emphysema,200,5,44
+DisGeNET,J43,Emphysema,200,6,49
+DisGeNET,J43,Emphysema,200,7,48
+DisGeNET,J43,Emphysema,200,8,50
+DisGeNET,J43,Emphysema,200,9,54
+DisGeNET,J43,Emphysema,200,10,45
+CTD,K11_HERNIA,Hernia,50,1,1
+CTD,K11_HERNIA,Hernia,50,2,1
+CTD,K11_HERNIA,Hernia,50,3,1
+CTD,K11_HERNIA,Hernia,50,4,1
+CTD,K11_HERNIA,Hernia,50,5,1
+CTD,K11_HERNIA,Hernia,50,6,1
+CTD,K11_HERNIA,Hernia,50,7,1
+CTD,K11_HERNIA,Hernia,50,8,1
+CTD,K11_HERNIA,Hernia,50,9,1
+CTD,K11_HERNIA,Hernia,50,10,1
+DisGeNET,K11_HERNIA,Hernia,50,1,2
+DisGeNET,K11_HERNIA,Hernia,50,2,1
+DisGeNET,K11_HERNIA,Hernia,50,3,3
+DisGeNET,K11_HERNIA,Hernia,50,4,1
+DisGeNET,K11_HERNIA,Hernia,50,5,1
+DisGeNET,K11_HERNIA,Hernia,50,6,1
+DisGeNET,K11_HERNIA,Hernia,50,7,1
+DisGeNET,K11_HERNIA,Hernia,50,8,2
+DisGeNET,K11_HERNIA,Hernia,50,9,2
+DisGeNET,K11_HERNIA,Hernia,50,10,0
+CTD,K11_HERNIA,Hernia,100,1,3
+CTD,K11_HERNIA,Hernia,100,2,3
+CTD,K11_HERNIA,Hernia,100,3,4
+CTD,K11_HERNIA,Hernia,100,4,3
+CTD,K11_HERNIA,Hernia,100,5,4
+CTD,K11_HERNIA,Hernia,100,6,3
+CTD,K11_HERNIA,Hernia,100,7,3
+CTD,K11_HERNIA,Hernia,100,8,2
+CTD,K11_HERNIA,Hernia,100,9,4
+CTD,K11_HERNIA,Hernia,100,10,3
+DisGeNET,K11_HERNIA,Hernia,100,1,11
+DisGeNET,K11_HERNIA,Hernia,100,2,6
+DisGeNET,K11_HERNIA,Hernia,100,3,13
+DisGeNET,K11_HERNIA,Hernia,100,4,7
+DisGeNET,K11_HERNIA,Hernia,100,5,7
+DisGeNET,K11_HERNIA,Hernia,100,6,7
+DisGeNET,K11_HERNIA,Hernia,100,7,7
+DisGeNET,K11_HERNIA,Hernia,100,8,6
+DisGeNET,K11_HERNIA,Hernia,100,9,8
+DisGeNET,K11_HERNIA,Hernia,100,10,5
+CTD,K11_HERNIA,Hernia,200,1,5
+CTD,K11_HERNIA,Hernia,200,2,5
+CTD,K11_HERNIA,Hernia,200,3,8
+CTD,K11_HERNIA,Hernia,200,4,5
+CTD,K11_HERNIA,Hernia,200,5,4
+CTD,K11_HERNIA,Hernia,200,6,6
+CTD,K11_HERNIA,Hernia,200,7,5
+CTD,K11_HERNIA,Hernia,200,8,5
+CTD,K11_HERNIA,Hernia,200,9,5
+CTD,K11_HERNIA,Hernia,200,10,6
+DisGeNET,K11_HERNIA,Hernia,200,1,16
+DisGeNET,K11_HERNIA,Hernia,200,2,10
+DisGeNET,K11_HERNIA,Hernia,200,3,19
+DisGeNET,K11_HERNIA,Hernia,200,4,9
+DisGeNET,K11_HERNIA,Hernia,200,5,10
+DisGeNET,K11_HERNIA,Hernia,200,6,13
+DisGeNET,K11_HERNIA,Hernia,200,7,11
+DisGeNET,K11_HERNIA,Hernia,200,8,13
+DisGeNET,K11_HERNIA,Hernia,200,9,10
+DisGeNET,K11_HERNIA,Hernia,200,10,11
+CTD,K26,Duodenal ulcer,50,1,1
+CTD,K26,Duodenal ulcer,50,2,1
+CTD,K26,Duodenal ulcer,50,3,1
+CTD,K26,Duodenal ulcer,50,4,1
+CTD,K26,Duodenal ulcer,50,5,1
+CTD,K26,Duodenal ulcer,50,6,0
+CTD,K26,Duodenal ulcer,50,7,1
+CTD,K26,Duodenal ulcer,50,8,2
+CTD,K26,Duodenal ulcer,50,9,0
+CTD,K26,Duodenal ulcer,50,10,2
+DisGeNET,K26,Duodenal ulcer,50,1,5
+DisGeNET,K26,Duodenal ulcer,50,2,7
+DisGeNET,K26,Duodenal ulcer,50,3,5
+DisGeNET,K26,Duodenal ulcer,50,4,6
+DisGeNET,K26,Duodenal ulcer,50,5,3
+DisGeNET,K26,Duodenal ulcer,50,6,7
+DisGeNET,K26,Duodenal ulcer,50,7,4
+DisGeNET,K26,Duodenal ulcer,50,8,6
+DisGeNET,K26,Duodenal ulcer,50,9,4
+DisGeNET,K26,Duodenal ulcer,50,10,7
+CTD,K26,Duodenal ulcer,100,1,1
+CTD,K26,Duodenal ulcer,100,2,3
+CTD,K26,Duodenal ulcer,100,3,2
+CTD,K26,Duodenal ulcer,100,4,2
+CTD,K26,Duodenal ulcer,100,5,2
+CTD,K26,Duodenal ulcer,100,6,1
+CTD,K26,Duodenal ulcer,100,7,3
+CTD,K26,Duodenal ulcer,100,8,3
+CTD,K26,Duodenal ulcer,100,9,2
+CTD,K26,Duodenal ulcer,100,10,2
+DisGeNET,K26,Duodenal ulcer,100,1,13
+DisGeNET,K26,Duodenal ulcer,100,2,19
+DisGeNET,K26,Duodenal ulcer,100,3,15
+DisGeNET,K26,Duodenal ulcer,100,4,16
+DisGeNET,K26,Duodenal ulcer,100,5,12
+DisGeNET,K26,Duodenal ulcer,100,6,16
+DisGeNET,K26,Duodenal ulcer,100,7,18
+DisGeNET,K26,Duodenal ulcer,100,8,11
+DisGeNET,K26,Duodenal ulcer,100,9,11
+DisGeNET,K26,Duodenal ulcer,100,10,15
+CTD,K26,Duodenal ulcer,200,1,3
+CTD,K26,Duodenal ulcer,200,2,3
+CTD,K26,Duodenal ulcer,200,3,3
+CTD,K26,Duodenal ulcer,200,4,2
+CTD,K26,Duodenal ulcer,200,5,3
+CTD,K26,Duodenal ulcer,200,6,2
+CTD,K26,Duodenal ulcer,200,7,3
+CTD,K26,Duodenal ulcer,200,8,3
+CTD,K26,Duodenal ulcer,200,9,2
+CTD,K26,Duodenal ulcer,200,10,3
+DisGeNET,K26,Duodenal ulcer,200,1,22
+DisGeNET,K26,Duodenal ulcer,200,2,22
+DisGeNET,K26,Duodenal ulcer,200,3,22
+DisGeNET,K26,Duodenal ulcer,200,4,22
+DisGeNET,K26,Duodenal ulcer,200,5,20
+DisGeNET,K26,Duodenal ulcer,200,6,23
+DisGeNET,K26,Duodenal ulcer,200,7,24
+DisGeNET,K26,Duodenal ulcer,200,8,19
+DisGeNET,K26,Duodenal ulcer,200,9,22
+DisGeNET,K26,Duodenal ulcer,200,10,20
+CTD,K50,Crohn's disease,50,1,6
+CTD,K50,Crohn's disease,50,2,5
+CTD,K50,Crohn's disease,50,3,6
+CTD,K50,Crohn's disease,50,4,2
+CTD,K50,Crohn's disease,50,5,4
+CTD,K50,Crohn's disease,50,6,5
+CTD,K50,Crohn's disease,50,7,2
+CTD,K50,Crohn's disease,50,8,5
+CTD,K50,Crohn's disease,50,9,4
+CTD,K50,Crohn's disease,50,10,4
+DisGeNET,K50,Crohn's disease,50,1,26
+DisGeNET,K50,Crohn's disease,50,2,19
+DisGeNET,K50,Crohn's disease,50,3,34
+DisGeNET,K50,Crohn's disease,50,4,30
+DisGeNET,K50,Crohn's disease,50,5,25
+DisGeNET,K50,Crohn's disease,50,6,28
+DisGeNET,K50,Crohn's disease,50,7,15
+DisGeNET,K50,Crohn's disease,50,8,22
+DisGeNET,K50,Crohn's disease,50,9,30
+DisGeNET,K50,Crohn's disease,50,10,25
+CTD,K50,Crohn's disease,100,1,11
+CTD,K50,Crohn's disease,100,2,11
+CTD,K50,Crohn's disease,100,3,13
+CTD,K50,Crohn's disease,100,4,8
+CTD,K50,Crohn's disease,100,5,9
+CTD,K50,Crohn's disease,100,6,11
+CTD,K50,Crohn's disease,100,7,8
+CTD,K50,Crohn's disease,100,8,11
+CTD,K50,Crohn's disease,100,9,9
+CTD,K50,Crohn's disease,100,10,10
+DisGeNET,K50,Crohn's disease,100,1,62
+DisGeNET,K50,Crohn's disease,100,2,61
+DisGeNET,K50,Crohn's disease,100,3,75
+DisGeNET,K50,Crohn's disease,100,4,73
+DisGeNET,K50,Crohn's disease,100,5,67
+DisGeNET,K50,Crohn's disease,100,6,72
+DisGeNET,K50,Crohn's disease,100,7,51
+DisGeNET,K50,Crohn's disease,100,8,59
+DisGeNET,K50,Crohn's disease,100,9,70
+DisGeNET,K50,Crohn's disease,100,10,63
+CTD,K50,Crohn's disease,200,1,16
+CTD,K50,Crohn's disease,200,2,17
+CTD,K50,Crohn's disease,200,3,20
+CTD,K50,Crohn's disease,200,4,16
+CTD,K50,Crohn's disease,200,5,13
+CTD,K50,Crohn's disease,200,6,20
+CTD,K50,Crohn's disease,200,7,12
+CTD,K50,Crohn's disease,200,8,15
+CTD,K50,Crohn's disease,200,9,16
+CTD,K50,Crohn's disease,200,10,17
+DisGeNET,K50,Crohn's disease,200,1,124
+DisGeNET,K50,Crohn's disease,200,2,134
+DisGeNET,K50,Crohn's disease,200,3,147
+DisGeNET,K50,Crohn's disease,200,4,144
+DisGeNET,K50,Crohn's disease,200,5,136
+DisGeNET,K50,Crohn's disease,200,6,144
+DisGeNET,K50,Crohn's disease,200,7,114
+DisGeNET,K50,Crohn's disease,200,8,130
+DisGeNET,K50,Crohn's disease,200,9,141
+DisGeNET,K50,Crohn's disease,200,10,124
+CTD,K51,Ulcerative colitis,50,1,3
+CTD,K51,Ulcerative colitis,50,2,3
+CTD,K51,Ulcerative colitis,50,3,5
+CTD,K51,Ulcerative colitis,50,4,2
+CTD,K51,Ulcerative colitis,50,5,4
+CTD,K51,Ulcerative colitis,50,6,4
+CTD,K51,Ulcerative colitis,50,7,2
+CTD,K51,Ulcerative colitis,50,8,4
+CTD,K51,Ulcerative colitis,50,9,6
+CTD,K51,Ulcerative colitis,50,10,5
+DisGeNET,K51,Ulcerative colitis,50,1,26
+DisGeNET,K51,Ulcerative colitis,50,2,28
+DisGeNET,K51,Ulcerative colitis,50,3,37
+DisGeNET,K51,Ulcerative colitis,50,4,25
+DisGeNET,K51,Ulcerative colitis,50,5,22
+DisGeNET,K51,Ulcerative colitis,50,6,30
+DisGeNET,K51,Ulcerative colitis,50,7,23
+DisGeNET,K51,Ulcerative colitis,50,8,25
+DisGeNET,K51,Ulcerative colitis,50,9,26
+DisGeNET,K51,Ulcerative colitis,50,10,26
+CTD,K51,Ulcerative colitis,100,1,14
+CTD,K51,Ulcerative colitis,100,2,11
+CTD,K51,Ulcerative colitis,100,3,12
+CTD,K51,Ulcerative colitis,100,4,11
+CTD,K51,Ulcerative colitis,100,5,11
+CTD,K51,Ulcerative colitis,100,6,12
+CTD,K51,Ulcerative colitis,100,7,11
+CTD,K51,Ulcerative colitis,100,8,10
+CTD,K51,Ulcerative colitis,100,9,12
+CTD,K51,Ulcerative colitis,100,10,14
+DisGeNET,K51,Ulcerative colitis,100,1,65
+DisGeNET,K51,Ulcerative colitis,100,2,66
+DisGeNET,K51,Ulcerative colitis,100,3,77
+DisGeNET,K51,Ulcerative colitis,100,4,63
+DisGeNET,K51,Ulcerative colitis,100,5,60
+DisGeNET,K51,Ulcerative colitis,100,6,70
+DisGeNET,K51,Ulcerative colitis,100,7,65
+DisGeNET,K51,Ulcerative colitis,100,8,64
+DisGeNET,K51,Ulcerative colitis,100,9,66
+DisGeNET,K51,Ulcerative colitis,100,10,67
+CTD,K51,Ulcerative colitis,200,1,18
+CTD,K51,Ulcerative colitis,200,2,18
+CTD,K51,Ulcerative colitis,200,3,20
+CTD,K51,Ulcerative colitis,200,4,14
+CTD,K51,Ulcerative colitis,200,5,16
+CTD,K51,Ulcerative colitis,200,6,20
+CTD,K51,Ulcerative colitis,200,7,15
+CTD,K51,Ulcerative colitis,200,8,14
+CTD,K51,Ulcerative colitis,200,9,18
+CTD,K51,Ulcerative colitis,200,10,20
+DisGeNET,K51,Ulcerative colitis,200,1,130
+DisGeNET,K51,Ulcerative colitis,200,2,129
+DisGeNET,K51,Ulcerative colitis,200,3,148
+DisGeNET,K51,Ulcerative colitis,200,4,134
+DisGeNET,K51,Ulcerative colitis,200,5,117
+DisGeNET,K51,Ulcerative colitis,200,6,145
+DisGeNET,K51,Ulcerative colitis,200,7,131
+DisGeNET,K51,Ulcerative colitis,200,8,121
+DisGeNET,K51,Ulcerative colitis,200,9,131
+DisGeNET,K51,Ulcerative colitis,200,10,134
+CTD,K80,Cholelithiasis,50,1,2
+CTD,K80,Cholelithiasis,50,2,3
+CTD,K80,Cholelithiasis,50,3,2
+CTD,K80,Cholelithiasis,50,4,2
+CTD,K80,Cholelithiasis,50,5,3
+CTD,K80,Cholelithiasis,50,6,2
+CTD,K80,Cholelithiasis,50,7,2
+CTD,K80,Cholelithiasis,50,8,2
+CTD,K80,Cholelithiasis,50,9,3
+CTD,K80,Cholelithiasis,50,10,3
+DisGeNET,K80,Cholelithiasis,50,1,16
+DisGeNET,K80,Cholelithiasis,50,2,15
+DisGeNET,K80,Cholelithiasis,50,3,16
+DisGeNET,K80,Cholelithiasis,50,4,14
+DisGeNET,K80,Cholelithiasis,50,5,16
+DisGeNET,K80,Cholelithiasis,50,6,12
+DisGeNET,K80,Cholelithiasis,50,7,13
+DisGeNET,K80,Cholelithiasis,50,8,17
+DisGeNET,K80,Cholelithiasis,50,9,14
+DisGeNET,K80,Cholelithiasis,50,10,15
+CTD,K80,Cholelithiasis,100,1,3
+CTD,K80,Cholelithiasis,100,2,3
+CTD,K80,Cholelithiasis,100,3,3
+CTD,K80,Cholelithiasis,100,4,3
+CTD,K80,Cholelithiasis,100,5,3
+CTD,K80,Cholelithiasis,100,6,3
+CTD,K80,Cholelithiasis,100,7,3
+CTD,K80,Cholelithiasis,100,8,2
+CTD,K80,Cholelithiasis,100,9,3
+CTD,K80,Cholelithiasis,100,10,3
+DisGeNET,K80,Cholelithiasis,100,1,32
+DisGeNET,K80,Cholelithiasis,100,2,33
+DisGeNET,K80,Cholelithiasis,100,3,34
+DisGeNET,K80,Cholelithiasis,100,4,31
+DisGeNET,K80,Cholelithiasis,100,5,32
+DisGeNET,K80,Cholelithiasis,100,6,29
+DisGeNET,K80,Cholelithiasis,100,7,32
+DisGeNET,K80,Cholelithiasis,100,8,33
+DisGeNET,K80,Cholelithiasis,100,9,31
+DisGeNET,K80,Cholelithiasis,100,10,32
+CTD,K80,Cholelithiasis,200,1,4
+CTD,K80,Cholelithiasis,200,2,3
+CTD,K80,Cholelithiasis,200,3,3
+CTD,K80,Cholelithiasis,200,4,3
+CTD,K80,Cholelithiasis,200,5,3
+CTD,K80,Cholelithiasis,200,6,4
+CTD,K80,Cholelithiasis,200,7,3
+CTD,K80,Cholelithiasis,200,8,3
+CTD,K80,Cholelithiasis,200,9,3
+CTD,K80,Cholelithiasis,200,10,3
+DisGeNET,K80,Cholelithiasis,200,1,47
+DisGeNET,K80,Cholelithiasis,200,2,55
+DisGeNET,K80,Cholelithiasis,200,3,54
+DisGeNET,K80,Cholelithiasis,200,4,47
+DisGeNET,K80,Cholelithiasis,200,5,52
+DisGeNET,K80,Cholelithiasis,200,6,43
+DisGeNET,K80,Cholelithiasis,200,7,45
+DisGeNET,K80,Cholelithiasis,200,8,50
+DisGeNET,K80,Cholelithiasis,200,9,48
+DisGeNET,K80,Cholelithiasis,200,10,55
+CTD,L29,Pruritus,50,1,0
+CTD,L29,Pruritus,50,2,0
+CTD,L29,Pruritus,50,3,0
+CTD,L29,Pruritus,50,4,0
+CTD,L29,Pruritus,50,5,0
+CTD,L29,Pruritus,50,6,0
+CTD,L29,Pruritus,50,7,0
+CTD,L29,Pruritus,50,8,0
+CTD,L29,Pruritus,50,9,0
+CTD,L29,Pruritus,50,10,0
+DisGeNET,L29,Pruritus,50,1,1
+DisGeNET,L29,Pruritus,50,2,1
+DisGeNET,L29,Pruritus,50,3,1
+DisGeNET,L29,Pruritus,50,4,0
+DisGeNET,L29,Pruritus,50,5,0
+DisGeNET,L29,Pruritus,50,6,1
+DisGeNET,L29,Pruritus,50,7,0
+DisGeNET,L29,Pruritus,50,8,1
+DisGeNET,L29,Pruritus,50,9,0
+DisGeNET,L29,Pruritus,50,10,0
+CTD,L29,Pruritus,100,1,0
+CTD,L29,Pruritus,100,2,0
+CTD,L29,Pruritus,100,3,0
+CTD,L29,Pruritus,100,4,0
+CTD,L29,Pruritus,100,5,0
+CTD,L29,Pruritus,100,6,0
+CTD,L29,Pruritus,100,7,0
+CTD,L29,Pruritus,100,8,0
+CTD,L29,Pruritus,100,9,0
+CTD,L29,Pruritus,100,10,0
+DisGeNET,L29,Pruritus,100,1,2
+DisGeNET,L29,Pruritus,100,2,2
+DisGeNET,L29,Pruritus,100,3,1
+DisGeNET,L29,Pruritus,100,4,1
+DisGeNET,L29,Pruritus,100,5,0
+DisGeNET,L29,Pruritus,100,6,1
+DisGeNET,L29,Pruritus,100,7,0
+DisGeNET,L29,Pruritus,100,8,1
+DisGeNET,L29,Pruritus,100,9,1
+DisGeNET,L29,Pruritus,100,10,1
+CTD,L29,Pruritus,200,1,0
+CTD,L29,Pruritus,200,2,0
+CTD,L29,Pruritus,200,3,0
+CTD,L29,Pruritus,200,4,0
+CTD,L29,Pruritus,200,5,0
+CTD,L29,Pruritus,200,6,0
+CTD,L29,Pruritus,200,7,0
+CTD,L29,Pruritus,200,8,0
+CTD,L29,Pruritus,200,9,0
+CTD,L29,Pruritus,200,10,0
+DisGeNET,L29,Pruritus,200,1,2
+DisGeNET,L29,Pruritus,200,2,4
+DisGeNET,L29,Pruritus,200,3,2
+DisGeNET,L29,Pruritus,200,4,1
+DisGeNET,L29,Pruritus,200,5,2
+DisGeNET,L29,Pruritus,200,6,4
+DisGeNET,L29,Pruritus,200,7,5
+DisGeNET,L29,Pruritus,200,8,2
+DisGeNET,L29,Pruritus,200,9,3
+DisGeNET,L29,Pruritus,200,10,2
+CTD,L40,Psoriasis,50,1,1
+CTD,L40,Psoriasis,50,2,1
+CTD,L40,Psoriasis,50,3,2
+CTD,L40,Psoriasis,50,4,0
+CTD,L40,Psoriasis,50,5,2
+CTD,L40,Psoriasis,50,6,2
+CTD,L40,Psoriasis,50,7,2
+CTD,L40,Psoriasis,50,8,3
+CTD,L40,Psoriasis,50,9,2
+CTD,L40,Psoriasis,50,10,2
+DisGeNET,L40,Psoriasis,50,1,17
+DisGeNET,L40,Psoriasis,50,2,14
+DisGeNET,L40,Psoriasis,50,3,17
+DisGeNET,L40,Psoriasis,50,4,17
+DisGeNET,L40,Psoriasis,50,5,17
+DisGeNET,L40,Psoriasis,50,6,15
+DisGeNET,L40,Psoriasis,50,7,19
+DisGeNET,L40,Psoriasis,50,8,17
+DisGeNET,L40,Psoriasis,50,9,18
+DisGeNET,L40,Psoriasis,50,10,18
+CTD,L40,Psoriasis,100,1,7
+CTD,L40,Psoriasis,100,2,5
+CTD,L40,Psoriasis,100,3,8
+CTD,L40,Psoriasis,100,4,6
+CTD,L40,Psoriasis,100,5,7
+CTD,L40,Psoriasis,100,6,6
+CTD,L40,Psoriasis,100,7,6
+CTD,L40,Psoriasis,100,8,6
+CTD,L40,Psoriasis,100,9,8
+CTD,L40,Psoriasis,100,10,7
+DisGeNET,L40,Psoriasis,100,1,46
+DisGeNET,L40,Psoriasis,100,2,33
+DisGeNET,L40,Psoriasis,100,3,47
+DisGeNET,L40,Psoriasis,100,4,48
+DisGeNET,L40,Psoriasis,100,5,50
+DisGeNET,L40,Psoriasis,100,6,42
+DisGeNET,L40,Psoriasis,100,7,45
+DisGeNET,L40,Psoriasis,100,8,40
+DisGeNET,L40,Psoriasis,100,9,53
+DisGeNET,L40,Psoriasis,100,10,42
+CTD,L40,Psoriasis,200,1,11
+CTD,L40,Psoriasis,200,2,13
+CTD,L40,Psoriasis,200,3,12
+CTD,L40,Psoriasis,200,4,14
+CTD,L40,Psoriasis,200,5,10
+CTD,L40,Psoriasis,200,6,10
+CTD,L40,Psoriasis,200,7,13
+CTD,L40,Psoriasis,200,8,13
+CTD,L40,Psoriasis,200,9,14
+CTD,L40,Psoriasis,200,10,15
+DisGeNET,L40,Psoriasis,200,1,97
+DisGeNET,L40,Psoriasis,200,2,85
+DisGeNET,L40,Psoriasis,200,3,98
+DisGeNET,L40,Psoriasis,200,4,107
+DisGeNET,L40,Psoriasis,200,5,99
+DisGeNET,L40,Psoriasis,200,6,101
+DisGeNET,L40,Psoriasis,200,7,101
+DisGeNET,L40,Psoriasis,200,8,93
+DisGeNET,L40,Psoriasis,200,9,114
+DisGeNET,L40,Psoriasis,200,10,97
+CTD,L50,Urticaria,50,1,0
+CTD,L50,Urticaria,50,2,0
+CTD,L50,Urticaria,50,3,0
+CTD,L50,Urticaria,50,4,0
+CTD,L50,Urticaria,50,5,0
+CTD,L50,Urticaria,50,6,0
+CTD,L50,Urticaria,50,7,0
+CTD,L50,Urticaria,50,8,0
+CTD,L50,Urticaria,50,9,0
+CTD,L50,Urticaria,50,10,0
+DisGeNET,L50,Urticaria,50,1,1
+DisGeNET,L50,Urticaria,50,2,0
+DisGeNET,L50,Urticaria,50,3,0
+DisGeNET,L50,Urticaria,50,4,1
+DisGeNET,L50,Urticaria,50,5,0
+DisGeNET,L50,Urticaria,50,6,0
+DisGeNET,L50,Urticaria,50,7,0
+DisGeNET,L50,Urticaria,50,8,0
+DisGeNET,L50,Urticaria,50,9,0
+DisGeNET,L50,Urticaria,50,10,0
+CTD,L50,Urticaria,100,1,2
+CTD,L50,Urticaria,100,2,2
+CTD,L50,Urticaria,100,3,3
+CTD,L50,Urticaria,100,4,4
+CTD,L50,Urticaria,100,5,2
+CTD,L50,Urticaria,100,6,2
+CTD,L50,Urticaria,100,7,2
+CTD,L50,Urticaria,100,8,3
+CTD,L50,Urticaria,100,9,4
+CTD,L50,Urticaria,100,10,3
+DisGeNET,L50,Urticaria,100,1,4
+DisGeNET,L50,Urticaria,100,2,3
+DisGeNET,L50,Urticaria,100,3,4
+DisGeNET,L50,Urticaria,100,4,6
+DisGeNET,L50,Urticaria,100,5,2
+DisGeNET,L50,Urticaria,100,6,2
+DisGeNET,L50,Urticaria,100,7,4
+DisGeNET,L50,Urticaria,100,8,4
+DisGeNET,L50,Urticaria,100,9,5
+DisGeNET,L50,Urticaria,100,10,4
+CTD,L50,Urticaria,200,1,4
+CTD,L50,Urticaria,200,2,4
+CTD,L50,Urticaria,200,3,3
+CTD,L50,Urticaria,200,4,5
+CTD,L50,Urticaria,200,5,2
+CTD,L50,Urticaria,200,6,3
+CTD,L50,Urticaria,200,7,3
+CTD,L50,Urticaria,200,8,4
+CTD,L50,Urticaria,200,9,4
+CTD,L50,Urticaria,200,10,4
+DisGeNET,L50,Urticaria,200,1,6
+DisGeNET,L50,Urticaria,200,2,6
+DisGeNET,L50,Urticaria,200,3,5
+DisGeNET,L50,Urticaria,200,4,9
+DisGeNET,L50,Urticaria,200,5,3
+DisGeNET,L50,Urticaria,200,6,4
+DisGeNET,L50,Urticaria,200,7,6
+DisGeNET,L50,Urticaria,200,8,8
+DisGeNET,L50,Urticaria,200,9,11
+DisGeNET,L50,Urticaria,200,10,7
+CTD,M13_ARTHROSIS,Arthrosis,50,1,4
+CTD,M13_ARTHROSIS,Arthrosis,50,2,4
+CTD,M13_ARTHROSIS,Arthrosis,50,3,4
+CTD,M13_ARTHROSIS,Arthrosis,50,4,9
+CTD,M13_ARTHROSIS,Arthrosis,50,5,8
+CTD,M13_ARTHROSIS,Arthrosis,50,6,5
+CTD,M13_ARTHROSIS,Arthrosis,50,7,9
+CTD,M13_ARTHROSIS,Arthrosis,50,8,7
+CTD,M13_ARTHROSIS,Arthrosis,50,9,5
+CTD,M13_ARTHROSIS,Arthrosis,50,10,11
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,1,10
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,2,6
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,3,12
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,4,13
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,5,12
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,6,9
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,7,12
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,8,10
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,9,10
+DisGeNET,M13_ARTHROSIS,Arthrosis,50,10,13
+CTD,M13_ARTHROSIS,Arthrosis,100,1,11
+CTD,M13_ARTHROSIS,Arthrosis,100,2,10
+CTD,M13_ARTHROSIS,Arthrosis,100,3,11
+CTD,M13_ARTHROSIS,Arthrosis,100,4,14
+CTD,M13_ARTHROSIS,Arthrosis,100,5,13
+CTD,M13_ARTHROSIS,Arthrosis,100,6,11
+CTD,M13_ARTHROSIS,Arthrosis,100,7,14
+CTD,M13_ARTHROSIS,Arthrosis,100,8,10
+CTD,M13_ARTHROSIS,Arthrosis,100,9,8
+CTD,M13_ARTHROSIS,Arthrosis,100,10,15
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,1,26
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,2,21
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,3,27
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,4,29
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,5,25
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,6,27
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,7,29
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,8,24
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,9,25
+DisGeNET,M13_ARTHROSIS,Arthrosis,100,10,26
+CTD,M13_ARTHROSIS,Arthrosis,200,1,16
+CTD,M13_ARTHROSIS,Arthrosis,200,2,16
+CTD,M13_ARTHROSIS,Arthrosis,200,3,15
+CTD,M13_ARTHROSIS,Arthrosis,200,4,17
+CTD,M13_ARTHROSIS,Arthrosis,200,5,16
+CTD,M13_ARTHROSIS,Arthrosis,200,6,16
+CTD,M13_ARTHROSIS,Arthrosis,200,7,21
+CTD,M13_ARTHROSIS,Arthrosis,200,8,15
+CTD,M13_ARTHROSIS,Arthrosis,200,9,15
+CTD,M13_ARTHROSIS,Arthrosis,200,10,21
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,1,48
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,2,47
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,3,49
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,4,49
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,5,41
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,6,47
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,7,52
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,8,48
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,9,47
+DisGeNET,M13_ARTHROSIS,Arthrosis,200,10,52
+CTD,M41,Scoliosis,50,1,0
+CTD,M41,Scoliosis,50,2,0
+CTD,M41,Scoliosis,50,3,0
+CTD,M41,Scoliosis,50,4,0
+CTD,M41,Scoliosis,50,5,0
+CTD,M41,Scoliosis,50,6,0
+CTD,M41,Scoliosis,50,7,0
+CTD,M41,Scoliosis,50,8,0
+CTD,M41,Scoliosis,50,9,0
+CTD,M41,Scoliosis,50,10,1
+DisGeNET,M41,Scoliosis,50,1,6
+DisGeNET,M41,Scoliosis,50,2,5
+DisGeNET,M41,Scoliosis,50,3,10
+DisGeNET,M41,Scoliosis,50,4,8
+DisGeNET,M41,Scoliosis,50,5,8
+DisGeNET,M41,Scoliosis,50,6,11
+DisGeNET,M41,Scoliosis,50,7,11
+DisGeNET,M41,Scoliosis,50,8,9
+DisGeNET,M41,Scoliosis,50,9,7
+DisGeNET,M41,Scoliosis,50,10,7
+CTD,M41,Scoliosis,100,1,1
+CTD,M41,Scoliosis,100,2,0
+CTD,M41,Scoliosis,100,3,0
+CTD,M41,Scoliosis,100,4,0
+CTD,M41,Scoliosis,100,5,0
+CTD,M41,Scoliosis,100,6,0
+CTD,M41,Scoliosis,100,7,0
+CTD,M41,Scoliosis,100,8,0
+CTD,M41,Scoliosis,100,9,1
+CTD,M41,Scoliosis,100,10,1
+DisGeNET,M41,Scoliosis,100,1,24
+DisGeNET,M41,Scoliosis,100,2,17
+DisGeNET,M41,Scoliosis,100,3,20
+DisGeNET,M41,Scoliosis,100,4,20
+DisGeNET,M41,Scoliosis,100,5,19
+DisGeNET,M41,Scoliosis,100,6,25
+DisGeNET,M41,Scoliosis,100,7,22
+DisGeNET,M41,Scoliosis,100,8,17
+DisGeNET,M41,Scoliosis,100,9,20
+DisGeNET,M41,Scoliosis,100,10,24
+CTD,M41,Scoliosis,200,1,1
+CTD,M41,Scoliosis,200,2,1
+CTD,M41,Scoliosis,200,3,1
+CTD,M41,Scoliosis,200,4,0
+CTD,M41,Scoliosis,200,5,1
+CTD,M41,Scoliosis,200,6,1
+CTD,M41,Scoliosis,200,7,1
+CTD,M41,Scoliosis,200,8,1
+CTD,M41,Scoliosis,200,9,1
+CTD,M41,Scoliosis,200,10,2
+DisGeNET,M41,Scoliosis,200,1,42
+DisGeNET,M41,Scoliosis,200,2,31
+DisGeNET,M41,Scoliosis,200,3,35
+DisGeNET,M41,Scoliosis,200,4,37
+DisGeNET,M41,Scoliosis,200,5,45
+DisGeNET,M41,Scoliosis,200,6,42
+DisGeNET,M41,Scoliosis,200,7,39
+DisGeNET,M41,Scoliosis,200,8,38
+DisGeNET,M41,Scoliosis,200,9,41
+DisGeNET,M41,Scoliosis,200,10,40
+CTD,M60,Myositis,50,1,0
+CTD,M60,Myositis,50,2,0
+CTD,M60,Myositis,50,3,0
+CTD,M60,Myositis,50,4,0
+CTD,M60,Myositis,50,5,0
+CTD,M60,Myositis,50,6,0
+CTD,M60,Myositis,50,7,0
+CTD,M60,Myositis,50,8,1
+CTD,M60,Myositis,50,9,0
+CTD,M60,Myositis,50,10,0
+DisGeNET,M60,Myositis,50,1,3
+DisGeNET,M60,Myositis,50,2,1
+DisGeNET,M60,Myositis,50,3,2
+DisGeNET,M60,Myositis,50,4,3
+DisGeNET,M60,Myositis,50,5,2
+DisGeNET,M60,Myositis,50,6,1
+DisGeNET,M60,Myositis,50,7,0
+DisGeNET,M60,Myositis,50,8,5
+DisGeNET,M60,Myositis,50,9,2
+DisGeNET,M60,Myositis,50,10,1
+CTD,M60,Myositis,100,1,0
+CTD,M60,Myositis,100,2,2
+CTD,M60,Myositis,100,3,2
+CTD,M60,Myositis,100,4,3
+CTD,M60,Myositis,100,5,0
+CTD,M60,Myositis,100,6,0
+CTD,M60,Myositis,100,7,3
+CTD,M60,Myositis,100,8,1
+CTD,M60,Myositis,100,9,3
+CTD,M60,Myositis,100,10,3
+DisGeNET,M60,Myositis,100,1,4
+DisGeNET,M60,Myositis,100,2,4
+DisGeNET,M60,Myositis,100,3,5
+DisGeNET,M60,Myositis,100,4,10
+DisGeNET,M60,Myositis,100,5,3
+DisGeNET,M60,Myositis,100,6,1
+DisGeNET,M60,Myositis,100,7,11
+DisGeNET,M60,Myositis,100,8,5
+DisGeNET,M60,Myositis,100,9,12
+DisGeNET,M60,Myositis,100,10,7
+CTD,M60,Myositis,200,1,3
+CTD,M60,Myositis,200,2,3
+CTD,M60,Myositis,200,3,3
+CTD,M60,Myositis,200,4,3
+CTD,M60,Myositis,200,5,2
+CTD,M60,Myositis,200,6,3
+CTD,M60,Myositis,200,7,4
+CTD,M60,Myositis,200,8,3
+CTD,M60,Myositis,200,9,3
+CTD,M60,Myositis,200,10,3
+DisGeNET,M60,Myositis,200,1,10
+DisGeNET,M60,Myositis,200,2,10
+DisGeNET,M60,Myositis,200,3,11
+DisGeNET,M60,Myositis,200,4,24
+DisGeNET,M60,Myositis,200,5,6
+DisGeNET,M60,Myositis,200,6,7
+DisGeNET,M60,Myositis,200,7,23
+DisGeNET,M60,Myositis,200,8,8
+DisGeNET,M60,Myositis,200,9,23
+DisGeNET,M60,Myositis,200,10,16
+CTD,M87,Osteonecrosis,50,1,0
+CTD,M87,Osteonecrosis,50,2,0
+CTD,M87,Osteonecrosis,50,3,0
+CTD,M87,Osteonecrosis,50,4,0
+CTD,M87,Osteonecrosis,50,5,0
+CTD,M87,Osteonecrosis,50,6,0
+CTD,M87,Osteonecrosis,50,7,0
+CTD,M87,Osteonecrosis,50,8,0
+CTD,M87,Osteonecrosis,50,9,0
+CTD,M87,Osteonecrosis,50,10,0
+DisGeNET,M87,Osteonecrosis,50,1,2
+DisGeNET,M87,Osteonecrosis,50,2,0
+DisGeNET,M87,Osteonecrosis,50,3,1
+DisGeNET,M87,Osteonecrosis,50,4,2
+DisGeNET,M87,Osteonecrosis,50,5,1
+DisGeNET,M87,Osteonecrosis,50,6,0
+DisGeNET,M87,Osteonecrosis,50,7,0
+DisGeNET,M87,Osteonecrosis,50,8,1
+DisGeNET,M87,Osteonecrosis,50,9,2
+DisGeNET,M87,Osteonecrosis,50,10,1
+CTD,M87,Osteonecrosis,100,1,0
+CTD,M87,Osteonecrosis,100,2,0
+CTD,M87,Osteonecrosis,100,3,0
+CTD,M87,Osteonecrosis,100,4,0
+CTD,M87,Osteonecrosis,100,5,0
+CTD,M87,Osteonecrosis,100,6,0
+CTD,M87,Osteonecrosis,100,7,0
+CTD,M87,Osteonecrosis,100,8,0
+CTD,M87,Osteonecrosis,100,9,0
+CTD,M87,Osteonecrosis,100,10,0
+DisGeNET,M87,Osteonecrosis,100,1,4
+DisGeNET,M87,Osteonecrosis,100,2,3
+DisGeNET,M87,Osteonecrosis,100,3,4
+DisGeNET,M87,Osteonecrosis,100,4,3
+DisGeNET,M87,Osteonecrosis,100,5,3
+DisGeNET,M87,Osteonecrosis,100,6,2
+DisGeNET,M87,Osteonecrosis,100,7,3
+DisGeNET,M87,Osteonecrosis,100,8,2
+DisGeNET,M87,Osteonecrosis,100,9,4
+DisGeNET,M87,Osteonecrosis,100,10,4
+CTD,M87,Osteonecrosis,200,1,0
+CTD,M87,Osteonecrosis,200,2,0
+CTD,M87,Osteonecrosis,200,3,1
+CTD,M87,Osteonecrosis,200,4,1
+CTD,M87,Osteonecrosis,200,5,0
+CTD,M87,Osteonecrosis,200,6,1
+CTD,M87,Osteonecrosis,200,7,0
+CTD,M87,Osteonecrosis,200,8,0
+CTD,M87,Osteonecrosis,200,9,0
+CTD,M87,Osteonecrosis,200,10,1
+DisGeNET,M87,Osteonecrosis,200,1,6
+DisGeNET,M87,Osteonecrosis,200,2,5
+DisGeNET,M87,Osteonecrosis,200,3,6
+DisGeNET,M87,Osteonecrosis,200,4,6
+DisGeNET,M87,Osteonecrosis,200,5,4
+DisGeNET,M87,Osteonecrosis,200,6,4
+DisGeNET,M87,Osteonecrosis,200,7,5
+DisGeNET,M87,Osteonecrosis,200,8,3
+DisGeNET,M87,Osteonecrosis,200,9,5
+DisGeNET,M87,Osteonecrosis,200,10,4
+CTD,N30,Cystitis,50,1,0
+CTD,N30,Cystitis,50,2,0
+CTD,N30,Cystitis,50,3,0
+CTD,N30,Cystitis,50,4,0
+CTD,N30,Cystitis,50,5,0
+CTD,N30,Cystitis,50,6,0
+CTD,N30,Cystitis,50,7,0
+CTD,N30,Cystitis,50,8,0
+CTD,N30,Cystitis,50,9,0
+CTD,N30,Cystitis,50,10,0
+DisGeNET,N30,Cystitis,50,1,1
+DisGeNET,N30,Cystitis,50,2,2
+DisGeNET,N30,Cystitis,50,3,4
+DisGeNET,N30,Cystitis,50,4,1
+DisGeNET,N30,Cystitis,50,5,2
+DisGeNET,N30,Cystitis,50,6,3
+DisGeNET,N30,Cystitis,50,7,1
+DisGeNET,N30,Cystitis,50,8,1
+DisGeNET,N30,Cystitis,50,9,0
+DisGeNET,N30,Cystitis,50,10,0
+CTD,N30,Cystitis,100,1,0
+CTD,N30,Cystitis,100,2,0
+CTD,N30,Cystitis,100,3,0
+CTD,N30,Cystitis,100,4,0
+CTD,N30,Cystitis,100,5,0
+CTD,N30,Cystitis,100,6,0
+CTD,N30,Cystitis,100,7,0
+CTD,N30,Cystitis,100,8,0
+CTD,N30,Cystitis,100,9,0
+CTD,N30,Cystitis,100,10,0
+DisGeNET,N30,Cystitis,100,1,5
+DisGeNET,N30,Cystitis,100,2,7
+DisGeNET,N30,Cystitis,100,3,9
+DisGeNET,N30,Cystitis,100,4,1
+DisGeNET,N30,Cystitis,100,5,3
+DisGeNET,N30,Cystitis,100,6,6
+DisGeNET,N30,Cystitis,100,7,6
+DisGeNET,N30,Cystitis,100,8,3
+DisGeNET,N30,Cystitis,100,9,6
+DisGeNET,N30,Cystitis,100,10,5
+CTD,N30,Cystitis,200,1,0
+CTD,N30,Cystitis,200,2,1
+CTD,N30,Cystitis,200,3,1
+CTD,N30,Cystitis,200,4,0
+CTD,N30,Cystitis,200,5,0
+CTD,N30,Cystitis,200,6,1
+CTD,N30,Cystitis,200,7,0
+CTD,N30,Cystitis,200,8,1
+CTD,N30,Cystitis,200,9,0
+CTD,N30,Cystitis,200,10,0
+DisGeNET,N30,Cystitis,200,1,10
+DisGeNET,N30,Cystitis,200,2,17
+DisGeNET,N30,Cystitis,200,3,14
+DisGeNET,N30,Cystitis,200,4,7
+DisGeNET,N30,Cystitis,200,5,6
+DisGeNET,N30,Cystitis,200,6,18
+DisGeNET,N30,Cystitis,200,7,10
+DisGeNET,N30,Cystitis,200,8,12
+DisGeNET,N30,Cystitis,200,9,14
+DisGeNET,N30,Cystitis,200,10,11
+CTD,N80,Endometriosis,50,1,0
+CTD,N80,Endometriosis,50,2,1
+CTD,N80,Endometriosis,50,3,3
+CTD,N80,Endometriosis,50,4,0
+CTD,N80,Endometriosis,50,5,3
+CTD,N80,Endometriosis,50,6,2
+CTD,N80,Endometriosis,50,7,3
+CTD,N80,Endometriosis,50,8,2
+CTD,N80,Endometriosis,50,9,1
+CTD,N80,Endometriosis,50,10,3
+DisGeNET,N80,Endometriosis,50,1,12
+DisGeNET,N80,Endometriosis,50,2,5
+DisGeNET,N80,Endometriosis,50,3,13
+DisGeNET,N80,Endometriosis,50,4,12
+DisGeNET,N80,Endometriosis,50,5,17
+DisGeNET,N80,Endometriosis,50,6,12
+DisGeNET,N80,Endometriosis,50,7,17
+DisGeNET,N80,Endometriosis,50,8,11
+DisGeNET,N80,Endometriosis,50,9,19
+DisGeNET,N80,Endometriosis,50,10,22
+CTD,N80,Endometriosis,100,1,4
+CTD,N80,Endometriosis,100,2,3
+CTD,N80,Endometriosis,100,3,5
+CTD,N80,Endometriosis,100,4,4
+CTD,N80,Endometriosis,100,5,3
+CTD,N80,Endometriosis,100,6,7
+CTD,N80,Endometriosis,100,7,5
+CTD,N80,Endometriosis,100,8,5
+CTD,N80,Endometriosis,100,9,4
+CTD,N80,Endometriosis,100,10,6
+DisGeNET,N80,Endometriosis,100,1,48
+DisGeNET,N80,Endometriosis,100,2,25
+DisGeNET,N80,Endometriosis,100,3,48
+DisGeNET,N80,Endometriosis,100,4,48
+DisGeNET,N80,Endometriosis,100,5,40
+DisGeNET,N80,Endometriosis,100,6,49
+DisGeNET,N80,Endometriosis,100,7,55
+DisGeNET,N80,Endometriosis,100,8,42
+DisGeNET,N80,Endometriosis,100,9,57
+DisGeNET,N80,Endometriosis,100,10,56
+CTD,N80,Endometriosis,200,1,11
+CTD,N80,Endometriosis,200,2,5
+CTD,N80,Endometriosis,200,3,10
+CTD,N80,Endometriosis,200,4,8
+CTD,N80,Endometriosis,200,5,8
+CTD,N80,Endometriosis,200,6,11
+CTD,N80,Endometriosis,200,7,9
+CTD,N80,Endometriosis,200,8,10
+CTD,N80,Endometriosis,200,9,10
+CTD,N80,Endometriosis,200,10,13
+DisGeNET,N80,Endometriosis,200,1,102
+DisGeNET,N80,Endometriosis,200,2,70
+DisGeNET,N80,Endometriosis,200,3,110
+DisGeNET,N80,Endometriosis,200,4,111
+DisGeNET,N80,Endometriosis,200,5,97
+DisGeNET,N80,Endometriosis,200,6,97
+DisGeNET,N80,Endometriosis,200,7,109
+DisGeNET,N80,Endometriosis,200,8,86
+DisGeNET,N80,Endometriosis,200,9,118
+DisGeNET,N80,Endometriosis,200,10,115
+CTD,N97,Female infertility,50,1,0
+CTD,N97,Female infertility,50,2,0
+CTD,N97,Female infertility,50,3,0
+CTD,N97,Female infertility,50,4,1
+CTD,N97,Female infertility,50,5,0
+CTD,N97,Female infertility,50,6,0
+CTD,N97,Female infertility,50,7,0
+CTD,N97,Female infertility,50,8,0
+CTD,N97,Female infertility,50,9,1
+CTD,N97,Female infertility,50,10,1
+DisGeNET,N97,Female infertility,50,1,0
+DisGeNET,N97,Female infertility,50,2,0
+DisGeNET,N97,Female infertility,50,3,0
+DisGeNET,N97,Female infertility,50,4,1
+DisGeNET,N97,Female infertility,50,5,0
+DisGeNET,N97,Female infertility,50,6,0
+DisGeNET,N97,Female infertility,50,7,0
+DisGeNET,N97,Female infertility,50,8,0
+DisGeNET,N97,Female infertility,50,9,1
+DisGeNET,N97,Female infertility,50,10,1
+CTD,N97,Female infertility,100,1,1
+CTD,N97,Female infertility,100,2,1
+CTD,N97,Female infertility,100,3,2
+CTD,N97,Female infertility,100,4,2
+CTD,N97,Female infertility,100,5,2
+CTD,N97,Female infertility,100,6,2
+CTD,N97,Female infertility,100,7,3
+CTD,N97,Female infertility,100,8,3
+CTD,N97,Female infertility,100,9,2
+CTD,N97,Female infertility,100,10,3
+DisGeNET,N97,Female infertility,100,1,1
+DisGeNET,N97,Female infertility,100,2,1
+DisGeNET,N97,Female infertility,100,3,2
+DisGeNET,N97,Female infertility,100,4,2
+DisGeNET,N97,Female infertility,100,5,2
+DisGeNET,N97,Female infertility,100,6,2
+DisGeNET,N97,Female infertility,100,7,3
+DisGeNET,N97,Female infertility,100,8,3
+DisGeNET,N97,Female infertility,100,9,2
+DisGeNET,N97,Female infertility,100,10,3
+CTD,N97,Female infertility,200,1,3
+CTD,N97,Female infertility,200,2,3
+CTD,N97,Female infertility,200,3,4
+CTD,N97,Female infertility,200,4,3
+CTD,N97,Female infertility,200,5,3
+CTD,N97,Female infertility,200,6,4
+CTD,N97,Female infertility,200,7,5
+CTD,N97,Female infertility,200,8,3
+CTD,N97,Female infertility,200,9,4
+CTD,N97,Female infertility,200,10,5
+DisGeNET,N97,Female infertility,200,1,4
+DisGeNET,N97,Female infertility,200,2,3
+DisGeNET,N97,Female infertility,200,3,5
+DisGeNET,N97,Female infertility,200,4,3
+DisGeNET,N97,Female infertility,200,5,3
+DisGeNET,N97,Female infertility,200,6,4
+DisGeNET,N97,Female infertility,200,7,5
+DisGeNET,N97,Female infertility,200,8,3
+DisGeNET,N97,Female infertility,200,9,4
+DisGeNET,N97,Female infertility,200,10,5
+CTD,O03,Spontaneous abortion,50,1,0
+CTD,O03,Spontaneous abortion,50,2,1
+CTD,O03,Spontaneous abortion,50,3,2
+CTD,O03,Spontaneous abortion,50,4,1
+CTD,O03,Spontaneous abortion,50,5,0
+CTD,O03,Spontaneous abortion,50,6,3
+CTD,O03,Spontaneous abortion,50,7,1
+CTD,O03,Spontaneous abortion,50,8,1
+CTD,O03,Spontaneous abortion,50,9,0
+CTD,O03,Spontaneous abortion,50,10,1
+DisGeNET,O03,Spontaneous abortion,50,1,0
+DisGeNET,O03,Spontaneous abortion,50,2,1
+DisGeNET,O03,Spontaneous abortion,50,3,2
+DisGeNET,O03,Spontaneous abortion,50,4,2
+DisGeNET,O03,Spontaneous abortion,50,5,0
+DisGeNET,O03,Spontaneous abortion,50,6,2
+DisGeNET,O03,Spontaneous abortion,50,7,1
+DisGeNET,O03,Spontaneous abortion,50,8,1
+DisGeNET,O03,Spontaneous abortion,50,9,0
+DisGeNET,O03,Spontaneous abortion,50,10,2
+CTD,O03,Spontaneous abortion,100,1,2
+CTD,O03,Spontaneous abortion,100,2,6
+CTD,O03,Spontaneous abortion,100,3,5
+CTD,O03,Spontaneous abortion,100,4,7
+CTD,O03,Spontaneous abortion,100,5,2
+CTD,O03,Spontaneous abortion,100,6,7
+CTD,O03,Spontaneous abortion,100,7,6
+CTD,O03,Spontaneous abortion,100,8,9
+CTD,O03,Spontaneous abortion,100,9,4
+CTD,O03,Spontaneous abortion,100,10,6
+DisGeNET,O03,Spontaneous abortion,100,1,3
+DisGeNET,O03,Spontaneous abortion,100,2,6
+DisGeNET,O03,Spontaneous abortion,100,3,6
+DisGeNET,O03,Spontaneous abortion,100,4,9
+DisGeNET,O03,Spontaneous abortion,100,5,2
+DisGeNET,O03,Spontaneous abortion,100,6,7
+DisGeNET,O03,Spontaneous abortion,100,7,7
+DisGeNET,O03,Spontaneous abortion,100,8,9
+DisGeNET,O03,Spontaneous abortion,100,9,5
+DisGeNET,O03,Spontaneous abortion,100,10,6
+CTD,O03,Spontaneous abortion,200,1,7
+CTD,O03,Spontaneous abortion,200,2,12
+CTD,O03,Spontaneous abortion,200,3,8
+CTD,O03,Spontaneous abortion,200,4,13
+CTD,O03,Spontaneous abortion,200,5,6
+CTD,O03,Spontaneous abortion,200,6,16
+CTD,O03,Spontaneous abortion,200,7,12
+CTD,O03,Spontaneous abortion,200,8,16
+CTD,O03,Spontaneous abortion,200,9,12
+CTD,O03,Spontaneous abortion,200,10,14
+DisGeNET,O03,Spontaneous abortion,200,1,9
+DisGeNET,O03,Spontaneous abortion,200,2,11
+DisGeNET,O03,Spontaneous abortion,200,3,10
+DisGeNET,O03,Spontaneous abortion,200,4,15
+DisGeNET,O03,Spontaneous abortion,200,5,7
+DisGeNET,O03,Spontaneous abortion,200,6,17
+DisGeNET,O03,Spontaneous abortion,200,7,16
+DisGeNET,O03,Spontaneous abortion,200,8,19
+DisGeNET,O03,Spontaneous abortion,200,9,13
+DisGeNET,O03,Spontaneous abortion,200,10,15

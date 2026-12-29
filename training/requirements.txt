@@ -1,0 +1,4 @@
+# Install a PyTorch wheel for your platform (CPU or CUDA).
+numpy==1.26.4
+scipy==1.17.1
+torch==2.11.0

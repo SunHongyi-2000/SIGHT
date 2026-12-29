@@ -1,0 +1,59 @@
+trait,label
+20002_1065,Hypertension
+20002_1074,Angina
+20002_1075,Heart attack/myocardial infarction
+20002_1094,Deep venous thrombosis
+20002_1111,Asthma
+20002_1226,Hypothyroidism/myxoedema
+20002_1265,Migraine (self-reported)
+20002_1309,Osteoporosis
+20002_1387,Hayfever/allergic rhinitis
+20002_1452,Eczema/dermatitis
+20002_1466,Gout
+20002_1473,High cholesterol
+B37,Candidiasis
+C45,Mesothelioma
+C81,Hodgkin's disease
+C91,Lymphoid leukaemia
+C92,Myeloid leukaemia
+D25,Leiomyoma of uterus
+D50,Iron deficiency anaemia
+D86,Sarcoidosis
+E4_DM1,Type 1 diabetes
+E4_DM2,Type 2 diabetes
+E66,Obesity
+F20,Schizophrenia
+G20,Parkinson's disease
+G24,Dystonia
+G35,Multiple sclerosis
+G40,Epilepsy
+G43,Migraine (ICD-10 G43)
+G47,Sleep disorders
+G81,Hemiplegia
+H16,Keratitis
+H40,Glaucoma
+I25,Chronic ischaemic heart disease
+I26,Pulmonary embolism
+I42,Cardiomyopathy
+I50,Heart failure
+I63,Cerebral infarction
+I70,Atherosclerosis
+I95,Hypotension
+J33,Nasal polyp
+J43,Emphysema
+K11_HERNIA,Hernia
+K26,Duodenal ulcer
+K50,Crohn's disease
+K51,Ulcerative colitis
+K80,Cholelithiasis
+L29,Pruritus
+L40,Psoriasis
+L50,Urticaria
+M13_ARTHROSIS,Arthrosis
+M41,Scoliosis
+M60,Myositis
+M87,Osteonecrosis
+N30,Cystitis
+N80,Endometriosis
+N97,Female infertility
+O03,Spontaneous abortion
