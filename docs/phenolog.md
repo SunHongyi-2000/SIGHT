@@ -2,15 +2,16 @@
 
 This replay starts at the ranked human gene lists, orthology links and mouse
 phenotype annotation sets. It uses the Python standard library. Run it from the
-repository root. The input directory is supplied by the researcher.
+repository root. Use the [included study archive](../data/README.md#phenolog-analysis) or supply equivalent files.
 
 ```sh
 python -m unittest discover -s tests -p 'test_phenolog.py'
-python analysis/phenolog.py --input data/phenolog --out results/phenolog --check-paper
+unzip data/SIGHT-phenolog-v1.zip
+python analysis/phenolog.py --input sight-data/phenolog --out results/from_genes --check-paper
 ```
 
-The first command runs synthetic tests without downloads. The second expects
-the study inputs described below. Use a fresh output directory for each analysis.
+The first command runs synthetic tests. Extract the study archive only once.
+Use a fresh output directory for each analysis.
 For other cohorts omit `--check-paper`. The default cutoff is 100. Set
 `--cutoff K` to a positive integer no greater than the shortest run.
 

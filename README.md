@@ -4,7 +4,19 @@
 
 SIGHT prioritizes human genes and tests for cross-species phenotype associations. It learns embeddings on a heterogeneous graph of human and mouse genes and phenotypes, refines scores by a random walk with restart (RWR), and aggregates rankings over repeated runs.
 
-**Start here.** The repository includes aggregate benchmark counts and enrichment statistics for 58 UK Biobank phenotypes. The commands below reproduce the reported comparisons and nine quantitative figures offline after installation. Repeating the gene-level analyses or training on the study graph requires additional inputs. See [data sources and access](docs/data.md) and the [verification record](docs/verification.md).
+**Start here.** The repository includes aggregate benchmark counts and enrichment statistics for 58 UK Biobank phenotypes. The commands below reproduce the reported comparisons and nine quantitative figures offline after installation. The [study archives](data/README.md) also support model training and analyses from ranked genes. See [data sources and access](docs/data.md) and the [verification record](docs/verification.md).
+
+## Study data
+
+A normal `git clone` includes all three archives. For individual downloads, use the links below. [Extraction and analysis instructions](data/README.md) cover each package separately.
+
+| Download | Size | Contents |
+| --- | ---: | --- |
+| [Training graph](https://raw.githubusercontent.com/SunHongyi-2000/SIGHT/main/data/SIGHT-graph-v1.tar.xz) | 68.09 MiB | Typed relations, network matrices, node indices and three MAGMA thresholds |
+| [Benchmark rankings](https://raw.githubusercontent.com/SunHongyi-2000/SIGHT/main/data/SIGHT-benchmark-v1.zip) | 11.51 MiB | Rankings for 58 phenotypes, ablation outputs, sensitivity runs and eczema inputs |
+| [Phenolog inputs](https://raw.githubusercontent.com/SunHongyi-2000/SIGHT/main/data/SIGHT-phenolog-v1.zip) | 4.61 MiB | Human gene rankings, mouse background, orthology and phenotype annotations |
+
+The phenolog analysis runs with the Python standard library. Re-evaluating benchmark rankings against CTD and DisGeNET requires separate access to those reference lists. The aggregate workflow below runs without those lists or archive extraction.
 
 ## Reproduce the reported statistics
 
@@ -52,11 +64,12 @@ Figures 1 and 2 are diagrams of the model. For the complete enrichment results, 
 | Starting point | What this repository provides | Further inputs |
 | --- | --- | --- |
 | Included counts | Recompute recall, precision, comparisons, hypergeometric tests, multiple-testing adjustment and plots | ReportLab for graphical outputs |
-| Normalized rankings | Rebuild the count tables, eczema gene sets, mapping and enrichment from gene lists | Ranked genes from each method, reference lists, orthology and annotations |
-| Normalized graph data | Train the full model, both human-only designs, single-phenotype models and CUDA ablations | Study-specific associations and interactions, ordered gene labels, model dependencies |
+| Benchmark archive | Rebuild the count tables and eczema gene sets | CTD and DisGeNET reference lists matched to the study |
+| Phenolog archive | Compute enrichment and the gene ranks in Table S7 | Original E66 MAGMA output for the separate P value column |
+| Training graph | Train the full model, both human-only designs, single-phenotype models and CUDA ablations | Training dependencies and, for CUDA controls, the benchmark archive |
 | Original external sources | [Source links, preprocessing boundaries and open provenance questions](docs/data.md) | Historical releases, mapping settings and external software |
 
-Aggregate counts support statistical checks. Gene identities and model fitting require the inputs listed above. The original training random states were not preserved in full. Fresh stochastic training can give different rankings. See [verification](docs/verification.md) for the distinction between the archived and newly trained results.
+The original training random states were not preserved in full. Fresh stochastic training can give different rankings. See [verification](docs/verification.md) for the distinction between the archived and newly trained results.
 
 ## Try training without study data
 
@@ -74,7 +87,7 @@ The synthetic example generates two rankings per target, before and after RWR. U
 
 ## Study workflows
 
-1. [Build a typed graph](docs/graph.md) from normalized tables and a gene-level P threshold.
+1. [Extract the study graph](data/README.md#training-graph) or [build a typed graph](docs/graph.md) from normalized tables and a gene-level P threshold.
 2. [Train and rank](original/README.md) using the portable PyTorch implementation. Use **--top-k 500** for the full model in Figure 3. Run the additional [CUDA experiments](training/README.md) for Figure 4d–f and Supplementary Table S4.
 3. [Convert runs and comparator lists](docs/inputs.md). Preserve the MAGMA order for tied votes. Score the same MAGMA list against both databases.
 4. [Evaluate rankings and recreate the aggregate inputs](docs/replay.md). [Test phenolog enrichment](docs/phenolog.md) using distinct mouse orthologs.

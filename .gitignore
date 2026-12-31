@@ -1,5 +1,6 @@
 # Local inputs, trained models, run outputs and credentials
-/data/
+/data/*
+/sight-data/
 /metadata/
 /archive/
 /inputs/
@@ -37,3 +38,10 @@
 .ruff_cache/
 .vscode/
 .idea/
+
+# Only the reviewed study archives and their documentation belong in data/.
+!/data/README.md
+!/data/SHA256SUMS
+!/data/SIGHT-graph-v1.tar.xz
+!/data/SIGHT-benchmark-v1.zip
+!/data/SIGHT-phenolog-v1.zip

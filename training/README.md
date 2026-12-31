@@ -6,7 +6,9 @@ Use the portable [original model](../original/README.md) for the joint, single-p
 
 Use Linux, a CUDA-capable GPU and a compatible CUDA toolkit with nvcc. The study rerun used Python 3.11.12, NumPy 1.26.4, SciPy 1.17.1, PyTorch 2.11.0+cu128 and nvcc 13.2. The tested GPU architecture was sm_120. The CUDA source is compiled on the target system. No compiled libraries are distributed.
 
-From the repository root, create a data project following [graph.md](../docs/graph.md) and convert the external rankings as described in [inputs.md](../docs/inputs.md). Set CUDA_VISIBLE_DEVICES as appropriate. The build script accepts NVCC and CUDA_ARCH overrides. Use an absolute SIGHT_WALK_LIB path for an out-of-tree build.
+To use [the published study inputs](../data/README.md#training-graph), extract the graph and benchmark packages. In the command below, replace `results/main data/analysis` with `sight-data/graph sight-data/benchmark`. Use a fresh destination for training outputs.
+
+For new inputs, create a data project following [graph.md](../docs/graph.md) and convert the external rankings as described in [inputs.md](../docs/inputs.md). Set CUDA_VISIBLE_DEVICES as appropriate. The build script accepts NVCC and CUDA_ARCH overrides. Use an absolute SIGHT_WALK_LIB path for an out-of-tree build.
 
 ~~~sh
 python -m pip install -r training/requirements.txt

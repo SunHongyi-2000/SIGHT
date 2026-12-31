@@ -1,5 +1,7 @@
 # Build a graph from normalized inputs
 
+For the paper's processed matrices and threshold reconstruction script, see the [training graph archive](../data/README.md#training-graph).
+
 This route accepts gene-level P values, phenotype annotations, gene networks and orthology supplied by the user. It needs NumPy and SciPy. Obtain the inputs under their applicable access terms. Perform SNP-to-gene mapping, gene ID reconciliation, evidence filtering and selection of protein interactions upstream. Changing the input releases, annotation filters, identifier mapping or row order can affect the rankings.
 
 ## Synthetic example

@@ -19,6 +19,8 @@ The sparse representation retains all 158,361 pairs with any overlap, before sig
 
 ## Starting with gene lists
 
+To use the published rankings, follow the [benchmark and phenolog archive instructions](../data/README.md). The commands below describe the separate workflow for rebuilding inputs from your own files.
+
 Prepare the [ranking and reference inputs](inputs.md), [mouse annotations](phenolog.md) and [additional model outputs](../training/README.md) first. Use new output directories. The following commands assume the historical study configuration.
 
 ~~~sh

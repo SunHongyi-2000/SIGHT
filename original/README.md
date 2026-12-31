@@ -1,5 +1,7 @@
 # SIGHT graph models
 
+The [training graph archive](../data/README.md#training-graph) supplies the study matrices, human gene names and commands for a pilot run.
+
 This portable reimplementation covers the four graph designs used in the main analysis. It starts from typed sparse matrices. The model uses PyTorch for the skip-gram loss and sparse updates, NumPy for sampling and SciPy for the graph and human PPI diffusion. It can run on CPU or CUDA without a compiled sampler or PyTorch Geometric.
 
 Run the following from the repository root with NumPy, SciPy and PyTorch installed.
