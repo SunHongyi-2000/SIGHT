@@ -71,6 +71,14 @@ for each human trait and method. Significance requires adjusted P below 0.05.
   runs reaching the corrected threshold. Fields ending in `_rank` refer to
   SIGHT and are empty outside the top K. These fields support the obesity
   example. Comparator columns ending in `_p` are adjusted.
+- `supplementary_table_s7.tsv` is created when the input includes obesity
+  (E66) and abnormal olfactory bulb development (MP:0002739). It lists each
+  contributing human gene in SIGHT rank order. SIGHT, H1 and H2 ranks are
+  one-based within each model's aggregate top K, with blanks for absent genes.
+  The MAGMA rank uses the complete E66 ordering. At K = 100, `--check-paper`
+  verifies all four genes and their ranks against Supplementary Table S7.
+  The gene-level MAGMA P values require the original E66 MAGMA output and
+  cannot be recovered from rank order. This file omits that column.
 
 The sensitivity analysis restricts the 13,012 mouse genes to the 12,692 linked
 to the full human candidate universe. It recalculates M for each of the eight

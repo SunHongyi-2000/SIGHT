@@ -4,6 +4,8 @@
 
 SIGHT prioritizes human genes and tests for cross-species phenotype associations. It learns embeddings on a heterogeneous graph of human and mouse genes and phenotypes, refines scores by a random walk with restart (RWR), and aggregates rankings over repeated runs.
 
+**Start here.** The repository includes aggregate benchmark counts and enrichment statistics for 58 UK Biobank phenotypes. The commands below reproduce the reported comparisons and nine quantitative figures offline after installation. Repeating the gene-level analyses or training on the study graph requires additional inputs. See [data sources and access](docs/data.md) and the [verification record](docs/verification.md).
+
 ## Reproduce the reported statistics
 
 From this directory, run the following with Python 3.11 or 3.12. The first two commands work offline using the standard library. Tests requiring NumPy and SciPy will skip if these packages are unavailable.
@@ -15,7 +17,7 @@ python reproduce.py
 
 This regenerates summary tables from the included counts and fails on a mismatch with the manuscript checks. The default output is **results/**. Use **--out** to select a different location.
 
-To also render the three quantitative main figures and six appendix figures, install the plotting dependency in a clean environment.
+To also render Figures 3–5 and Supplementary Figures S1–S6, install the plotting dependency in a clean environment.
 
 ~~~sh
 python -m venv .venv
@@ -24,16 +26,26 @@ python -m pip install -r plots/requirements.txt
 python reproduce.py --figures
 ~~~
 
-| Question | Regenerated output under results/ |
-| --- | --- |
-| Does SIGHT recover more reference genes? | plots/tables/benchmark_medians.csv and benchmark_pairs.csv |
-| How do the six comparison models perform? | plots/tables/ablation_summary.csv and appendix_table_3.csv |
-| Does aggregation help across runs? | plots/tables/run_medians.csv and run_comparisons.csv |
-| Which human and mouse phenotypes meet the enrichment threshold? | phenolog/significant_pairs.csv and summary.json |
-| What are the eight example overlaps, adjusted P values and run counts? | phenolog/table_1_and_appendix_4.csv |
-| Where are the rendered plots? | plots/pic/ for PDF and plots/svg/ for SVG |
+## Find a result in the manuscript
 
-Expected checks include the highest median recall for SIGHT in 11 of 12 database and cutoff combinations, 2,007 enriched SIGHT pairs, and 754 meeting the threshold for SIGHT alone. The 58 traits have equal weight when reporting means. Figures 1 and 2 illustrate the method. Appendix Tables 1 and 2 describe the cohort and method inputs. These are descriptive material.
+Paths below are relative to `results/`. Use `--figures` for the PDF and SVG files. The [plot guide](plots/README.md) maps each figure to its filename and explains the calculations.
+
+| Manuscript item | What to check | Output or source |
+| --- | --- | --- |
+| Figure 3 | Recall across eight methods | `plots/tables/benchmark_medians.csv` and `plots/tables/benchmark_pairs.csv` |
+| Figure 4 | Six alternatives compared with the same SIGHT ranking | `plots/tables/ablation_summary.csv` |
+| Figure 5 | Eczema reference hits at each cutoff | `plots/pic/20002_1452.pdf` and [input counts](plots/data/eczema.csv) |
+| Table 1 and Supplementary Table S6 | Eight overlaps, adjusted P values for both backgrounds and individual run counts | `phenolog/table_1_and_s6.csv` |
+| Supplementary Tables S1–S3 | Phenotypes, ranking conventions and training schedules | [Trait IDs](counts/traits.csv), [method inputs](docs/inputs.md) and [model settings](original/README.md) |
+| Supplementary Table S4 | Mean recall for 14 models at 50, 100 and 200 genes | `plots/tables/supplementary_table_s4.csv` |
+| Supplementary Table S5 | Paired recall changes after removing PPI steps and then RWR | `plots/tables/supplementary_table_s5.csv` |
+| Supplementary Table S7 | Ranks of the four genes in the obesity example | [Gene-level analysis](docs/phenolog.md) only. MAGMA P values require the original MAGMA output. |
+| Supplementary Figures S1–S2 | Sensitivity to the MAGMA threshold and RWR seed count | `plots/pic/hyperth.pdf` and `plots/pic/hyperpara.pdf` |
+| Supplementary Figures S3–S6 | Aggregated versus individual runs | `plots/tables/run_medians.csv` and `plots/tables/run_comparisons.csv` |
+
+**Table S4.** The `source` column identifies the 60 mean recalls computed from per-phenotype hit counts. The other 24 come from [archived means](docs/training_comparison.csv) for six controls at 50 and 200 genes. The [ranking-level workflow](docs/replay.md) calculates all 84 from gene lists and reference associations. Table S5 uses the included counts for all comparisons.
+
+Figures 1 and 2 are diagrams of the model. For the complete enrichment results, see `phenolog/significant_pairs.csv` and `phenolog/summary.json`.
 
 ## What can be repeated?
 
@@ -44,7 +56,7 @@ Expected checks include the highest median recall for SIGHT in 11 of 12 database
 | Normalized graph data | Train the full model, both human-only designs, single-phenotype models and CUDA ablations | Study-specific associations and interactions, ordered gene labels, model dependencies |
 | Original external sources | [Source links, preprocessing boundaries and open provenance questions](docs/data.md) | Historical releases, mapping settings and external software |
 
-The public tables contain aggregate counts. A successful count replay tests the statistical analysis, not the identity of every predicted gene or the original model fit. The original training random states were not preserved in full. Fresh stochastic training can give different rankings. See [verification](docs/verification.md) for the distinction between the archived and newly trained results.
+Aggregate counts support statistical checks. Gene identities and model fitting require the inputs listed above. The original training random states were not preserved in full. Fresh stochastic training can give different rankings. See [verification](docs/verification.md) for the distinction between the archived and newly trained results.
 
 ## Try training without study data
 
@@ -63,7 +75,7 @@ The synthetic example generates two rankings per target, before and after RWR. U
 ## Study workflows
 
 1. [Build a typed graph](docs/graph.md) from normalized tables and a gene-level P threshold.
-2. [Train and rank](original/README.md) using the portable PyTorch implementation. Use **--top-k 500** for the full model in Figure 3. Run the additional [CUDA experiments](training/README.md) for Figure 4d-f and Appendix Table 3.
+2. [Train and rank](original/README.md) using the portable PyTorch implementation. Use **--top-k 500** for the full model in Figure 3. Run the additional [CUDA experiments](training/README.md) for Figure 4d–f and Supplementary Table S4.
 3. [Convert runs and comparator lists](docs/inputs.md). Preserve the MAGMA order for tied votes. Score the same MAGMA list against both databases.
 4. [Evaluate rankings and recreate the aggregate inputs](docs/replay.md). [Test phenolog enrichment](docs/phenolog.md) using distinct mouse orthologs.
 5. [Render plots and tables](plots/README.md) or run **python reproduce.py --figures** with the included counts.

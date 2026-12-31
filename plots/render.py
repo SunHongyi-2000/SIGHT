@@ -25,7 +25,11 @@ def main():
     tables.mkdir(parents=True, exist_ok=True)
     refs, hits, recalls, medians, pairs = metrics.benchmark(source, tables)
     comp, points, _ = metrics.ablation_tables(source, tables, refs, hits)
-    table = metrics.appendix_table(source, tables, refs, hits, comp)
+    root = Path(__file__).resolve().parents[1]
+    archive = (
+        root / "docs/training_comparison.csv" if source.resolve() == root / "plots/data" else None
+    )
+    s4, s5, legacy = metrics.supplementary_tables(source, tables, refs, hits, comp, archive)
     curves = metrics.case_study(source, hits, comp)
     sensitivity = metrics.sensitivity(source, refs, hits)
     obs, agg, labels, runs, above = metrics.seed_tables(source, tables, hits)
@@ -37,30 +41,62 @@ def main():
         assert len(runs) == 60 and all(x > y for x, _, y in runs.values())
         assert [r["above"] for r in above if r["top_k"] == 100] == [37, 47]
         assert [dict(curves[b, "SIGHT"])[100] for b in metrics.DATABASES] == [29, 51]
-        # Compare the RWR and direct rankings with the same embeddings.
-        for db, expected in zip(metrics.DATABASES, [(40, 12, 6), (50, 5, 3)]):
-            pairs_ef = [(comp[b, 100, t, "e"], comp[b, 100, t, "f"]) for b, t in refs if b == db]
-            assert metrics.pair_counts(pairs_ef) == expected
-        # Rounded mean precision and recall, in paper order for each database.
-        expected = [
-            (6.14, 11.89, 27.62, 5.83),
-            (3.67, 5.13, 19.24, 3.78),
-            (4.95, 9.72, 22.19, 4.52),
-            (5.19, 9.39, 24.29, 5.14),
-            (2.72, 5.11, 10.57, 2.42),
-            (6.09, 10.72, 25.31, 5.91),
-            (3.19, 6.56, 13.97, 3.73),
-            (2.60, 5.12, 10.03, 2.07),
-            (3.26, 6.24, 13.16, 2.85),
-            (5.69, 10.13, 23.48, 5.63),
-            (5.31, 9.86, 23.62, 5.85),
-            (4.95, 9.61, 21.31, 5.48),
-            (4.62, 9.00, 19.36, 4.28),
-            (2.45, 5.99, 10.22, 2.70),
+        # Supplementary Table S4 in manuscript order. These are checks only.
+        expected_recall = {
+            "SIGHT": (6.27, 11.89, 17.75, 2.65, 5.83, 10.29),
+            "single": (0.19, 5.13, 10.20, 0.19, 3.78, 6.76),
+            "ppi1": (5.90, 9.72, 17.10, 1.84, 4.52, 9.98),
+            "ppi2": (5.31, 9.39, 15.89, 2.18, 5.14, 9.38),
+            "node2vec_rwr": (2.17, 5.11, 9.05, 0.88, 2.42, 4.61),
+            "no_walk_ppi_rwr": (5.11, 10.72, 17.77, 2.77, 5.91, 11.15),
+            "no_walk_ppi_dot": (5.11, 6.56, 8.99, 2.77, 3.73, 6.46),
+            "unbiased_rwr": (1.62, 5.12, 8.27, 0.84, 2.07, 4.39),
+            "unbiased_ht_rwr": (3.40, 6.24, 10.92, 1.28, 2.85, 5.15),
+            "no_human_ppi_rwr": (4.65, 10.13, 17.57, 2.28, 5.63, 10.61),
+            "no_mouse_ppi_rwr": (4.78, 9.86, 14.87, 2.57, 5.85, 9.10),
+            "full_dot": (5.40, 9.61, 14.75, 2.48, 5.48, 8.89),
+            "MAGMA_RWR": (4.62, 9.00, 14.70, 2.01, 4.28, 7.67),
+            "MAGMA": (4.62, 5.99, 7.35, 2.01, 2.70, 3.72),
+        }
+        assert len(s4) == 84
+        for row in s4:
+            idx = 3 * metrics.DATABASES.index(row["database"]) + metrics.ABLATION_K.index(
+                row["top_k"]
+            )
+            assert round(float(row["mean_recall_pct"]), 2) == expected_recall[row["model"]][idx], (
+                row
+            )
+        assert [tuple(row.values()) for row in s5] == [
+            ("CTD", 50, 27, 18, 13, 0, 58, 0),
+            ("CTD", 100, 19, 23, 16, 40, 12, 6),
+            ("CTD", 200, 21, 16, 21, 48, 7, 3),
+            ("DisGeNET", 50, 40, 8, 10, 0, 58, 0),
+            ("DisGeNET", 100, 35, 7, 16, 50, 5, 3),
+            ("DisGeNET", 200, 31, 5, 22, 55, 1, 2),
         ]
         assert [
-            tuple(float(v) for k, v in row.items() if k != "model") for row in table
-        ] == expected
+            (float(r["CTD_precision_pct"]), float(r["DisGeNET_precision_pct"])) for r in legacy
+        ] == [
+            (6.14, 27.62),
+            (3.67, 19.24),
+            (4.95, 22.19),
+            (5.19, 24.29),
+            (2.72, 10.57),
+            (6.09, 25.31),
+            (3.19, 13.97),
+            (2.60, 10.03),
+            (3.26, 13.16),
+            (5.69, 23.48),
+            (5.31, 23.62),
+            (4.95, 21.31),
+            (4.62, 19.36),
+            (2.45, 10.22),
+        ]
+        print(
+            "Table S4 sources:",
+            sum(r["source"] == "phenotype_hits" for r in s4),
+            "of 84 means computed from phenotype counts, remainder from archived means.",
+        )
         print("Paper checks passed for the supplied counts.")
     print("Summary tables:", tables)
     if not args.tables_only:

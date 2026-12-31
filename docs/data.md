@@ -2,6 +2,16 @@
 
 This revision evaluates 58 UK Biobank phenotypes. The release contains derived counts in [plots/data](../plots/data) and [counts](../counts). These include no participant records, raw GWAS files, downloaded database tables, model checkpoints or original lists of gene predictions. Obtain any additional inputs under the terms of the relevant provider.
 
+## Which inputs do I need?
+
+- **Figures 3–5, Figures S1–S6, Table 1 and Tables S4–S6.** Run `python reproduce.py --figures` after installing [the plotting dependency](../plots/requirements.txt). For S4, 24 of 84 values use the [archived control means](training_comparison.csv). See [replay](replay.md) for the count and ranking workflows.
+- **Gene-level evaluation.** Supply [rankings and reference lists](inputs.md) for the benchmark. For the [phenolog analysis](phenolog.md), including the ranks in Table S7, supply rankings, orthology links and mouse annotations. Gene-level MAGMA P values require the E66 MAGMA results.
+- **Training.** Supply the [normalized graph inputs](graph.md). The [synthetic example](../README.md#try-training-without-study-data) checks the training workflow without study data.
+
+The study graph, original rankings and third-party reference exports are outside this repository. Follow the access and licensing terms of each provider. The links below identify data sources. Current downloads may differ from the study snapshots.
+
+## Data sources
+
 | Source | Study use and archived conventions |
 | --- | --- |
 | [Neale Lab UK Biobank, Round 2](https://www.nealelab.is/uk-biobank) | One graph node per available GWAS file, including sex strata and multiple file versions. Evaluation uses files labelled both_sexes. |

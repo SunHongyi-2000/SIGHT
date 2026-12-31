@@ -344,7 +344,7 @@ def distribution_plot(obs, agg, labels):
     ids = sorted(labels, key=lambda t: labels[t], reverse=True)
     labels.update(
         {
-            "20002_1265": "Migraine (self-reported)",
+            "20002_1265": "Migraine (field 20002)",
             "G43": "Migraine (G43)",
             "20002_1075": "Myocardial infarction",
         }

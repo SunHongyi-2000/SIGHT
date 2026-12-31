@@ -65,6 +65,28 @@ class EnrichmentTests(unittest.TestCase):
             self.assertEqual([r["method"] for r in pairs], ["SIGHT", "MAGMA", "H1", "H2"])
             self.assertAlmostEqual(float(pairs[0]["adjusted_p"]), 0.02)
             self.assertEqual(float(pairs[1]["adjusted_p"]), 1.0)
+            self.assertFalse((folder / "out" / "supplementary_table_s7.tsv").exists())
+
+    def test_obesity_contributor_ranks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / "mouse_genes.txt").write_text("1\n2\n")
+            (folder / "ortholog.tsv").write_text("A\t1\nB\t1\nC\t2\n")
+            (folder / "annotations.tsv").write_text("MP:0002739\t1\n")
+            data = {
+                "trait": "E66",
+                "MAGMA": ["C", "B", "A"],
+                "SIGHT": [["A", "B"]],
+                "H1": [["C", "A"]],
+                "H2": [["B", "C"]],
+            }
+            with gzip.open(folder / "rankings.jsonl.gz", "wt") as f:
+                print(json.dumps(data), file=f)
+            analyze(folder, folder / "out", cutoff=2)
+            with (folder / "out" / "supplementary_table_s7.tsv").open() as f:
+                rows = list(csv.reader(f, delimiter="\t"))
+            self.assertEqual(rows[0], ["gene", "SIGHT_rank", "H1_rank", "H2_rank", "MAGMA_rank"])
+            self.assertEqual(rows[1:], [["B", "1", "", "2", "2"], ["A", "2", "2", "", "3"]])
 
 
 if __name__ == "__main__":

@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 
@@ -73,7 +74,8 @@ def enrichment(source, out):
         if run in runhits[key]:
             raise ValueError(f"Duplicate run {run} for {key}")
         runhits[key][run] = adjusted(13012, size[key[1]][0], int(r["n"]), int(r["k"]), tests) < 0.05
-    with (out / "table_1_and_appendix_4.csv").open("w", newline="") as f:
+    table = out / "table_1_and_s6.csv"
+    with table.open("w", newline="") as f:
         write = csv.writer(f, lineterminator="\n")
         write.writerow(
             [
@@ -95,6 +97,8 @@ def enrichment(source, out):
             ):
                 raise ValueError(f"Failed to reproduce example {key}")
             write.writerow([*key, k, n, p, alt, passes])
+    # Keep earlier analysis scripts working with the original file name.
+    shutil.copyfile(table, out / "table_1_and_appendix_4.csv")
     summary = dict(
         terms=tests, trait_pairs=tests * len(mapped), significant=totals, SIGHT_only=specific
     )

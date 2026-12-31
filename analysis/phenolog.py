@@ -10,6 +10,7 @@ from functools import lru_cache
 from pathlib import Path
 
 METHODS = ("SIGHT", "MAGMA", "H1", "H2")
+OBESITY = ("E66", "MP:0002739")
 # Reported checkpoints only. Never consulted in selection or enrichment scoring.
 # (human ID, MP) -> overlap, mapped orthologs, adjusted P, restricted P, runs
 PAPER = {
@@ -20,7 +21,7 @@ PAPER = {
     ("20002_1111", "MP:0008721"): (7, 92, 2.22e-4, 2.63e-4, 6),
     ("20002_1309", "MP:0008395"): (6, 100, 5.95e-4, 5.44e-4, 4),
     ("K50", "MP:0000220"): (11, 93, 9.00e-4, 9.78e-4, 4),
-    ("E66", "MP:0002739"): (4, 60, 0.0191, 0.0170, 1),
+    OBESITY: (4, 60, 0.0191, 0.0170, 1),
 }
 
 
@@ -83,6 +84,18 @@ def map_genes(genes, links):
     return {gene for human in genes for gene in links.get(human, ())}
 
 
+def contributor_ranks(rankings, magma_position, links, annotation):
+    """Return one-based SIGHT, H1, H2 and full MAGMA ranks in SIGHT order."""
+    ranks = {
+        m: {gene: rank for rank, gene in enumerate(rankings[m], 1)} for m in ("SIGHT", "H1", "H2")
+    }
+    return {
+        gene: (rank, ranks["H1"].get(gene), ranks["H2"].get(gene), magma_position[gene] + 1)
+        for gene, rank in ranks["SIGHT"].items()
+        if links.get(gene, set()) & annotation
+    }
+
+
 def score(genes, links, annotation, background_size, ntests):
     """Score one term and report the contributing human symbols in rank order."""
     chosen = map_genes(genes, links)
@@ -138,7 +151,7 @@ def paper_check(summary, examples):
                 raise ValueError(f"Adjusted P differs from the table for {key}")
         if not row["controls_above_threshold"]:
             raise ValueError(f"A comparator passes or ties the threshold for {key}")
-    obesity = examples["E66", "MP:0002739"]
+    obesity = examples[OBESITY]
     if (obesity["mapped_humans"], obesity["M"], obesity["restricted_M"]) != (58, 20, 19):
         raise ValueError("Obesity background counts differ from the manuscript")
     if (obesity["RTP1_rank"], obesity["PTEN_rank"], obesity["PTEN_in_H1_or_H2"]) != (33, 85, False):
@@ -156,6 +169,7 @@ def analyze(folder, out, cutoff=100, check_paper=False):
     out.mkdir(parents=True, exist_ok=True)
     totals = dict.fromkeys(METHODS, 0)
     traits, examples = set(), {}
+    obesity_ranks = None
     universe, eligible, nruns = None, None, None
     exclusive = 0
     fields = [
@@ -196,6 +210,8 @@ def analyze(folder, out, cutoff=100, check_paper=False):
                 if len(row[method]) != nruns:
                     raise ValueError(f"Inconsistent run counts for {trait}")
                 rankings[method] = aggregate(row[method], pos, cutoff)
+            if trait == OBESITY[0] and OBESITY[1] in terms:
+                obesity_ranks = contributor_ranks(rankings, pos, links, terms[OBESITY[1]])
             hits = {}
             for method in METHODS:
                 hits[method] = significant_terms(
@@ -277,6 +293,18 @@ def analyze(folder, out, cutoff=100, check_paper=False):
     )
     if check_paper:
         paper_check(summary, examples)
+        if obesity_ranks != {
+            "RTP1": (33, 33, 11, 10231),
+            "OR8A1": (62, 66, None, 13529),
+            "OR51E2": (83, 53, 41, 15798),
+            "PTEN": (85, None, None, 18218),
+        }:
+            raise ValueError("Contributor ranks differ from Supplementary Table S7")
+    if obesity_ranks is not None:
+        with (out / "supplementary_table_s7.tsv").open("w", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f, dialect="excel-tab", lineterminator="\n")
+            writer.writerow(["gene", "SIGHT_rank", "H1_rank", "H2_rank", "MAGMA_rank"])
+            writer.writerows((gene, *ranks) for gene, ranks in obesity_ranks.items())
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     return summary
 

@@ -173,8 +173,8 @@ def seed_tables(source, target, hits):
     return observations, aggregates, labels, stats, medians
 
 
-def appendix_table(source, target, reference, hits, comparisons):
-    """Equal-weight means across 58 phenotypes for each database, at K = 100."""
+def supplementary_tables(source, target, reference, hits, comparisons, archive=None):
+    """Table S4 recall, Table S5 paired changes, and the original top-100 export."""
     panels = ("single", "ppi1", "ppi2", "node2vec_rwr", "no_walk_ppi_rwr", "no_walk_ppi_dot")
     extra = (
         "unbiased_rwr",
@@ -184,24 +184,76 @@ def appendix_table(source, target, reference, hits, comparisons):
         "full_dot",
         "MAGMA_RWR",
     )
-    rows = {}
-    for (db, trait), n in reference.items():
-        for method, key in [("published_SIGHT", "SIGHT"), ("MAGMA", "MAGMA")]:
-            rows[method, db, trait] = hits[db, 100, trait, key]
-        for letter, model in zip("abcdef", panels):
-            rows[model, db, trait] = comparisons[db, 100, trait, letter]
+    counts = defaultdict(dict)
+    for db, trait in reference:
+        for k in ABLATION_K:
+            for method in ("SIGHT", "MAGMA"):
+                counts[method, db, k][trait] = hits[db, k, trait, method]
+            for letter, model in zip("abcdef", panels):
+                counts[model, db, k][trait] = comparisons[db, k, trait, letter]
     for r in records(source, "controls"):
-        key = r["model"], r["db"], r["trait"]
-        assert key not in rows and r["model"] in extra and r["k"] == 100
-        rows[key] = r["hits"]
-    assert len(rows) == 14 * 2 * 58
-    result = []
-    for model in ("published_SIGHT", *panels, *extra, "MAGMA"):
-        entry = dict(model=model)
+        key = r["model"], r["db"], r["k"]
+        assert r["model"] in extra and r["k"] in ABLATION_K
+        assert r["trait"] not in counts[key] and (r["db"], r["trait"]) in reference
+        counts[key][r["trait"]] = r["hits"]
+
+    # The public control hit counts cover K=100. The gene-level replay supplies
+    # all three cutoffs. Never mix a user-supplied dataset with study means.
+    archived = {}
+    if archive is not None:
+        with archive.open(encoding="utf-8", newline="") as stream:
+            for r in csv.DictReader(stream):
+                key = r["model"], r["db"], int(r["k"])
+                assert key not in archived
+                archived[key] = float(r["archive_mean_recall_pct"])
+
+    s4, legacy = [], []
+    for model in ("SIGHT", *panels, *extra, "MAGMA"):
+        old = dict(model="published_SIGHT" if model == "SIGHT" else model)
         for db in DATABASES:
-            pairs = [(rows[model, d, t], n) for (d, t), n in reference.items() if d == db]
-            entry[f"{db}_precision_pct"] = f"{mean(x for x, n in pairs):.2f}"
-            entry[f"{db}_recall_pct"] = f"{mean(100 * x / n for x, n in pairs):.2f}"
-        result.append(entry)
-    write(target, "appendix_table_3", result)
-    return result
+            for k in ABLATION_K:
+                key = model, db, k
+                if key in counts:
+                    vals = counts[key]
+                    if len(vals) != 58:
+                        raise ValueError(f"Incomplete phenotype counts for {key}")
+                    recall = mean(100 * x / reference[db, t] for t, x in vals.items())
+                    origin = "phenotype_hits"
+                    if k == 100:
+                        old[f"{db}_precision_pct"] = f"{mean(vals.values()):.2f}"
+                        old[f"{db}_recall_pct"] = f"{recall:.2f}"
+                elif model in extra and k != 100 and key in archived:
+                    recall = archived[key]
+                    origin = "archived_mean"
+                else:
+                    raise ValueError(f"Missing controls for {key}. Re-run analysis/benchmark.py.")
+                s4.append(
+                    dict(
+                        model=model,
+                        database=db,
+                        top_k=k,
+                        mean_recall_pct=f"{recall:.6f}",
+                        source=origin,
+                    )
+                )
+        legacy.append(old)
+
+    s5 = []
+    for db in DATABASES:
+        for k in ABLATION_K:
+            row = dict(database=db, top_k=k)
+            # A positive before-minus-after difference means recall fell.
+            for prefix, before, after in (
+                ("remove_walk_ppi", "SIGHT", "no_walk_ppi_rwr"),
+                ("remove_rwr", "no_walk_ppi_rwr", "no_walk_ppi_dot"),
+            ):
+                a, b = counts[before, db, k], counts[after, db, k]
+                values = pair_counts((a[t], b[t]) for t in a)
+                for label, value in zip(("lower", "equal", "higher"), values):
+                    row[f"{prefix}_{label}"] = value
+            s5.append(row)
+
+    write(target, "supplementary_table_s4", s4)
+    write(target, "supplementary_table_s5", s5)
+    write(target, "appendix_table_3", legacy)
+    return s4, s5, legacy

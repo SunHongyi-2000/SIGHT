@@ -51,6 +51,19 @@ def scores(seq, ref):
     return sum(g in ref for g in seq)
 
 
+def control_design(rows):
+    """Extend the original top-100 manifest to the other cutoffs in Table S4."""
+    rows = list(rows)
+    if {row["k"] for row in rows} != {"100"}:
+        yield from rows
+        return
+    for row in rows:
+        yield row
+        for k in ("50", "200"):
+            # These two cutoffs have published means but no archived per-trait counts.
+            yield dict(row, k=k, hits=None)
+
+
 def read_inputs(folder, experiments):
     refs = defaultdict(list)
     ranks = defaultdict(dict)
@@ -112,8 +125,8 @@ def replay(inputs, experiments, out, manifest, check):
             rows = csv.DictReader(src)
             writer = csv.DictWriter(dest, rows.fieldnames, lineterminator="\n")
             writer.writeheader()
-            changes = total = 0
-            for r in rows:
+            changes = total = compared = 0
+            for r in control_design(rows) if name == "controls" else rows:
                 total += 1
                 t, db, k = r.get("trait", TRAIT), r["db"], int(r["k"])
                 reference, size = refs[t, db]
@@ -130,15 +143,20 @@ def replay(inputs, experiments, out, manifest, check):
                 if len(ranked) != k:
                     raise ValueError(f"Incomplete {name} ranking for {t} at {k}")
                 hits = scores(ranked, reference)
-                if check and (hits != int(r["hits"]) or size != int(r.get("nref", size))):
-                    changes += 1
-                    if changes <= 2:
-                        print("Mismatch", name, r, "calculated", hits, size)
+                if check and r["hits"] is not None:
+                    compared += 1
+                    if hits != int(r["hits"]) or size != int(r.get("nref", size)):
+                        changes += 1
+                        if changes <= 2:
+                            print("Mismatch", name, r, "calculated", hits, size)
                 r["hits"] = hits
                 if "nref" in r:
                     r["nref"] = size
                 writer.writerow(r)
-            print(f"{name}: {total} records" + (f", {changes} mismatches" if check else ""))
+            print(
+                f"{name}: {total} records"
+                + (f", {compared} compared, {changes} mismatches" if check else "")
+            )
             if changes:
                 failures.append((name, changes))
 
